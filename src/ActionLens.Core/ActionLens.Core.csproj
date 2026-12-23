@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Dalamud・Lumina に依存しない純粋なデータ処理・計算処理。ゲームなしでテストできる。 -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <PackageLicenseExpression>AGPL-3.0-or-later</PackageLicenseExpression>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Data\action-area-corrections.json" LogicalName="ActionLens.Core.Data.action-area-corrections.json" />
+    <EmbeddedResource Include="Data\application-delays.json" LogicalName="ActionLens.Core.Data.application-delays.json" />
+    <EmbeddedResource Include="Data\combo-rules.json" LogicalName="ActionLens.Core.Data.combo-rules.json" />
+    <EmbeddedResource Include="Data\comparison-rules.json" LogicalName="ActionLens.Core.Data.comparison-rules.json" />
+    <EmbeddedResource Include="Data\countdown-aims.json" LogicalName="ActionLens.Core.Data.countdown-aims.json" />
+    <EmbeddedResource Include="Data\defense-onsets.json" LogicalName="ActionLens.Core.Data.defense-onsets.json" />
+    <EmbeddedResource Include="Data\delay-priority.json" LogicalName="ActionLens.Core.Data.delay-priority.json" />
+    <EmbeddedResource Include="Data\heal-model.json" LogicalName="ActionLens.Core.Data.heal-model.json" />
+    <EmbeddedResource Include="Data\hit-totals.json" LogicalName="ActionLens.Core.Data.hit-totals.json" />
+    <EmbeddedResource Include="Data\movement-timings.json" LogicalName="ActionLens.Core.Data.movement-timings.json" />
+    <EmbeddedResource Include="Data\relative-potency-rules.json" LogicalName="ActionLens.Core.Data.relative-potency-rules.json" />
+    <EmbeddedResource Include="Data\range-effects.json" LogicalName="ActionLens.Core.Data.range-effects.json" />
+    <EmbeddedResource Include="Data\sustained-effects.json" LogicalName="ActionLens.Core.Data.sustained-effects.json" />
+    <EmbeddedResource Include="Data\sync-records.json" LogicalName="ActionLens.Core.Data.sync-records.json" />
+    <InternalsVisibleTo Include="ActionLens.Core.Tests" />
+  </ItemGroup>
+</Project>

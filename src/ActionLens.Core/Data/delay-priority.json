@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "2026.11.25.0000.0000",
+  "actions": [
+    {
+      "actionId": 24,
+      "nameJa": "シールドロブ",
+      "nameEn": "Shield Lob",
+      "category": "tankRanged",
+      "evidence": "Delivers a ranged attack",
+      "reason": "タンクの遠隔攻撃。「タンクの遠隔攻撃」を表す構造化データがなく、射程だけではほかの遠距離の技と区別できないので、IDで指定する。"
+    },
+    {
+      "actionId": 46,
+      "nameJa": "トマホーク",
+      "nameEn": "Tomahawk",
+      "category": "tankRanged",
+      "evidence": "Delivers a ranged attack",
+      "reason": "シールドロブと同じ。"
+    },
+    {
+      "actionId": 3624,
+      "nameJa": "アンメンド",
+      "nameEn": "Unmend",
+      "category": "tankRanged",
+      "evidence": "Deals unaspected damage",
+      "reason": "シールドロブと同じ。"
+    },
+    {
+      "actionId": 16143,
+      "nameJa": "サンダーバレット",
+      "nameEn": "Lightning Shot",
+      "category": "tankRanged",
+      "evidence": "Delivers a ranged attack",
+      "reason": "シールドロブと同じ。"
+    },
+    {
+      "actionId": 22,
+      "nameJa": "ブルワーク",
+      "nameEn": "Bulwark",
+      "category": "damageTakenDown",
+      "evidence": "Block incoming attacks",
+      "reason": "攻撃を必ずブロックして被ダメージを減らす。効果の分類は avoidanceUp(ブロック・受け流し・回避)で、回避だけの技も含む種類なので、種類ごとではなくIDで加える。"
+    },
+    {
+      "actionId": 44897,
+      "nameJa": "ヴァイルスキン",
+      "nameEn": "Vileskin",
+      "category": "damageTakenDown",
+      "evidence": "increases block rate to 100%",
+      "reason": "ブルワークと同じ。"
+    }
+  ]
+}

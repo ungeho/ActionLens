@@ -1,0 +1,49 @@
+# タグ(v0.1.0 など)を push すると、テストとビルドを行い、配布物を付けた「下書き」の Release を作る。
+# 公開はしない。内容を確かめてから、GitHub の画面で人が公開する。
+# 手動で実行したときは、Release を作らずに、テスト・ビルド・配布物の検査だけを行う。
+name: Release
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    permissions:
+      contents: write # 下書きの Release を作るため
+    env:
+      DALAMUD_HOME: ${{ github.workspace }}\.dalamud
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 10.0.x
+      - name: Dalamud を用意する
+        run: |
+          Invoke-WebRequest https://goatcorp.github.io/dalamud-distrib/latest.zip -OutFile "$env:RUNNER_TEMP\dalamud.zip"
+          Expand-Archive "$env:RUNNER_TEMP\dalamud.zip" $env:DALAMUD_HOME
+      # 説明文を読むテストは、リポジトリにある公開用のデータで行う。ゲームのデータは使わない。
+      - name: テスト
+        run: |
+          dotnet test tests/ActionLens.Core.Tests -c Release
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          dotnet test tests/ActionLens.Graphics.Tests -c Release
+      - name: ビルド
+        run: dotnet build src/ActionLens -c Release
+      - name: 配布物を確かめる
+        env:
+          TAG: ${{ github.ref_type == 'tag' && github.ref_name || '' }}
+        run: ./tools/Test-Package.ps1 -Tag $env:TAG
+      - name: 下書きの Release を作る
+        if: github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: gh release create $env:TAG src/ActionLens/bin/Release/ActionLens/latest.zip --draft --verify-tag --title "ActionLens $env:TAG" --notes-file .github/release-notes.md --generate-notes

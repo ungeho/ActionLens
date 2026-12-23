@@ -1,0 +1,6715 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "2026.11.25.0000.0000",
+  "periodMs": 44.4,
+  "logCount": 5,
+  "actions": [
+    {
+      "id": 17,
+      "nameJa": "センチネル",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 22,
+      "nameJa": "ブルワーク",
+      "uses": 19,
+      "reliability": "confirmed",
+      "result": {
+        "count": 19,
+        "min": 526,
+        "median": 532,
+        "max": 537
+      },
+      "statuses": [
+        {
+          "statusId": "0x4D",
+          "name": "ブルワーク",
+          "timing": "onUse",
+          "count": 19,
+          "firstTarget": {
+            "count": 19,
+            "min": 0,
+            "median": 0,
+            "max": 1
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 23,
+          "missingBeforeResult": 0,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 19,
+                "min": 0,
+                "median": 0,
+                "max": 1
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 30,
+      "nameJa": "インビンシブル",
+      "uses": 12,
+      "reliability": "confirmed",
+      "result": {
+        "count": 11,
+        "min": 618,
+        "median": 620,
+        "max": 623
+      },
+      "statuses": [
+        {
+          "statusId": "0x52",
+          "name": "インビンシブル",
+          "timing": "onUse",
+          "count": 12,
+          "firstTarget": {
+            "count": 12,
+            "min": 0,
+            "median": 0,
+            "max": 2
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 13,
+          "missingBeforeResult": 1,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 12,
+                "min": 0,
+                "median": 0,
+                "max": 2
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 43,
+      "nameJa": "ホルムギャング",
+      "uses": 2,
+      "reliability": "few",
+      "result": null,
+      "statuses": [
+        {
+          "statusId": "0x199",
+          "name": "ホルムギャング",
+          "timing": "onUse",
+          "count": 2,
+          "firstTarget": {
+            "count": 2,
+            "min": 0,
+            "median": 2,
+            "max": 3
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 3,
+          "missingBeforeResult": 0,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 2,
+                "min": 0,
+                "median": 2,
+                "max": 3
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 44,
+      "nameJa": "ヴェンジェンス",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 157,
+      "nameJa": "マバリア",
+      "uses": 3,
+      "reliability": "reference",
+      "result": {
+        "count": 3,
+        "min": 1106,
+        "median": 1106,
+        "max": 1108
+      },
+      "statuses": [
+        {
+          "statusId": "0xA8",
+          "name": "マバリア",
+          "timing": "onResult",
+          "count": 3,
+          "firstTarget": {
+            "count": 3,
+            "min": 1106,
+            "median": 1106,
+            "max": 1108
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 0,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 3,
+                "min": 1106,
+                "median": 1106,
+                "max": 1108
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 3,
+        "min": 1106,
+        "median": 1106,
+        "max": 1108
+      },
+      "shieldTiming": "onResult"
+    },
+    {
+      "id": 185,
+      "nameJa": "鼓舞激励の策",
+      "uses": 15,
+      "reliability": "confirmed",
+      "result": {
+        "count": 15,
+        "min": 974,
+        "median": 976,
+        "max": 984
+      },
+      "statuses": [
+        {
+          "statusId": "0x129",
+          "name": "鼓舞",
+          "timing": "onUse",
+          "count": 15,
+          "firstTarget": {
+            "count": 15,
+            "min": 0,
+            "median": 0,
+            "max": 3
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 20,
+          "missingBeforeResult": 0,
+          "holders": "party",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 15,
+                "min": 0,
+                "median": 0,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0x77E",
+          "name": "激励",
+          "timing": "onUse",
+          "count": 13,
+          "firstTarget": {
+            "count": 13,
+            "min": 0,
+            "median": 0,
+            "max": 3
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 20,
+          "missingBeforeResult": 1,
+          "holders": "party",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 13,
+                "min": 0,
+                "median": 0,
+                "max": 3
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 15,
+        "min": 0,
+        "median": 0,
+        "max": 3
+      },
+      "shieldTiming": "onUse"
+    },
+    {
+      "id": 186,
+      "nameJa": "士気高揚の策",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 188,
+      "nameJa": "野戦治療の陣",
+      "uses": 13,
+      "reliability": "confirmed",
+      "result": {
+        "count": 13,
+        "min": 619,
+        "median": 623,
+        "max": 626
+      },
+      "statuses": [
+        {
+          "statusId": "0x798",
+          "name": "野戦治療の陣",
+          "timing": "onResult",
+          "count": 13,
+          "firstTarget": {
+            "count": 13,
+            "min": 619,
+            "median": 623,
+            "max": 626
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 3,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 13,
+                "min": 619,
+                "median": 623,
+                "max": 626
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 805,
+      "nameJa": "フェイイルミネーション",
+      "uses": 3,
+      "reliability": "reference",
+      "result": {
+        "count": 2,
+        "min": 1198,
+        "median": 1199,
+        "max": 1200
+      },
+      "statuses": [
+        {
+          "statusId": "0x13D",
+          "name": "フェイイルミネーション",
+          "timing": "onResult",
+          "count": 2,
+          "firstTarget": {
+            "count": 2,
+            "min": 1198,
+            "median": 1199,
+            "max": 1200
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 0,
+          "holders": "ally",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 2,
+                "min": 1198,
+                "median": 1199,
+                "max": 1200
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 2241,
+      "nameJa": "残影",
+      "uses": 2,
+      "reliability": "few",
+      "result": {
+        "count": 2,
+        "min": 393,
+        "median": 396,
+        "max": 399
+      },
+      "statuses": [
+        {
+          "statusId": "0x1E8",
+          "name": "残影",
+          "timing": "onResult",
+          "count": 2,
+          "firstTarget": {
+            "count": 2,
+            "min": 393,
+            "median": 396,
+            "max": 399
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 0,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 2,
+                "min": 393,
+                "median": 396,
+                "max": 399
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 2,
+        "min": 393,
+        "median": 396,
+        "max": 399
+      },
+      "shieldTiming": "onResult"
+    },
+    {
+      "id": 2887,
+      "nameJa": "ウェポンブレイク",
+      "uses": 6,
+      "reliability": "reference",
+      "result": {
+        "count": 6,
+        "min": 618,
+        "median": 623,
+        "max": 664
+      },
+      "statuses": [
+        {
+          "statusId": "0x35C",
+          "name": "ウェポンブレイク",
+          "timing": "onResult",
+          "count": 6,
+          "firstTarget": {
+            "count": 6,
+            "min": 618,
+            "median": 623,
+            "max": 664
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 1,
+          "holders": "enemy",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 6,
+                "min": 618,
+                "median": 623,
+                "max": 664
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 3540,
+      "nameJa": "ディヴァインヴェール",
+      "uses": 13,
+      "reliability": "confirmed",
+      "result": {
+        "count": 13,
+        "min": 618,
+        "median": 621,
+        "max": 659
+      },
+      "statuses": [
+        {
+          "statusId": "0x552",
+          "name": "ディヴァインヴェール",
+          "timing": "onUse",
+          "count": 17,
+          "firstTarget": {
+            "count": 13,
+            "min": 0,
+            "median": 0,
+            "max": 3
+          },
+          "stepMs": 0,
+          "maxTargets": 2,
+          "listedBeforeResult": 19,
+          "missingBeforeResult": 1,
+          "holders": "party",
+          "firstIsSelf": 4,
+          "multiTargetUses": 4,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 13,
+                "min": 0,
+                "median": 0,
+                "max": 3
+              }
+            },
+            {
+              "order": 2,
+              "range": {
+                "count": 4,
+                "min": 0,
+                "median": 0,
+                "max": 0
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 15,
+        "min": 0,
+        "median": 0,
+        "max": 3
+      },
+      "shieldTiming": "onUse"
+    },
+    {
+      "id": 3542,
+      "nameJa": "シェルトロン",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 3551,
+      "nameJa": "原初の直感",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 3613,
+      "nameJa": "運命の輪",
+      "uses": 1,
+      "reliability": "few",
+      "result": {
+        "count": 1,
+        "min": 400,
+        "median": 400,
+        "max": 400
+      },
+      "statuses": [
+        {
+          "statusId": "0x350",
+          "name": "運命の輪",
+          "timing": "onResult",
+          "count": 1,
+          "firstTarget": {
+            "count": 1,
+            "min": 400,
+            "median": 400,
+            "max": 400
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 1,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 1,
+                "min": 400,
+                "median": 400,
+                "max": 400
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0x351",
+          "name": "運命の輪：効果",
+          "timing": "onUse",
+          "count": 1,
+          "firstTarget": {
+            "count": 1,
+            "min": 2,
+            "median": 2,
+            "max": 2
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 1,
+          "missingBeforeResult": 0,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 1,
+                "min": 2,
+                "median": 2,
+                "max": 2
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 3634,
+      "nameJa": "ダークマインド",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 3636,
+      "nameJa": "シャドウウォール",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 3638,
+      "nameJa": "リビングデッド",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 7382,
+      "nameJa": "インターベンション",
+      "uses": 3,
+      "reliability": "reference",
+      "result": {
+        "count": 3,
+        "min": 797,
+        "median": 798,
+        "max": 801
+      },
+      "statuses": [
+        {
+          "statusId": "0x496",
+          "name": "インターベンション",
+          "timing": "onResult",
+          "count": 3,
+          "firstTarget": {
+            "count": 3,
+            "min": 797,
+            "median": 798,
+            "max": 801
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 2,
+          "holders": "ally",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 3,
+                "min": 797,
+                "median": 798,
+                "max": 801
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0xA73",
+          "name": "ナイトの堅守",
+          "timing": "onResult",
+          "count": 3,
+          "firstTarget": {
+            "count": 3,
+            "min": 797,
+            "median": 798,
+            "max": 801
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 2,
+          "holders": "ally",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 3,
+                "min": 797,
+                "median": 798,
+                "max": 801
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0xA74",
+          "name": "ナイトの加護",
+          "timing": "onResult",
+          "count": 3,
+          "firstTarget": {
+            "count": 3,
+            "min": 797,
+            "median": 798,
+            "max": 801
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 2,
+          "holders": "ally",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 3,
+                "min": 797,
+                "median": 798,
+                "max": 801
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 7385,
+      "nameJa": "パッセージ・オブ・アームズ",
+      "uses": 1,
+      "reliability": "few",
+      "result": {
+        "count": 1,
+        "min": 623,
+        "median": 623,
+        "max": 623
+      },
+      "statuses": [
+        {
+          "statusId": "0x497",
+          "name": "パッセージ・オブ・アームズ",
+          "timing": "onResult",
+          "count": 1,
+          "firstTarget": {
+            "count": 1,
+            "min": 623,
+            "median": 623,
+            "max": 623
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 0,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 1,
+                "min": 623,
+                "median": 623,
+                "max": 623
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 7388,
+      "nameJa": "シェイクオフ",
+      "uses": 37,
+      "reliability": "confirmed",
+      "result": {
+        "count": 37,
+        "min": 794,
+        "median": 797,
+        "max": 803
+      },
+      "statuses": [
+        {
+          "statusId": "0x5B1",
+          "name": "シェイクオフ",
+          "timing": "onUse",
+          "count": 67,
+          "firstTarget": {
+            "count": 37,
+            "min": 0,
+            "median": 0,
+            "max": 3
+          },
+          "stepMs": 0,
+          "maxTargets": 8,
+          "listedBeforeResult": 109,
+          "missingBeforeResult": 1,
+          "holders": "party",
+          "firstIsSelf": 8,
+          "multiTargetUses": 8,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 37,
+                "min": 0,
+                "median": 0,
+                "max": 3
+              }
+            },
+            {
+              "order": 2,
+              "range": {
+                "count": 8,
+                "min": 0,
+                "median": 0,
+                "max": 2
+              }
+            },
+            {
+              "order": 3,
+              "range": {
+                "count": 4,
+                "min": 0,
+                "median": 1,
+                "max": 2
+              }
+            },
+            {
+              "order": 4,
+              "range": {
+                "count": 4,
+                "min": 0,
+                "median": 1,
+                "max": 2
+              }
+            },
+            {
+              "order": 5,
+              "range": {
+                "count": 4,
+                "min": 0,
+                "median": 1,
+                "max": 2
+              }
+            },
+            {
+              "order": 6,
+              "range": {
+                "count": 4,
+                "min": 0,
+                "median": 1,
+                "max": 2
+              }
+            },
+            {
+              "order": 7,
+              "range": {
+                "count": 4,
+                "min": 0,
+                "median": 1,
+                "max": 2
+              }
+            },
+            {
+              "order": 8,
+              "range": {
+                "count": 2,
+                "min": 0,
+                "median": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0x83C",
+          "name": "シェイクオフ［被］",
+          "timing": "onUse",
+          "count": 67,
+          "firstTarget": {
+            "count": 37,
+            "min": 0,
+            "median": 0,
+            "max": 3
+          },
+          "stepMs": 0,
+          "maxTargets": 8,
+          "listedBeforeResult": 110,
+          "missingBeforeResult": 0,
+          "holders": "party",
+          "firstIsSelf": 8,
+          "multiTargetUses": 8,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 37,
+                "min": 0,
+                "median": 0,
+                "max": 3
+              }
+            },
+            {
+              "order": 2,
+              "range": {
+                "count": 8,
+                "min": 0,
+                "median": 0,
+                "max": 2
+              }
+            },
+            {
+              "order": 3,
+              "range": {
+                "count": 4,
+                "min": 0,
+                "median": 1,
+                "max": 2
+              }
+            },
+            {
+              "order": 4,
+              "range": {
+                "count": 4,
+                "min": 0,
+                "median": 1,
+                "max": 2
+              }
+            },
+            {
+              "order": 5,
+              "range": {
+                "count": 4,
+                "min": 0,
+                "median": 1,
+                "max": 2
+              }
+            },
+            {
+              "order": 6,
+              "range": {
+                "count": 4,
+                "min": 0,
+                "median": 1,
+                "max": 2
+              }
+            },
+            {
+              "order": 7,
+              "range": {
+                "count": 4,
+                "min": 0,
+                "median": 1,
+                "max": 2
+              }
+            },
+            {
+              "order": 8,
+              "range": {
+                "count": 2,
+                "min": 0,
+                "median": 1,
+                "max": 2
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 61,
+        "min": 0,
+        "median": 0,
+        "max": 3
+      },
+      "shieldTiming": "onUse"
+    },
+    {
+      "id": 7393,
+      "nameJa": "ブラックナイト",
+      "uses": 1,
+      "reliability": "few",
+      "result": {
+        "count": 1,
+        "min": 664,
+        "median": 664,
+        "max": 664
+      },
+      "statuses": [
+        {
+          "statusId": "0x49A",
+          "name": "ブラックナイト",
+          "timing": "onResult",
+          "count": 1,
+          "firstTarget": {
+            "count": 1,
+            "min": 664,
+            "median": 664,
+            "max": 664
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 1,
+          "holders": "ally",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 1,
+                "min": 664,
+                "median": 664,
+                "max": 664
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 1,
+        "min": 664,
+        "median": 664,
+        "max": 664
+      },
+      "shieldTiming": "onResult"
+    },
+    {
+      "id": 7394,
+      "nameJa": "金剛の極意",
+      "uses": 1,
+      "reliability": "few",
+      "result": {
+        "count": 1,
+        "min": 756,
+        "median": 756,
+        "max": 756
+      },
+      "statuses": [
+        {
+          "statusId": "0x49B",
+          "name": "金剛の極意",
+          "timing": "onUse",
+          "count": 1,
+          "firstTarget": {
+            "count": 1,
+            "min": 0,
+            "median": 0,
+            "max": 0
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 2,
+          "missingBeforeResult": 0,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 1,
+                "min": 0,
+                "median": 0,
+                "max": 0
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0xF01",
+          "name": "金剛周天実行可",
+          "timing": "onUse",
+          "count": 1,
+          "firstTarget": {
+            "count": 1,
+            "min": 0,
+            "median": 0,
+            "max": 0
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 2,
+          "missingBeforeResult": 0,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 1,
+                "min": 0,
+                "median": 0,
+                "max": 0
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 7405,
+      "nameJa": "トルバドゥール",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 7432,
+      "nameJa": "ディヴァインベニゾン",
+      "uses": 112,
+      "reliability": "confirmed",
+      "result": {
+        "count": 111,
+        "min": 793,
+        "median": 798,
+        "max": 803
+      },
+      "statuses": [
+        {
+          "statusId": "0x4C2",
+          "name": "ディヴァインベニゾン",
+          "timing": "onResult",
+          "count": 111,
+          "firstTarget": {
+            "count": 111,
+            "min": 793,
+            "median": 798,
+            "max": 803
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 23,
+          "holders": "party",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 111,
+                "min": 793,
+                "median": 798,
+                "max": 803
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 67,
+        "min": 793,
+        "median": 798,
+        "max": 803
+      },
+      "shieldTiming": "onResult"
+    },
+    {
+      "id": 7433,
+      "nameJa": "インドゥルゲンティア",
+      "uses": 16,
+      "reliability": "confirmed",
+      "result": {
+        "count": 16,
+        "min": 794,
+        "median": 800,
+        "max": 803
+      },
+      "statuses": [
+        {
+          "statusId": "0x4C3",
+          "name": "インドゥルゲンティア",
+          "timing": "onResult",
+          "count": 20,
+          "firstTarget": {
+            "count": 16,
+            "min": 794,
+            "median": 800,
+            "max": 803
+          },
+          "stepMs": 132,
+          "maxTargets": 2,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 9,
+          "holders": "party",
+          "firstIsSelf": 4,
+          "multiTargetUses": 4,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 16,
+                "min": 794,
+                "median": 800,
+                "max": 803
+              }
+            },
+            {
+              "order": 2,
+              "range": {
+                "count": 4,
+                "min": 929,
+                "median": 930,
+                "max": 932
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 7498,
+      "nameJa": "心眼",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 7531,
+      "nameJa": "ランパート",
+      "uses": 123,
+      "reliability": "confirmed",
+      "result": {
+        "count": 123,
+        "min": 615,
+        "median": 621,
+        "max": 666
+      },
+      "statuses": [
+        {
+          "statusId": "0x4A7",
+          "name": "ランパート",
+          "timing": "onResult",
+          "count": 123,
+          "firstTarget": {
+            "count": 123,
+            "min": 615,
+            "median": 621,
+            "max": 666
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 21,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 123,
+                "min": 615,
+                "median": 621,
+                "max": 666
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 7535,
+      "nameJa": "リプライザル",
+      "uses": 96,
+      "reliability": "confirmed",
+      "result": {
+        "count": 93,
+        "min": 615,
+        "median": 620,
+        "max": 667
+      },
+      "statuses": [
+        {
+          "statusId": "0x4A9",
+          "name": "リプライザル",
+          "timing": "onResult",
+          "count": 105,
+          "firstTarget": {
+            "count": 93,
+            "min": 615,
+            "median": 620,
+            "max": 667
+          },
+          "stepMs": 134,
+          "maxTargets": 6,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 40,
+          "holders": "enemies",
+          "firstIsSelf": 0,
+          "multiTargetUses": 3,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 93,
+                "min": 615,
+                "median": 620,
+                "max": 667
+              }
+            },
+            {
+              "order": 2,
+              "range": {
+                "count": 3,
+                "min": 750,
+                "median": 754,
+                "max": 757
+              }
+            },
+            {
+              "order": 3,
+              "range": {
+                "count": 3,
+                "min": 883,
+                "median": 887,
+                "max": 887
+              }
+            },
+            {
+              "order": 4,
+              "range": {
+                "count": 3,
+                "min": 1017,
+                "median": 1021,
+                "max": 1021
+              }
+            },
+            {
+              "order": 5,
+              "range": {
+                "count": 2,
+                "min": 1154,
+                "median": 1155,
+                "max": 1155
+              }
+            },
+            {
+              "order": 6,
+              "range": {
+                "count": 1,
+                "min": 1290,
+                "median": 1290,
+                "max": 1290
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 7549,
+      "nameJa": "牽制",
+      "uses": 32,
+      "reliability": "confirmed",
+      "result": {
+        "count": 32,
+        "min": 525,
+        "median": 531,
+        "max": 536
+      },
+      "statuses": [
+        {
+          "statusId": "0x4AB",
+          "name": "牽制",
+          "timing": "onResult",
+          "count": 32,
+          "firstTarget": {
+            "count": 32,
+            "min": 525,
+            "median": 531,
+            "max": 536
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 17,
+          "holders": "enemy",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 32,
+                "min": 525,
+                "median": 531,
+                "max": 536
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 7560,
+      "nameJa": "アドル",
+      "uses": 5,
+      "reliability": "reference",
+      "result": {
+        "count": 5,
+        "min": 619,
+        "median": 622,
+        "max": 626
+      },
+      "statuses": [
+        {
+          "statusId": "0x4B3",
+          "name": "アドル",
+          "timing": "onResult",
+          "count": 5,
+          "firstTarget": {
+            "count": 5,
+            "min": 619,
+            "median": 622,
+            "max": 626
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 5,
+          "holders": "enemy",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 5,
+                "min": 619,
+                "median": 622,
+                "max": 626
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 11388,
+      "nameJa": "臭い息",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 11417,
+      "nameJa": "マイティガード",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 11424,
+      "nameJa": "超硬化",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 16012,
+      "nameJa": "守りのサンバ",
+      "uses": 3,
+      "reliability": "reference",
+      "result": {
+        "count": 3,
+        "min": 528,
+        "median": 531,
+        "max": 532
+      },
+      "statuses": [
+        {
+          "statusId": "0x722",
+          "name": "守りのサンバ",
+          "timing": "onUse",
+          "count": 15,
+          "firstTarget": {
+            "count": 3,
+            "min": 0,
+            "median": 1,
+            "max": 3
+          },
+          "stepMs": 0,
+          "maxTargets": 5,
+          "listedBeforeResult": 24,
+          "missingBeforeResult": 0,
+          "holders": "party",
+          "firstIsSelf": 3,
+          "multiTargetUses": 3,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 3,
+                "min": 0,
+                "median": 1,
+                "max": 3
+              }
+            },
+            {
+              "order": 2,
+              "range": {
+                "count": 3,
+                "min": 0,
+                "median": 1,
+                "max": 3
+              }
+            },
+            {
+              "order": 3,
+              "range": {
+                "count": 3,
+                "min": 0,
+                "median": 1,
+                "max": 3
+              }
+            },
+            {
+              "order": 4,
+              "range": {
+                "count": 3,
+                "min": 0,
+                "median": 1,
+                "max": 3
+              }
+            },
+            {
+              "order": 5,
+              "range": {
+                "count": 3,
+                "min": 0,
+                "median": 1,
+                "max": 3
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 16139,
+      "nameJa": "ブルータルシェル",
+      "uses": 205,
+      "reliability": "confirmed",
+      "result": {
+        "count": 199,
+        "min": 1051,
+        "median": 1065,
+        "max": 1072
+      },
+      "statuses": [
+        {
+          "statusId": "0x76A",
+          "name": "ブルータルシェル",
+          "timing": "onUse",
+          "count": 202,
+          "firstTarget": {
+            "count": 202,
+            "min": 0,
+            "median": 0,
+            "max": 3
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 133,
+          "missingBeforeResult": 1,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 202,
+                "min": 0,
+                "median": 0,
+                "max": 3
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 16140,
+      "nameJa": "カモフラージュ",
+      "uses": 21,
+      "reliability": "confirmed",
+      "result": {
+        "count": 21,
+        "min": 616,
+        "median": 621,
+        "max": 663
+      },
+      "statuses": [
+        {
+          "statusId": "0x728",
+          "name": "カモフラージュ",
+          "timing": "onResult",
+          "count": 21,
+          "firstTarget": {
+            "count": 21,
+            "min": 616,
+            "median": 621,
+            "max": 663
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 7,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 21,
+                "min": 616,
+                "median": 621,
+                "max": 663
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 16148,
+      "nameJa": "ネビュラ",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 16152,
+      "nameJa": "ボーライド",
+      "uses": 5,
+      "reliability": "reference",
+      "result": {
+        "count": 5,
+        "min": 617,
+        "median": 619,
+        "max": 623
+      },
+      "statuses": [
+        {
+          "statusId": "0x72C",
+          "name": "ボーライド",
+          "timing": "onUse",
+          "count": 5,
+          "firstTarget": {
+            "count": 5,
+            "min": 0,
+            "median": 0,
+            "max": 0
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 7,
+          "missingBeforeResult": 0,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 5,
+                "min": 0,
+                "median": 0,
+                "max": 0
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 16160,
+      "nameJa": "ハート・オブ・ライト",
+      "uses": 9,
+      "reliability": "reference",
+      "result": {
+        "count": 9,
+        "min": 613,
+        "median": 620,
+        "max": 662
+      },
+      "statuses": [
+        {
+          "statusId": "0x72F",
+          "name": "ハート・オブ・ライト",
+          "timing": "onResult",
+          "count": 33,
+          "firstTarget": {
+            "count": 9,
+            "min": 613,
+            "median": 620,
+            "max": 662
+          },
+          "stepMs": 133,
+          "maxTargets": 8,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 13,
+          "holders": "party",
+          "firstIsSelf": 4,
+          "multiTargetUses": 4,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 9,
+                "min": 613,
+                "median": 620,
+                "max": 662
+              }
+            },
+            {
+              "order": 2,
+              "range": {
+                "count": 4,
+                "min": 752,
+                "median": 775,
+                "max": 799
+              }
+            },
+            {
+              "order": 3,
+              "range": {
+                "count": 4,
+                "min": 886,
+                "median": 908,
+                "max": 930
+              }
+            },
+            {
+              "order": 4,
+              "range": {
+                "count": 4,
+                "min": 1019,
+                "median": 1041,
+                "max": 1062
+              }
+            },
+            {
+              "order": 5,
+              "range": {
+                "count": 4,
+                "min": 1155,
+                "median": 1179,
+                "max": 1200
+              }
+            },
+            {
+              "order": 6,
+              "range": {
+                "count": 4,
+                "min": 1290,
+                "median": 1309,
+                "max": 1330
+              }
+            },
+            {
+              "order": 7,
+              "range": {
+                "count": 3,
+                "min": 1421,
+                "median": 1426,
+                "max": 1462
+              }
+            },
+            {
+              "order": 8,
+              "range": {
+                "count": 1,
+                "min": 1559,
+                "median": 1559,
+                "max": 1559
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 16161,
+      "nameJa": "ハート・オブ・ストーン",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 16464,
+      "nameJa": "原初の猛り",
+      "uses": 5,
+      "reliability": "reference",
+      "result": {
+        "count": 4,
+        "min": 616,
+        "median": 618,
+        "max": 619
+      },
+      "statuses": [
+        {
+          "statusId": "0x741",
+          "name": "原初の猛り",
+          "timing": "onResult",
+          "count": 4,
+          "firstTarget": {
+            "count": 4,
+            "min": 616,
+            "median": 618,
+            "max": 619
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 0,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 4,
+                "min": 616,
+                "median": 618,
+                "max": 619
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0x742",
+          "name": "原初の猛り［被］",
+          "timing": "onResult",
+          "count": 4,
+          "firstTarget": {
+            "count": 4,
+            "min": 616,
+            "median": 618,
+            "max": 619
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 1,
+          "holders": "ally",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 4,
+                "min": 616,
+                "median": 618,
+                "max": 619
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0xA77",
+          "name": "原初の血潮",
+          "timing": "onResult",
+          "count": 4,
+          "firstTarget": {
+            "count": 4,
+            "min": 616,
+            "median": 618,
+            "max": 619
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 1,
+          "holders": "ally",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 4,
+                "min": 616,
+                "median": 618,
+                "max": 619
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0xA78",
+          "name": "原初の血煙",
+          "timing": "onResult",
+          "count": 4,
+          "firstTarget": {
+            "count": 4,
+            "min": 616,
+            "median": 618,
+            "max": 619
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 1,
+          "holders": "ally",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 4,
+                "min": 616,
+                "median": 618,
+                "max": 619
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 4,
+        "min": 616,
+        "median": 618,
+        "max": 619
+      },
+      "shieldTiming": "onResult"
+    },
+    {
+      "id": 16471,
+      "nameJa": "ダークミッショナリー",
+      "uses": 1,
+      "reliability": "few",
+      "result": {
+        "count": 1,
+        "min": 667,
+        "median": 667,
+        "max": 667
+      },
+      "statuses": [
+        {
+          "statusId": "0x766",
+          "name": "ダークミッショナリー",
+          "timing": "onResult",
+          "count": 8,
+          "firstTarget": {
+            "count": 1,
+            "min": 667,
+            "median": 667,
+            "max": 667
+          },
+          "stepMs": 135,
+          "maxTargets": 8,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 4,
+          "holders": "party",
+          "firstIsSelf": 1,
+          "multiTargetUses": 1,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 1,
+                "min": 667,
+                "median": 667,
+                "max": 667
+              }
+            },
+            {
+              "order": 2,
+              "range": {
+                "count": 1,
+                "min": 802,
+                "median": 802,
+                "max": 802
+              }
+            },
+            {
+              "order": 3,
+              "range": {
+                "count": 1,
+                "min": 937,
+                "median": 937,
+                "max": 937
+              }
+            },
+            {
+              "order": 4,
+              "range": {
+                "count": 1,
+                "min": 1068,
+                "median": 1068,
+                "max": 1068
+              }
+            },
+            {
+              "order": 5,
+              "range": {
+                "count": 1,
+                "min": 1204,
+                "median": 1204,
+                "max": 1204
+              }
+            },
+            {
+              "order": 6,
+              "range": {
+                "count": 1,
+                "min": 1336,
+                "median": 1336,
+                "max": 1336
+              }
+            },
+            {
+              "order": 7,
+              "range": {
+                "count": 1,
+                "min": 1472,
+                "median": 1472,
+                "max": 1472
+              }
+            },
+            {
+              "order": 8,
+              "range": {
+                "count": 1,
+                "min": 1604,
+                "median": 1604,
+                "max": 1604
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 16536,
+      "nameJa": "テンパランス",
+      "uses": 17,
+      "reliability": "confirmed",
+      "result": {
+        "count": 17,
+        "min": 617,
+        "median": 620,
+        "max": 625
+      },
+      "statuses": [
+        {
+          "statusId": "0x750",
+          "name": "テンパランス",
+          "timing": "onResult",
+          "count": 17,
+          "firstTarget": {
+            "count": 17,
+            "min": 617,
+            "median": 620,
+            "max": 625
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 21,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 17,
+                "min": 617,
+                "median": 620,
+                "max": 625
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0xF29",
+          "name": "ディヴァインカレス実行可",
+          "timing": "onUse",
+          "count": 17,
+          "firstTarget": {
+            "count": 17,
+            "min": 0,
+            "median": 0,
+            "max": 2
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 21,
+          "missingBeforeResult": 0,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 17,
+                "min": 0,
+                "median": 0,
+                "max": 2
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 16538,
+      "nameJa": "フェイイルミネーション",
+      "uses": 4,
+      "reliability": "reference",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 16546,
+      "nameJa": "コンソレイション",
+      "uses": 4,
+      "reliability": "reference",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 16547,
+      "nameJa": "コンソレイション",
+      "uses": 4,
+      "reliability": "reference",
+      "result": {
+        "count": 2,
+        "min": 889,
+        "median": 892,
+        "max": 895
+      },
+      "statuses": [
+        {
+          "statusId": "0x77D",
+          "name": "セラフィックヴェール",
+          "timing": "onUse",
+          "count": 2,
+          "firstTarget": {
+            "count": 2,
+            "min": 0,
+            "median": 1,
+            "max": 1
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 3,
+          "missingBeforeResult": 0,
+          "holders": "ally",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 2,
+                "min": 0,
+                "median": 1,
+                "max": 1
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 16548,
+      "nameJa": "セラフィックヴェール",
+      "uses": 8,
+      "reliability": "reference",
+      "result": {
+        "count": 7,
+        "min": 1021,
+        "median": 1025,
+        "max": 1027
+      },
+      "statuses": [
+        {
+          "statusId": "0x77D",
+          "name": "セラフィックヴェール",
+          "timing": "onUse",
+          "count": 7,
+          "firstTarget": {
+            "count": 7,
+            "min": 0,
+            "median": 4,
+            "max": 4
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 8,
+          "missingBeforeResult": 0,
+          "holders": "ally",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 7,
+                "min": 0,
+                "median": 4,
+                "max": 4
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 3,
+        "min": 0,
+        "median": 2,
+        "max": 4
+      },
+      "shieldTiming": "onUse"
+    },
+    {
+      "id": 16551,
+      "nameJa": "セラフィックイルミネーション",
+      "uses": 1,
+      "reliability": "few",
+      "result": {
+        "count": 1,
+        "min": 1030,
+        "median": 1030,
+        "max": 1030
+      },
+      "statuses": [
+        {
+          "statusId": "0x753",
+          "name": "セラフィックイルミネーション",
+          "timing": "onResult",
+          "count": 1,
+          "firstTarget": {
+            "count": 1,
+            "min": 1030,
+            "median": 1030,
+            "max": 1030
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 0,
+          "holders": "ally",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 1,
+                "min": 1030,
+                "median": 1030,
+                "max": 1030
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 16556,
+      "nameJa": "星天交差",
+      "uses": 3,
+      "reliability": "reference",
+      "result": {
+        "count": 3,
+        "min": 620,
+        "median": 625,
+        "max": 662
+      },
+      "statuses": [
+        {
+          "statusId": "0x761",
+          "name": "星天交差",
+          "timing": "onUse",
+          "count": 3,
+          "firstTarget": {
+            "count": 3,
+            "min": 0,
+            "median": 0,
+            "max": 2
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 3,
+          "missingBeforeResult": 0,
+          "holders": "party",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 3,
+                "min": 0,
+                "median": 0,
+                "max": 2
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 3,
+        "min": 0,
+        "median": 0,
+        "max": 2
+      },
+      "shieldTiming": "onUse"
+    },
+    {
+      "id": 16559,
+      "nameJa": "ニュートラルセクト",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 16889,
+      "nameJa": "タクティシャン",
+      "uses": 16,
+      "reliability": "confirmed",
+      "result": {
+        "count": 16,
+        "min": 618,
+        "median": 623,
+        "max": 667
+      },
+      "statuses": [
+        {
+          "statusId": "0x79F",
+          "name": "タクティシャン",
+          "timing": "onResult",
+          "count": 16,
+          "firstTarget": {
+            "count": 16,
+            "min": 618,
+            "median": 623,
+            "max": 667
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 0,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 16,
+                "min": 618,
+                "median": 623,
+                "max": 667
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 18304,
+      "nameJa": "ゴブスキン",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 18315,
+      "nameJa": "カクトガード",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 23273,
+      "nameJa": "玄結界",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 23280,
+      "nameJa": "ドラゴンフォース",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 24291,
+      "nameJa": "エウクラシア・ディアグノシス",
+      "uses": 29,
+      "reliability": "confirmed",
+      "result": {
+        "count": 29,
+        "min": 661,
+        "median": 666,
+        "max": 669
+      },
+      "statuses": [
+        {
+          "statusId": "0xA2F",
+          "name": "エウクラシア・ディアグノシス",
+          "timing": "onUse",
+          "count": 29,
+          "firstTarget": {
+            "count": 29,
+            "min": 0,
+            "median": 0,
+            "max": 2
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 32,
+          "missingBeforeResult": 1,
+          "holders": "party",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 29,
+                "min": 0,
+                "median": 0,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0xA30",
+          "name": "エウクラシア・ディアグノシス［強］",
+          "timing": "onUse",
+          "count": 8,
+          "firstTarget": {
+            "count": 8,
+            "min": 0,
+            "median": 0,
+            "max": 1
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 8,
+          "missingBeforeResult": 0,
+          "holders": "party",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 8,
+                "min": 0,
+                "median": 0,
+                "max": 1
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 27,
+        "min": 0,
+        "median": 0,
+        "max": 2
+      },
+      "shieldTiming": "onUse"
+    },
+    {
+      "id": 24292,
+      "nameJa": "エウクラシア・プログノシス",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 24298,
+      "nameJa": "ケーラコレ",
+      "uses": 63,
+      "reliability": "confirmed",
+      "result": {
+        "count": 63,
+        "min": 794,
+        "median": 799,
+        "max": 803
+      },
+      "statuses": [
+        {
+          "statusId": "0xA3A",
+          "name": "ケーラコレ",
+          "timing": "onResult",
+          "count": 111,
+          "firstTarget": {
+            "count": 63,
+            "min": 794,
+            "median": 799,
+            "max": 803
+          },
+          "stepMs": 133,
+          "maxTargets": 8,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 85,
+          "holders": "party",
+          "firstIsSelf": 13,
+          "multiTargetUses": 13,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 63,
+                "min": 794,
+                "median": 799,
+                "max": 803
+              }
+            },
+            {
+              "order": 2,
+              "range": {
+                "count": 13,
+                "min": 930,
+                "median": 934,
+                "max": 937
+              }
+            },
+            {
+              "order": 3,
+              "range": {
+                "count": 9,
+                "min": 1060,
+                "median": 1067,
+                "max": 1068
+              }
+            },
+            {
+              "order": 4,
+              "range": {
+                "count": 9,
+                "min": 1196,
+                "median": 1200,
+                "max": 1203
+              }
+            },
+            {
+              "order": 5,
+              "range": {
+                "count": 8,
+                "min": 1328,
+                "median": 1333,
+                "max": 1339
+              }
+            },
+            {
+              "order": 6,
+              "range": {
+                "count": 3,
+                "min": 1465,
+                "median": 1467,
+                "max": 1468
+              }
+            },
+            {
+              "order": 7,
+              "range": {
+                "count": 3,
+                "min": 1597,
+                "median": 1599,
+                "max": 1603
+              }
+            },
+            {
+              "order": 8,
+              "range": {
+                "count": 3,
+                "min": 1733,
+                "median": 1734,
+                "max": 1734
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0xB7A",
+          "name": "ケーラコレ［回］",
+          "timing": "onResult",
+          "count": 111,
+          "firstTarget": {
+            "count": 63,
+            "min": 794,
+            "median": 799,
+            "max": 803
+          },
+          "stepMs": 133,
+          "maxTargets": 8,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 85,
+          "holders": "party",
+          "firstIsSelf": 13,
+          "multiTargetUses": 13,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 63,
+                "min": 794,
+                "median": 799,
+                "max": 803
+              }
+            },
+            {
+              "order": 2,
+              "range": {
+                "count": 13,
+                "min": 930,
+                "median": 934,
+                "max": 937
+              }
+            },
+            {
+              "order": 3,
+              "range": {
+                "count": 9,
+                "min": 1060,
+                "median": 1067,
+                "max": 1068
+              }
+            },
+            {
+              "order": 4,
+              "range": {
+                "count": 9,
+                "min": 1196,
+                "median": 1200,
+                "max": 1203
+              }
+            },
+            {
+              "order": 5,
+              "range": {
+                "count": 8,
+                "min": 1328,
+                "median": 1333,
+                "max": 1339
+              }
+            },
+            {
+              "order": 6,
+              "range": {
+                "count": 3,
+                "min": 1465,
+                "median": 1467,
+                "max": 1468
+              }
+            },
+            {
+              "order": 7,
+              "range": {
+                "count": 3,
+                "min": 1597,
+                "median": 1599,
+                "max": 1603
+              }
+            },
+            {
+              "order": 8,
+              "range": {
+                "count": 3,
+                "min": 1733,
+                "median": 1734,
+                "max": 1734
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 24303,
+      "nameJa": "タウロコレ",
+      "uses": 2,
+      "reliability": "few",
+      "result": {
+        "count": 2,
+        "min": 664,
+        "median": 665,
+        "max": 667
+      },
+      "statuses": [
+        {
+          "statusId": "0xA3B",
+          "name": "タウロコレ",
+          "timing": "onResult",
+          "count": 2,
+          "firstTarget": {
+            "count": 2,
+            "min": 664,
+            "median": 665,
+            "max": 667
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 1,
+          "holders": "party",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 2,
+                "min": 664,
+                "median": 665,
+                "max": 667
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 24305,
+      "nameJa": "ハイマ",
+      "uses": 6,
+      "reliability": "reference",
+      "result": {
+        "count": 6,
+        "min": 748,
+        "median": 754,
+        "max": 757
+      },
+      "statuses": [
+        {
+          "statusId": "0xA34",
+          "name": "ハイマ",
+          "timing": "onResult",
+          "count": 6,
+          "firstTarget": {
+            "count": 6,
+            "min": 748,
+            "median": 754,
+            "max": 757
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 7,
+          "holders": "party",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 6,
+                "min": 748,
+                "median": 754,
+                "max": 757
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0xA52",
+          "name": "ハイマの印",
+          "timing": "mixed",
+          "count": 6,
+          "firstTarget": {
+            "count": 6,
+            "min": 1,
+            "median": 43,
+            "max": 133
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 7,
+          "missingBeforeResult": 0,
+          "holders": "party",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 6,
+                "min": 1,
+                "median": 43,
+                "max": 133
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 5,
+        "min": 748,
+        "median": 754,
+        "max": 757
+      },
+      "shieldTiming": "onResult"
+    },
+    {
+      "id": 24310,
+      "nameJa": "ホーリズム",
+      "uses": 5,
+      "reliability": "reference",
+      "result": {
+        "count": 5,
+        "min": 660,
+        "median": 664,
+        "max": 668
+      },
+      "statuses": [
+        {
+          "statusId": "0xBBB",
+          "name": "ホーリズム",
+          "timing": "onUse",
+          "count": 5,
+          "firstTarget": {
+            "count": 5,
+            "min": 0,
+            "median": 0,
+            "max": 0
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 10,
+          "missingBeforeResult": 0,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 5,
+                "min": 0,
+                "median": 0,
+                "max": 0
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0xD25",
+          "name": "ホーリズム［バリア］",
+          "timing": "onUse",
+          "count": 5,
+          "firstTarget": {
+            "count": 5,
+            "min": 0,
+            "median": 0,
+            "max": 0
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 10,
+          "missingBeforeResult": 0,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 5,
+                "min": 0,
+                "median": 0,
+                "max": 0
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 5,
+        "min": 0,
+        "median": 0,
+        "max": 0
+      },
+      "shieldTiming": "onUse"
+    },
+    {
+      "id": 24311,
+      "nameJa": "パンハイマ",
+      "uses": 7,
+      "reliability": "reference",
+      "result": {
+        "count": 7,
+        "min": 662,
+        "median": 663,
+        "max": 670
+      },
+      "statuses": [
+        {
+          "statusId": "0xA35",
+          "name": "パンハイマ",
+          "timing": "onResult",
+          "count": 16,
+          "firstTarget": {
+            "count": 7,
+            "min": 662,
+            "median": 663,
+            "max": 670
+          },
+          "stepMs": 133,
+          "maxTargets": 5,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 6,
+          "holders": "party",
+          "firstIsSelf": 3,
+          "multiTargetUses": 3,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 7,
+                "min": 662,
+                "median": 663,
+                "max": 670
+              }
+            },
+            {
+              "order": 2,
+              "range": {
+                "count": 3,
+                "min": 800,
+                "median": 801,
+                "max": 803
+              }
+            },
+            {
+              "order": 3,
+              "range": {
+                "count": 2,
+                "min": 931,
+                "median": 934,
+                "max": 937
+              }
+            },
+            {
+              "order": 4,
+              "range": {
+                "count": 2,
+                "min": 1064,
+                "median": 1066,
+                "max": 1069
+              }
+            },
+            {
+              "order": 5,
+              "range": {
+                "count": 2,
+                "min": 1198,
+                "median": 1199,
+                "max": 1200
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0xA53",
+          "name": "パンハイマの印",
+          "timing": "mixed",
+          "count": 16,
+          "firstTarget": {
+            "count": 7,
+            "min": 45,
+            "median": 501,
+            "max": 670
+          },
+          "stepMs": 132,
+          "maxTargets": 5,
+          "listedBeforeResult": 6,
+          "missingBeforeResult": 0,
+          "holders": "party",
+          "firstIsSelf": 3,
+          "multiTargetUses": 3,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 7,
+                "min": 45,
+                "median": 501,
+                "max": 670
+              }
+            },
+            {
+              "order": 2,
+              "range": {
+                "count": 3,
+                "min": 800,
+                "median": 801,
+                "max": 803
+              }
+            },
+            {
+              "order": 3,
+              "range": {
+                "count": 2,
+                "min": 931,
+                "median": 934,
+                "max": 937
+              }
+            },
+            {
+              "order": 4,
+              "range": {
+                "count": 2,
+                "min": 1025,
+                "median": 1047,
+                "max": 1069
+              }
+            },
+            {
+              "order": 5,
+              "range": {
+                "count": 2,
+                "min": 1198,
+                "median": 1199,
+                "max": 1200
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 16,
+        "min": 662,
+        "median": 800,
+        "max": 1200
+      },
+      "shieldTiming": "onResult"
+    },
+    {
+      "id": 24404,
+      "nameJa": "アルケインクレスト",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 25746,
+      "nameJa": "ホーリーシェルトロン",
+      "uses": 231,
+      "reliability": "confirmed",
+      "result": null,
+      "statuses": [
+        {
+          "statusId": "0xA72",
+          "name": "ホーリーシェルトロン",
+          "timing": "onUse",
+          "count": 231,
+          "firstTarget": {
+            "count": 231,
+            "min": 0,
+            "median": 0,
+            "max": 4
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 293,
+          "missingBeforeResult": 0,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 231,
+                "min": 0,
+                "median": 0,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0xA73",
+          "name": "ナイトの堅守",
+          "timing": "onUse",
+          "count": 231,
+          "firstTarget": {
+            "count": 231,
+            "min": 0,
+            "median": 0,
+            "max": 4
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 304,
+          "missingBeforeResult": 0,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 231,
+                "min": 0,
+                "median": 0,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0xA74",
+          "name": "ナイトの加護",
+          "timing": "onUse",
+          "count": 231,
+          "firstTarget": {
+            "count": 231,
+            "min": 0,
+            "median": 0,
+            "max": 4
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 289,
+          "missingBeforeResult": 0,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 231,
+                "min": 0,
+                "median": 0,
+                "max": 4
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 25751,
+      "nameJa": "原初の血気",
+      "uses": 203,
+      "reliability": "confirmed",
+      "result": {
+        "count": 203,
+        "min": 569,
+        "median": 576,
+        "max": 582
+      },
+      "statuses": [
+        {
+          "statusId": "0xA76",
+          "name": "原初の血気",
+          "timing": "onResult",
+          "count": 203,
+          "firstTarget": {
+            "count": 203,
+            "min": 569,
+            "median": 576,
+            "max": 582
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 28,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 203,
+                "min": 569,
+                "median": 576,
+                "max": 582
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0xA77",
+          "name": "原初の血潮",
+          "timing": "onResult",
+          "count": 203,
+          "firstTarget": {
+            "count": 203,
+            "min": 569,
+            "median": 576,
+            "max": 582
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 28,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 203,
+                "min": 569,
+                "median": 576,
+                "max": 582
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0xA78",
+          "name": "原初の血煙",
+          "timing": "onResult",
+          "count": 203,
+          "firstTarget": {
+            "count": 203,
+            "min": 569,
+            "median": 576,
+            "max": 582
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 28,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 203,
+                "min": 569,
+                "median": 576,
+                "max": 582
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 163,
+        "min": 569,
+        "median": 576,
+        "max": 582
+      },
+      "shieldTiming": "onResult"
+    },
+    {
+      "id": 25754,
+      "nameJa": "オブレーション",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 25758,
+      "nameJa": "ハート・オブ・コランダム",
+      "uses": 58,
+      "reliability": "confirmed",
+      "result": {
+        "count": 58,
+        "min": 662,
+        "median": 666,
+        "max": 670
+      },
+      "statuses": [
+        {
+          "statusId": "0xA7B",
+          "name": "ハート・オブ・コランダム",
+          "timing": "onResult",
+          "count": 58,
+          "firstTarget": {
+            "count": 58,
+            "min": 662,
+            "median": 666,
+            "max": 670
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 7,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 58,
+                "min": 662,
+                "median": 666,
+                "max": 670
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0xA7C",
+          "name": "クラリティー・オブ・コランダム",
+          "timing": "onResult",
+          "count": 58,
+          "firstTarget": {
+            "count": 58,
+            "min": 662,
+            "median": 666,
+            "max": 670
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 7,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 58,
+                "min": 662,
+                "median": 666,
+                "max": 670
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0xA7D",
+          "name": "カタルシス・オブ・コランダム",
+          "timing": "onResult",
+          "count": 58,
+          "firstTarget": {
+            "count": 58,
+            "min": 662,
+            "median": 666,
+            "max": 670
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 7,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 58,
+                "min": 662,
+                "median": 666,
+                "max": 670
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 25789,
+      "nameJa": "インプロビゼーション・フィニッシュ",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 25799,
+      "nameJa": "守りの光",
+      "uses": 1,
+      "reliability": "few",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 25841,
+      "nameJa": "守りの光",
+      "uses": 1,
+      "reliability": "few",
+      "result": {
+        "count": 1,
+        "min": 798,
+        "median": 798,
+        "max": 798
+      },
+      "statuses": [
+        {
+          "statusId": "0xA8E",
+          "name": "守りの光",
+          "timing": "onUse",
+          "count": 1,
+          "firstTarget": {
+            "count": 1,
+            "min": 2,
+            "median": 2,
+            "max": 2
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 1,
+          "missingBeforeResult": 0,
+          "holders": "ally",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 1,
+                "min": 2,
+                "median": 2,
+                "max": 2
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 1,
+        "min": 2,
+        "median": 2,
+        "max": 2
+      },
+      "shieldTiming": "onUse"
+    },
+    {
+      "id": 25857,
+      "nameJa": "バマジク",
+      "uses": 4,
+      "reliability": "reference",
+      "result": {
+        "count": 4,
+        "min": 619,
+        "median": 620,
+        "max": 623
+      },
+      "statuses": [
+        {
+          "statusId": "0xA93",
+          "name": "バマジク",
+          "timing": "onUse",
+          "count": 11,
+          "firstTarget": {
+            "count": 4,
+            "min": 0,
+            "median": 0,
+            "max": 1
+          },
+          "stepMs": 0,
+          "maxTargets": 8,
+          "listedBeforeResult": 14,
+          "missingBeforeResult": 0,
+          "holders": "party",
+          "firstIsSelf": 1,
+          "multiTargetUses": 1,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 4,
+                "min": 0,
+                "median": 0,
+                "max": 1
+              }
+            },
+            {
+              "order": 2,
+              "range": {
+                "count": 1,
+                "min": 0,
+                "median": 0,
+                "max": 0
+              }
+            },
+            {
+              "order": 3,
+              "range": {
+                "count": 1,
+                "min": 0,
+                "median": 0,
+                "max": 0
+              }
+            },
+            {
+              "order": 4,
+              "range": {
+                "count": 1,
+                "min": 0,
+                "median": 0,
+                "max": 0
+              }
+            },
+            {
+              "order": 5,
+              "range": {
+                "count": 1,
+                "min": 0,
+                "median": 0,
+                "max": 0
+              }
+            },
+            {
+              "order": 6,
+              "range": {
+                "count": 1,
+                "min": 0,
+                "median": 0,
+                "max": 0
+              }
+            },
+            {
+              "order": 7,
+              "range": {
+                "count": 1,
+                "min": 0,
+                "median": 0,
+                "max": 0
+              }
+            },
+            {
+              "order": 8,
+              "range": {
+                "count": 1,
+                "min": 0,
+                "median": 0,
+                "max": 0
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 25861,
+      "nameJa": "アクアヴェール",
+      "uses": 37,
+      "reliability": "confirmed",
+      "result": {
+        "count": 37,
+        "min": 616,
+        "median": 620,
+        "max": 625
+      },
+      "statuses": [
+        {
+          "statusId": "0xA94",
+          "name": "アクアヴェール",
+          "timing": "onResult",
+          "count": 37,
+          "firstTarget": {
+            "count": 37,
+            "min": 616,
+            "median": 620,
+            "max": 625
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 25,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 37,
+                "min": 616,
+                "median": 620,
+                "max": 625
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 25868,
+      "nameJa": "疾風怒濤の計",
+      "uses": 5,
+      "reliability": "reference",
+      "result": {
+        "count": 5,
+        "min": 618,
+        "median": 624,
+        "max": 664
+      },
+      "statuses": [
+        {
+          "statusId": "0xA97",
+          "name": "怒濤の計",
+          "timing": "onUse",
+          "count": 11,
+          "firstTarget": {
+            "count": 5,
+            "min": 0,
+            "median": 0,
+            "max": 0
+          },
+          "stepMs": 0,
+          "maxTargets": 3,
+          "listedBeforeResult": 17,
+          "missingBeforeResult": 0,
+          "holders": "party",
+          "firstIsSelf": 3,
+          "multiTargetUses": 3,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 5,
+                "min": 0,
+                "median": 0,
+                "max": 0
+              }
+            },
+            {
+              "order": 2,
+              "range": {
+                "count": 3,
+                "min": 0,
+                "median": 0,
+                "max": 0
+              }
+            },
+            {
+              "order": 3,
+              "range": {
+                "count": 3,
+                "min": 0,
+                "median": 0,
+                "max": 0
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0xA98",
+          "name": "疾風の計",
+          "timing": "onUse",
+          "count": 11,
+          "firstTarget": {
+            "count": 5,
+            "min": 0,
+            "median": 0,
+            "max": 0
+          },
+          "stepMs": 0,
+          "maxTargets": 3,
+          "listedBeforeResult": 17,
+          "missingBeforeResult": 0,
+          "holders": "party",
+          "firstIsSelf": 3,
+          "multiTargetUses": 3,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 5,
+                "min": 0,
+                "median": 0,
+                "max": 0
+              }
+            },
+            {
+              "order": 2,
+              "range": {
+                "count": 3,
+                "min": 0,
+                "median": 0,
+                "max": 0
+              }
+            },
+            {
+              "order": 3,
+              "range": {
+                "count": 3,
+                "min": 0,
+                "median": 0,
+                "max": 0
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 25873,
+      "nameJa": "エクザルテーション",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 34575,
+      "nameJa": "フォースフィールド",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 34685,
+      "nameJa": "テンペラコート",
+      "uses": 5,
+      "reliability": "reference",
+      "result": null,
+      "statuses": [
+        {
+          "statusId": "0xE66",
+          "name": "テンペラコート",
+          "timing": "onUse",
+          "count": 5,
+          "firstTarget": {
+            "count": 5,
+            "min": 0,
+            "median": 0,
+            "max": 1
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 6,
+          "missingBeforeResult": 0,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 5,
+                "min": 0,
+                "median": 0,
+                "max": 1
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 5,
+        "min": 0,
+        "median": 0,
+        "max": 1
+      },
+      "shieldTiming": "onUse"
+    },
+    {
+      "id": 34686,
+      "nameJa": "テンペラグラッサ",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 36920,
+      "nameJa": "エクストリームガード",
+      "uses": 21,
+      "reliability": "confirmed",
+      "result": {
+        "count": 21,
+        "min": 524,
+        "median": 532,
+        "max": 537
+      },
+      "statuses": [
+        {
+          "statusId": "0xEF5",
+          "name": "エクストリームガード",
+          "timing": "onResult",
+          "count": 21,
+          "firstTarget": {
+            "count": 21,
+            "min": 524,
+            "median": 532,
+            "max": 537
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 2,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 21,
+                "min": 524,
+                "median": 532,
+                "max": 537
+              }
+            }
+          ]
+        },
+        {
+          "statusId": "0xEF6",
+          "name": "エクストリームガード［バリア］",
+          "timing": "onResult",
+          "count": 21,
+          "firstTarget": {
+            "count": 21,
+            "min": 524,
+            "median": 532,
+            "max": 537
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 2,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 21,
+                "min": 524,
+                "median": 532,
+                "max": 537
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 19,
+        "min": 524,
+        "median": 532,
+        "max": 537
+      },
+      "shieldTiming": "onResult"
+    },
+    {
+      "id": 36923,
+      "nameJa": "ダムネーション",
+      "uses": 34,
+      "reliability": "confirmed",
+      "result": {
+        "count": 33,
+        "min": 615,
+        "median": 619,
+        "max": 626
+      },
+      "statuses": [
+        {
+          "statusId": "0xEF8",
+          "name": "ダムネーション",
+          "timing": "onResult",
+          "count": 33,
+          "firstTarget": {
+            "count": 33,
+            "min": 615,
+            "median": 619,
+            "max": 626
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 3,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 33,
+                "min": 615,
+                "median": 619,
+                "max": 626
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 36927,
+      "nameJa": "シャドウヴィジル",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 36935,
+      "nameJa": "グレートネビュラ",
+      "uses": 10,
+      "reliability": "confirmed",
+      "result": {
+        "count": 10,
+        "min": 529,
+        "median": 532,
+        "max": 537
+      },
+      "statuses": [
+        {
+          "statusId": "0xEFE",
+          "name": "グレートネビュラ",
+          "timing": "onResult",
+          "count": 10,
+          "firstTarget": {
+            "count": 10,
+            "min": 529,
+            "median": 532,
+            "max": 537
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 3,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 10,
+                "min": 529,
+                "median": 532,
+                "max": 537
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 36962,
+      "nameJa": "天眼通",
+      "uses": 100,
+      "reliability": "confirmed",
+      "result": {
+        "count": 99,
+        "min": 613,
+        "median": 621,
+        "max": 666
+      },
+      "statuses": [
+        {
+          "statusId": "0xF0D",
+          "name": "天眼通",
+          "timing": "onUse",
+          "count": 100,
+          "firstTarget": {
+            "count": 100,
+            "min": 0,
+            "median": 0,
+            "max": 3
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 130,
+          "missingBeforeResult": 2,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 100,
+                "min": 0,
+                "median": 0,
+                "max": 3
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 37011,
+      "nameJa": "ディヴァインカレス",
+      "uses": 16,
+      "reliability": "confirmed",
+      "result": {
+        "count": 15,
+        "min": 1017,
+        "median": 1021,
+        "max": 1061
+      },
+      "statuses": [
+        {
+          "statusId": "0xF3F",
+          "name": "ディヴァインカレス［バリア］",
+          "timing": "onUse",
+          "count": 20,
+          "firstTarget": {
+            "count": 16,
+            "min": 0,
+            "median": 0,
+            "max": 2
+          },
+          "stepMs": 0,
+          "maxTargets": 2,
+          "listedBeforeResult": 27,
+          "missingBeforeResult": 5,
+          "holders": "party",
+          "firstIsSelf": 4,
+          "multiTargetUses": 4,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 16,
+                "min": 0,
+                "median": 0,
+                "max": 2
+              }
+            },
+            {
+              "order": 2,
+              "range": {
+                "count": 4,
+                "min": 0,
+                "median": 0,
+                "max": 2
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 19,
+        "min": 0,
+        "median": 0,
+        "max": 2
+      },
+      "shieldTiming": "onUse"
+    },
+    {
+      "id": 37013,
+      "nameJa": "意気軒昂の策",
+      "uses": 19,
+      "reliability": "confirmed",
+      "result": {
+        "count": 9,
+        "min": 1106,
+        "median": 1108,
+        "max": 1110
+      },
+      "statuses": [
+        {
+          "statusId": "0x129",
+          "name": "鼓舞",
+          "timing": "onUse",
+          "count": 26,
+          "firstTarget": {
+            "count": 11,
+            "min": 0,
+            "median": 0,
+            "max": 2
+          },
+          "stepMs": 0,
+          "maxTargets": 3,
+          "listedBeforeResult": 40,
+          "missingBeforeResult": 0,
+          "holders": "party",
+          "firstIsSelf": 8,
+          "multiTargetUses": 8,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 11,
+                "min": 0,
+                "median": 0,
+                "max": 2
+              }
+            },
+            {
+              "order": 2,
+              "range": {
+                "count": 8,
+                "min": 0,
+                "median": 0,
+                "max": 2
+              }
+            },
+            {
+              "order": 3,
+              "range": {
+                "count": 7,
+                "min": 0,
+                "median": 0,
+                "max": 2
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 24,
+        "min": 0,
+        "median": 0,
+        "max": 2
+      },
+      "shieldTiming": "onUse"
+    },
+    {
+      "id": 37015,
+      "nameJa": "マニフェステーション",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 37016,
+      "nameJa": "アクセッション",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 37025,
+      "nameJa": "ビエルゴの塔",
+      "uses": 4,
+      "reliability": "reference",
+      "result": {
+        "count": 4,
+        "min": 618,
+        "median": 621,
+        "max": 623
+      },
+      "statuses": [
+        {
+          "statusId": "0xF34",
+          "name": "ビエルゴの塔",
+          "timing": "onResult",
+          "count": 4,
+          "firstTarget": {
+            "count": 4,
+            "min": 618,
+            "median": 621,
+            "max": 623
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 1,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 4,
+                "min": 618,
+                "median": 621,
+                "max": 623
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 4,
+        "min": 618,
+        "median": 621,
+        "max": 623
+      },
+      "shieldTiming": "onResult"
+    },
+    {
+      "id": 37027,
+      "nameJa": "世界樹の幹",
+      "uses": 4,
+      "reliability": "reference",
+      "result": {
+        "count": 4,
+        "min": 618,
+        "median": 640,
+        "max": 661
+      },
+      "statuses": [
+        {
+          "statusId": "0xF32",
+          "name": "世界樹の幹",
+          "timing": "onResult",
+          "count": 4,
+          "firstTarget": {
+            "count": 4,
+            "min": 618,
+            "median": 640,
+            "max": 661
+          },
+          "stepMs": null,
+          "maxTargets": 1,
+          "listedBeforeResult": 0,
+          "missingBeforeResult": 1,
+          "holders": "self",
+          "firstIsSelf": 0,
+          "multiTargetUses": 0,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 4,
+                "min": 618,
+                "median": 640,
+                "max": 661
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 37031,
+      "nameJa": "サンサイン",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 37034,
+      "nameJa": "エウクラシア・プログノシスII",
+      "uses": 35,
+      "reliability": "confirmed",
+      "result": {
+        "count": 34,
+        "min": 927,
+        "median": 932,
+        "max": 938
+      },
+      "statuses": [
+        {
+          "statusId": "0xA31",
+          "name": "エウクラシア・プログノシス",
+          "timing": "onUse",
+          "count": 113,
+          "firstTarget": {
+            "count": 34,
+            "min": 0,
+            "median": 0,
+            "max": 3
+          },
+          "stepMs": 0,
+          "maxTargets": 8,
+          "listedBeforeResult": 206,
+          "missingBeforeResult": 15,
+          "holders": "party",
+          "firstIsSelf": 22,
+          "multiTargetUses": 22,
+          "byOrder": [
+            {
+              "order": 1,
+              "range": {
+                "count": 34,
+                "min": 0,
+                "median": 0,
+                "max": 3
+              }
+            },
+            {
+              "order": 2,
+              "range": {
+                "count": 22,
+                "min": 0,
+                "median": 0,
+                "max": 3
+              }
+            },
+            {
+              "order": 3,
+              "range": {
+                "count": 18,
+                "min": 0,
+                "median": 1,
+                "max": 3
+              }
+            },
+            {
+              "order": 4,
+              "range": {
+                "count": 17,
+                "min": 0,
+                "median": 1,
+                "max": 3
+              }
+            },
+            {
+              "order": 5,
+              "range": {
+                "count": 14,
+                "min": 0,
+                "median": 0,
+                "max": 2
+              }
+            },
+            {
+              "order": 6,
+              "range": {
+                "count": 3,
+                "min": 0,
+                "median": 0,
+                "max": 0
+              }
+            },
+            {
+              "order": 7,
+              "range": {
+                "count": 3,
+                "min": 0,
+                "median": 0,
+                "max": 0
+              }
+            },
+            {
+              "order": 8,
+              "range": {
+                "count": 2,
+                "min": 0,
+                "median": 0,
+                "max": 1
+              }
+            }
+          ]
+        }
+      ],
+      "shieldRise": {
+        "count": 105,
+        "min": 0,
+        "median": 0,
+        "max": 3
+      },
+      "shieldTiming": "onUse"
+    },
+    {
+      "id": 44886,
+      "nameJa": "魔獣技",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 44896,
+      "nameJa": "ビーストスキン",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 44897,
+      "nameJa": "ヴァイルスキン",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 44899,
+      "nameJa": "シードサワー",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    },
+    {
+      "id": 44901,
+      "nameJa": "スケイルスキン",
+      "uses": 0,
+      "reliability": "noRecord",
+      "result": null,
+      "statuses": [],
+      "shieldRise": null,
+      "shieldTiming": null
+    }
+  ],
+  "damage": [
+    {
+      "action": 7535,
+      "phase": "beforeApplied",
+      "fromUseMs": 44,
+      "fromAppliedMs": -973,
+      "ratio": 1.02,
+      "reducedRatio": 0.9,
+      "spread": 0.04,
+      "samples": 60,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 24298,
+      "phase": "beforeApplied",
+      "fromUseMs": 45,
+      "fromAppliedMs": -758,
+      "ratio": 1,
+      "reducedRatio": 0.96,
+      "spread": 0.02,
+      "samples": 6,
+      "appliedBeforeLanding": true,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7531,
+      "phase": "beforeApplied",
+      "fromUseMs": 268,
+      "fromAppliedMs": -354,
+      "ratio": 1.02,
+      "reducedRatio": 0.81,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7549,
+      "phase": "beforeApplied",
+      "fromUseMs": 178,
+      "fromAppliedMs": -353,
+      "ratio": 1.04,
+      "reducedRatio": 0.93,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": true,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7549,
+      "phase": "beforeApplied",
+      "fromUseMs": 358,
+      "fromAppliedMs": -176,
+      "ratio": 0.99,
+      "reducedRatio": 0.93,
+      "spread": 0.03,
+      "samples": 42,
+      "appliedBeforeLanding": true,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 36923,
+      "phase": "beforeApplied",
+      "fromUseMs": 532,
+      "fromAppliedMs": -86,
+      "ratio": 1.04,
+      "reducedRatio": 0.67,
+      "spread": 0.04,
+      "samples": 60,
+      "appliedBeforeLanding": true,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 801,
+      "fromAppliedMs": 180,
+      "ratio": 0.89,
+      "reducedRatio": 0.9,
+      "spread": 0.01,
+      "samples": 7,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 180,
+      "fromAppliedMs": 180,
+      "ratio": 0.7,
+      "reducedRatio": 0.72,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 16889,
+      "phase": "afterApplied",
+      "fromUseMs": 848,
+      "fromAppliedMs": 224,
+      "ratio": 0.89,
+      "reducedRatio": 0.88,
+      "spread": 0.05,
+      "samples": 6,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": 71
+    },
+    {
+      "action": 7549,
+      "phase": "afterApplied",
+      "fromUseMs": 758,
+      "fromAppliedMs": 227,
+      "ratio": 0.85,
+      "reducedRatio": 0.93,
+      "spread": 0.03,
+      "samples": 42,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7549,
+      "phase": "afterApplied",
+      "fromUseMs": 802,
+      "fromAppliedMs": 268,
+      "ratio": 0.91,
+      "reducedRatio": 0.93,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 1250,
+      "fromAppliedMs": 493,
+      "ratio": 0.9,
+      "reducedRatio": 0.9,
+      "spread": 0.04,
+      "samples": 60,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7531,
+      "phase": "afterApplied",
+      "fromUseMs": 1115,
+      "fromAppliedMs": 495,
+      "ratio": 0.84,
+      "reducedRatio": 0.81,
+      "spread": 0.04,
+      "samples": 60,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 1245,
+      "fromAppliedMs": 622,
+      "ratio": 0.9,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 26,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 668,
+      "fromAppliedMs": 668,
+      "ratio": 0.69,
+      "reducedRatio": 0.72,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 1334,
+      "fromAppliedMs": 711,
+      "ratio": 0.89,
+      "reducedRatio": 0.9,
+      "spread": 0.04,
+      "samples": 8,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 715,
+      "fromAppliedMs": 714,
+      "ratio": 0.7,
+      "reducedRatio": 0.72,
+      "spread": 0.05,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 1604,
+      "fromAppliedMs": 717,
+      "ratio": 0.89,
+      "reducedRatio": 0.9,
+      "spread": 0.04,
+      "samples": 60,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 24298,
+      "phase": "afterApplied",
+      "fromUseMs": 1647,
+      "fromAppliedMs": 848,
+      "ratio": 1.07,
+      "reducedRatio": 0.96,
+      "spread": 0.06,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 1871,
+      "fromAppliedMs": 850,
+      "ratio": 0.9,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 8,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7531,
+      "phase": "afterApplied",
+      "fromUseMs": 1471,
+      "fromAppliedMs": 851,
+      "ratio": 0.84,
+      "reducedRatio": 0.81,
+      "spread": 0.04,
+      "samples": 60,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 1516,
+      "fromAppliedMs": 897,
+      "ratio": 0.92,
+      "reducedRatio": 0.9,
+      "spread": 0.02,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 937,
+      "fromAppliedMs": 937,
+      "ratio": 0.71,
+      "reducedRatio": 0.72,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 980,
+      "fromAppliedMs": 980,
+      "ratio": 0.76,
+      "reducedRatio": 0.72,
+      "spread": 0.03,
+      "samples": 42,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 2359,
+      "fromAppliedMs": 1069,
+      "ratio": 0.85,
+      "reducedRatio": 0.9,
+      "spread": 0.04,
+      "samples": 60,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7531,
+      "phase": "afterApplied",
+      "fromUseMs": 1693,
+      "fromAppliedMs": 1069,
+      "ratio": 0.82,
+      "reducedRatio": 0.81,
+      "spread": 0.05,
+      "samples": 6,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 1111,
+      "fromAppliedMs": 1110,
+      "ratio": 0.73,
+      "reducedRatio": 0.72,
+      "spread": 0.03,
+      "samples": 42,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 1112,
+      "fromAppliedMs": 1112,
+      "ratio": 0.7,
+      "reducedRatio": 0.72,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7531,
+      "phase": "afterApplied",
+      "fromUseMs": 1738,
+      "fromAppliedMs": 1116,
+      "ratio": 0.82,
+      "reducedRatio": 0.81,
+      "spread": 0.04,
+      "samples": 10,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7549,
+      "phase": "afterApplied",
+      "fromUseMs": 1648,
+      "fromAppliedMs": 1117,
+      "ratio": 0.91,
+      "reducedRatio": 0.93,
+      "spread": 0.06,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7549,
+      "phase": "afterApplied",
+      "fromUseMs": 1648,
+      "fromAppliedMs": 1117,
+      "ratio": 0.9,
+      "reducedRatio": 0.93,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7549,
+      "phase": "afterApplied",
+      "fromUseMs": 1648,
+      "fromAppliedMs": 1117,
+      "ratio": 0.95,
+      "reducedRatio": 0.93,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7549,
+      "phase": "afterApplied",
+      "fromUseMs": 1648,
+      "fromAppliedMs": 1117,
+      "ratio": 0.87,
+      "reducedRatio": 0.93,
+      "spread": 0.05,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7549,
+      "phase": "afterApplied",
+      "fromUseMs": 1648,
+      "fromAppliedMs": 1117,
+      "ratio": 0.97,
+      "reducedRatio": 0.93,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 1157,
+      "fromAppliedMs": 1157,
+      "ratio": 0.72,
+      "reducedRatio": 0.72,
+      "spread": 0.05,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 1830,
+      "fromAppliedMs": 1209,
+      "ratio": 0.85,
+      "reducedRatio": 0.9,
+      "spread": 0.06,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 1830,
+      "fromAppliedMs": 1209,
+      "ratio": 0.89,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 1830,
+      "fromAppliedMs": 1209,
+      "ratio": 0.78,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 1830,
+      "fromAppliedMs": 1209,
+      "ratio": 0.87,
+      "reducedRatio": 0.9,
+      "spread": 0.05,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 1830,
+      "fromAppliedMs": 1209,
+      "ratio": 0.89,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7549,
+      "phase": "afterApplied",
+      "fromUseMs": 1781,
+      "fromAppliedMs": 1248,
+      "ratio": 0.9,
+      "reducedRatio": 0.93,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 1870,
+      "fromAppliedMs": 1251,
+      "ratio": 1,
+      "reducedRatio": 0.9,
+      "spread": 0.06,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 1870,
+      "fromAppliedMs": 1251,
+      "ratio": 0.89,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 1870,
+      "fromAppliedMs": 1251,
+      "ratio": 0.88,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 1870,
+      "fromAppliedMs": 1251,
+      "ratio": 0.93,
+      "reducedRatio": 0.9,
+      "spread": 0.05,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 1870,
+      "fromAppliedMs": 1251,
+      "ratio": 0.91,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7531,
+      "phase": "afterApplied",
+      "fromUseMs": 1872,
+      "fromAppliedMs": 1252,
+      "ratio": 0.83,
+      "reducedRatio": 0.81,
+      "spread": 0.04,
+      "samples": 60,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 1961,
+      "fromAppliedMs": 1341,
+      "ratio": 0.9,
+      "reducedRatio": 0.9,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 1380,
+      "fromAppliedMs": 1380,
+      "ratio": 0.71,
+      "reducedRatio": 0.72,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 24298,
+      "phase": "afterApplied",
+      "fromUseMs": 2719,
+      "fromAppliedMs": 1384,
+      "ratio": 0.98,
+      "reducedRatio": 0.96,
+      "spread": 0.05,
+      "samples": 7,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 2003,
+      "fromAppliedMs": 1386,
+      "ratio": 0.92,
+      "reducedRatio": 0.9,
+      "spread": 0.04,
+      "samples": 60,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 1427,
+      "fromAppliedMs": 1427,
+      "ratio": 0.72,
+      "reducedRatio": 0.72,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 2186,
+      "fromAppliedMs": 1432,
+      "ratio": 0.92,
+      "reducedRatio": 0.9,
+      "spread": 0.04,
+      "samples": 60,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7531,
+      "phase": "afterApplied",
+      "fromUseMs": 2097,
+      "fromAppliedMs": 1475,
+      "ratio": 0.78,
+      "reducedRatio": 0.81,
+      "spread": 0.03,
+      "samples": 9,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 2359,
+      "fromAppliedMs": 1476,
+      "ratio": 0.93,
+      "reducedRatio": 0.9,
+      "spread": 0.04,
+      "samples": 60,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 1558,
+      "fromAppliedMs": 1558,
+      "ratio": 0.71,
+      "reducedRatio": 0.72,
+      "spread": 0.08,
+      "samples": 6,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 2716,
+      "fromAppliedMs": 1562,
+      "ratio": 0.92,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 8,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 2226,
+      "fromAppliedMs": 1607,
+      "ratio": 0.87,
+      "reducedRatio": 0.9,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7560,
+      "phase": "afterApplied",
+      "fromUseMs": 2227,
+      "fromAppliedMs": 1608,
+      "ratio": 0.87,
+      "reducedRatio": 0.89,
+      "spread": 0.06,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7560,
+      "phase": "afterApplied",
+      "fromUseMs": 2227,
+      "fromAppliedMs": 1608,
+      "ratio": 0.86,
+      "reducedRatio": 0.89,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7560,
+      "phase": "afterApplied",
+      "fromUseMs": 2227,
+      "fromAppliedMs": 1608,
+      "ratio": 0.91,
+      "reducedRatio": 0.89,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7560,
+      "phase": "afterApplied",
+      "fromUseMs": 2227,
+      "fromAppliedMs": 1608,
+      "ratio": 0.83,
+      "reducedRatio": 0.89,
+      "spread": 0.05,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7560,
+      "phase": "afterApplied",
+      "fromUseMs": 2227,
+      "fromAppliedMs": 1608,
+      "ratio": 0.93,
+      "reducedRatio": 0.89,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 1644,
+      "fromAppliedMs": 1644,
+      "ratio": 0.74,
+      "reducedRatio": 0.72,
+      "spread": 0.06,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 36923,
+      "phase": "afterApplied",
+      "fromUseMs": 2267,
+      "fromAppliedMs": 1649,
+      "ratio": 0.67,
+      "reducedRatio": 0.67,
+      "spread": 0.04,
+      "samples": 60,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 24298,
+      "phase": "afterApplied",
+      "fromUseMs": 2494,
+      "fromAppliedMs": 1697,
+      "ratio": 1,
+      "reducedRatio": 0.96,
+      "spread": 0.06,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7531,
+      "phase": "afterApplied",
+      "fromUseMs": 2363,
+      "fromAppliedMs": 1741,
+      "ratio": 0.81,
+      "reducedRatio": 0.81,
+      "spread": 0.04,
+      "samples": 10,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 2364,
+      "fromAppliedMs": 1745,
+      "ratio": 0.87,
+      "reducedRatio": 0.9,
+      "spread": 0.04,
+      "samples": 60,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 16889,
+      "phase": "afterApplied",
+      "fromUseMs": 2450,
+      "fromAppliedMs": 1828,
+      "ratio": 0.83,
+      "reducedRatio": 0.88,
+      "spread": 0.09,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 1828,
+      "fromAppliedMs": 1828,
+      "ratio": 0.71,
+      "reducedRatio": 0.72,
+      "spread": 0.03,
+      "samples": 26,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 16889,
+      "phase": "afterApplied",
+      "fromUseMs": 2455,
+      "fromAppliedMs": 1832,
+      "ratio": 0.9,
+      "reducedRatio": 0.88,
+      "spread": 0.05,
+      "samples": 6,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 36962,
+      "phase": "afterApplied",
+      "fromUseMs": 1871,
+      "fromAppliedMs": 1871,
+      "ratio": 0.9,
+      "reducedRatio": 0.93,
+      "spread": 0.02,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 2900,
+      "fromAppliedMs": 1879,
+      "ratio": 0.84,
+      "reducedRatio": 0.9,
+      "spread": 0.04,
+      "samples": 60,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 1912,
+      "fromAppliedMs": 1912,
+      "ratio": 0.74,
+      "reducedRatio": 0.72,
+      "spread": 0.03,
+      "samples": 42,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 1917,
+      "fromAppliedMs": 1917,
+      "ratio": 0.72,
+      "reducedRatio": 0.72,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 2627,
+      "fromAppliedMs": 1964,
+      "ratio": 0.93,
+      "reducedRatio": 0.9,
+      "spread": 0.04,
+      "samples": 8,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 2004,
+      "fromAppliedMs": 2004,
+      "ratio": 0.69,
+      "reducedRatio": 0.72,
+      "spread": 0.06,
+      "samples": 6,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 16889,
+      "phase": "afterApplied",
+      "fromUseMs": 2628,
+      "fromAppliedMs": 2005,
+      "ratio": 0.85,
+      "reducedRatio": 0.88,
+      "spread": 0.05,
+      "samples": 6,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 2008,
+      "fromAppliedMs": 2007,
+      "ratio": 0.71,
+      "reducedRatio": 0.72,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 2629,
+      "fromAppliedMs": 2009,
+      "ratio": 0.9,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 42,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 2760,
+      "fromAppliedMs": 2010,
+      "ratio": 0.92,
+      "reducedRatio": 0.9,
+      "spread": 0.04,
+      "samples": 60,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 2091,
+      "fromAppliedMs": 2091,
+      "ratio": 0.7,
+      "reducedRatio": 0.72,
+      "spread": 0.03,
+      "samples": 26,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 2760,
+      "fromAppliedMs": 2094,
+      "ratio": 0.88,
+      "reducedRatio": 0.9,
+      "spread": 0.06,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 2760,
+      "fromAppliedMs": 2094,
+      "ratio": 0.86,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 2760,
+      "fromAppliedMs": 2094,
+      "ratio": 0.91,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 2760,
+      "fromAppliedMs": 2094,
+      "ratio": 0.84,
+      "reducedRatio": 0.9,
+      "spread": 0.05,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 2760,
+      "fromAppliedMs": 2094,
+      "ratio": 0.94,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 2715,
+      "fromAppliedMs": 2094,
+      "ratio": 0.88,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 42,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 2137,
+      "fromAppliedMs": 2135,
+      "ratio": 0.72,
+      "reducedRatio": 0.72,
+      "spread": 0.01,
+      "samples": 7,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 2185,
+      "fromAppliedMs": 2185,
+      "ratio": 0.75,
+      "reducedRatio": 0.72,
+      "spread": 0.03,
+      "samples": 26,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 2187,
+      "fromAppliedMs": 2186,
+      "ratio": 0.65,
+      "reducedRatio": 0.72,
+      "spread": 0.08,
+      "samples": 6,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 2232,
+      "fromAppliedMs": 2230,
+      "ratio": 0.74,
+      "reducedRatio": 0.72,
+      "spread": 0.08,
+      "samples": 6,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7549,
+      "phase": "afterApplied",
+      "fromUseMs": 2767,
+      "fromAppliedMs": 2231,
+      "ratio": 0.88,
+      "reducedRatio": 0.93,
+      "spread": 0.06,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7549,
+      "phase": "afterApplied",
+      "fromUseMs": 2767,
+      "fromAppliedMs": 2231,
+      "ratio": 0.93,
+      "reducedRatio": 0.93,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7549,
+      "phase": "afterApplied",
+      "fromUseMs": 2767,
+      "fromAppliedMs": 2231,
+      "ratio": 0.81,
+      "reducedRatio": 0.93,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7549,
+      "phase": "afterApplied",
+      "fromUseMs": 2767,
+      "fromAppliedMs": 2231,
+      "ratio": 0.9,
+      "reducedRatio": 0.93,
+      "spread": 0.05,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7549,
+      "phase": "afterApplied",
+      "fromUseMs": 2767,
+      "fromAppliedMs": 2231,
+      "ratio": 0.92,
+      "reducedRatio": 0.93,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 36923,
+      "phase": "afterApplied",
+      "fromUseMs": 2849,
+      "fromAppliedMs": 2231,
+      "ratio": 0.69,
+      "reducedRatio": 0.67,
+      "spread": 0.04,
+      "samples": 60,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 2896,
+      "fromAppliedMs": 2276,
+      "ratio": 0.9,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 42,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 2354,
+      "fromAppliedMs": 2354,
+      "ratio": 0.58,
+      "reducedRatio": 0.72,
+      "spread": 0.07,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 24298,
+      "phase": "afterApplied",
+      "fromUseMs": 3161,
+      "fromAppliedMs": 2359,
+      "ratio": 0.93,
+      "reducedRatio": 0.96,
+      "spread": 0.06,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 24298,
+      "phase": "afterApplied",
+      "fromUseMs": 3160,
+      "fromAppliedMs": 2360,
+      "ratio": 0.94,
+      "reducedRatio": 0.96,
+      "spread": 0.06,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 16889,
+      "phase": "afterApplied",
+      "fromUseMs": 2980,
+      "fromAppliedMs": 2362,
+      "ratio": 0.9,
+      "reducedRatio": 0.88,
+      "spread": 0.01,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 24298,
+      "phase": "afterApplied",
+      "fromUseMs": 3165,
+      "fromAppliedMs": 2363,
+      "ratio": 1.02,
+      "reducedRatio": 0.96,
+      "spread": 0.09,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 24298,
+      "phase": "afterApplied",
+      "fromUseMs": 3161,
+      "fromAppliedMs": 2363,
+      "ratio": 1.04,
+      "reducedRatio": 0.96,
+      "spread": 0.09,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7531,
+      "phase": "afterApplied",
+      "fromUseMs": 2989,
+      "fromAppliedMs": 2370,
+      "ratio": 0.86,
+      "reducedRatio": 0.81,
+      "spread": 0.05,
+      "samples": 6,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 2406,
+      "fromAppliedMs": 2406,
+      "ratio": 0.73,
+      "reducedRatio": 0.72,
+      "spread": 0.03,
+      "samples": 42,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 36923,
+      "phase": "afterApplied",
+      "fromUseMs": 3027,
+      "fromAppliedMs": 2409,
+      "ratio": 0.65,
+      "reducedRatio": 0.67,
+      "spread": 0.04,
+      "samples": 60,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 2449,
+      "fromAppliedMs": 2449,
+      "ratio": 0.73,
+      "reducedRatio": 0.72,
+      "spread": 0.03,
+      "samples": 42,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 3117,
+      "fromAppliedMs": 2450,
+      "ratio": 0.93,
+      "reducedRatio": 0.9,
+      "spread": 0.06,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 3117,
+      "fromAppliedMs": 2450,
+      "ratio": 0.91,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 3117,
+      "fromAppliedMs": 2450,
+      "ratio": 0.93,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 3117,
+      "fromAppliedMs": 2450,
+      "ratio": 0.92,
+      "reducedRatio": 0.9,
+      "spread": 0.05,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 3117,
+      "fromAppliedMs": 2450,
+      "ratio": 0.87,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 3114,
+      "fromAppliedMs": 2493,
+      "ratio": 0.92,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 26,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 2495,
+      "fromAppliedMs": 2493,
+      "ratio": 0.75,
+      "reducedRatio": 0.72,
+      "spread": 0.08,
+      "samples": 6,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 2541,
+      "fromAppliedMs": 2541,
+      "ratio": 0.73,
+      "reducedRatio": 0.72,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 3251,
+      "fromAppliedMs": 2628,
+      "ratio": 0.88,
+      "reducedRatio": 0.9,
+      "spread": 0.06,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 3251,
+      "fromAppliedMs": 2628,
+      "ratio": 0.86,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 3251,
+      "fromAppliedMs": 2628,
+      "ratio": 0.91,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 3251,
+      "fromAppliedMs": 2628,
+      "ratio": 0.84,
+      "reducedRatio": 0.9,
+      "spread": 0.05,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 3251,
+      "fromAppliedMs": 2628,
+      "ratio": 0.94,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25857,
+      "phase": "afterApplied",
+      "fromUseMs": 2674,
+      "fromAppliedMs": 2674,
+      "ratio": 0.97,
+      "reducedRatio": 0.97,
+      "spread": 0.01,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7549,
+      "phase": "afterApplied",
+      "fromUseMs": 3206,
+      "fromAppliedMs": 2675,
+      "ratio": 0.87,
+      "reducedRatio": 0.93,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 16889,
+      "phase": "afterApplied",
+      "fromUseMs": 3345,
+      "fromAppliedMs": 2720,
+      "ratio": 0.85,
+      "reducedRatio": 0.88,
+      "spread": 0.01,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25857,
+      "phase": "afterApplied",
+      "fromUseMs": 2803,
+      "fromAppliedMs": 2803,
+      "ratio": 1.09,
+      "reducedRatio": 0.97,
+      "spread": 0.01,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 24298,
+      "phase": "afterApplied",
+      "fromUseMs": 3606,
+      "fromAppliedMs": 2805,
+      "ratio": 0.89,
+      "reducedRatio": 0.96,
+      "spread": 0.09,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7549,
+      "phase": "afterApplied",
+      "fromUseMs": 3385,
+      "fromAppliedMs": 2851,
+      "ratio": 0.93,
+      "reducedRatio": 0.93,
+      "spread": 0.03,
+      "samples": 42,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 16889,
+      "phase": "afterApplied",
+      "fromUseMs": 3474,
+      "fromAppliedMs": 2853,
+      "ratio": 0.85,
+      "reducedRatio": 0.88,
+      "spread": 0.06,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 24298,
+      "phase": "afterApplied",
+      "fromUseMs": 3833,
+      "fromAppliedMs": 2900,
+      "ratio": 0.98,
+      "reducedRatio": 0.96,
+      "spread": 0.05,
+      "samples": 7,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 36923,
+      "phase": "afterApplied",
+      "fromUseMs": 3563,
+      "fromAppliedMs": 2945,
+      "ratio": 0.63,
+      "reducedRatio": 0.67,
+      "spread": 0.04,
+      "samples": 60,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 36962,
+      "phase": "afterApplied",
+      "fromUseMs": 2947,
+      "fromAppliedMs": 2947,
+      "ratio": 0.93,
+      "reducedRatio": 0.93,
+      "spread": 0.04,
+      "samples": 6,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7531,
+      "phase": "afterApplied",
+      "fromUseMs": 3572,
+      "fromAppliedMs": 2952,
+      "ratio": 0.77,
+      "reducedRatio": 0.81,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 3658,
+      "fromAppliedMs": 3035,
+      "ratio": 0.86,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 42,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 3692,
+      "fromAppliedMs": 3074,
+      "ratio": 0.95,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 42,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 16889,
+      "phase": "afterApplied",
+      "fromUseMs": 3741,
+      "fromAppliedMs": 3077,
+      "ratio": 1.04,
+      "reducedRatio": 0.88,
+      "spread": 0.09,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 3737,
+      "fromAppliedMs": 3119,
+      "ratio": 0.92,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 26,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 3782,
+      "fromAppliedMs": 3164,
+      "ratio": 0.92,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 26,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 3788,
+      "fromAppliedMs": 3166,
+      "ratio": 1,
+      "reducedRatio": 0.9,
+      "spread": 0.06,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 3788,
+      "fromAppliedMs": 3166,
+      "ratio": 0.89,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 3788,
+      "fromAppliedMs": 3166,
+      "ratio": 0.88,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 3788,
+      "fromAppliedMs": 3166,
+      "ratio": 0.93,
+      "reducedRatio": 0.9,
+      "spread": 0.05,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 3788,
+      "fromAppliedMs": 3166,
+      "ratio": 0.91,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7549,
+      "phase": "afterApplied",
+      "fromUseMs": 3828,
+      "fromAppliedMs": 3294,
+      "ratio": 0.84,
+      "reducedRatio": 0.93,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7549,
+      "phase": "afterApplied",
+      "fromUseMs": 3827,
+      "fromAppliedMs": 3298,
+      "ratio": 0.93,
+      "reducedRatio": 0.93,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 4004,
+      "fromAppliedMs": 3344,
+      "ratio": 0.89,
+      "reducedRatio": 0.9,
+      "spread": 0.01,
+      "samples": 7,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 4104,
+      "fromAppliedMs": 3484,
+      "ratio": 0.9,
+      "reducedRatio": 0.9,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7531,
+      "phase": "afterApplied",
+      "fromUseMs": 4155,
+      "fromAppliedMs": 3491,
+      "ratio": 0.46,
+      "reducedRatio": 0.81,
+      "spread": 0.07,
+      "samples": 13,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 4277,
+      "fromAppliedMs": 3520,
+      "ratio": 0.89,
+      "reducedRatio": 0.9,
+      "spread": 0.04,
+      "samples": 60,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 24298,
+      "phase": "afterApplied",
+      "fromUseMs": 4364,
+      "fromAppliedMs": 3564,
+      "ratio": 0.92,
+      "reducedRatio": 0.96,
+      "spread": 0.09,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7549,
+      "phase": "afterApplied",
+      "fromUseMs": 4095,
+      "fromAppliedMs": 3565,
+      "ratio": 0.95,
+      "reducedRatio": 0.93,
+      "spread": 0.03,
+      "samples": 26,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 3566,
+      "fromAppliedMs": 3566,
+      "ratio": 0.7,
+      "reducedRatio": 0.72,
+      "spread": 0.01,
+      "samples": 7,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 4190,
+      "fromAppliedMs": 3572,
+      "ratio": 0.91,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 42,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 3610,
+      "fromAppliedMs": 3610,
+      "ratio": 0.71,
+      "reducedRatio": 0.72,
+      "spread": 0.05,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 4280,
+      "fromAppliedMs": 3657,
+      "ratio": 0.88,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 26,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 3702,
+      "fromAppliedMs": 3702,
+      "ratio": 0.71,
+      "reducedRatio": 0.72,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 3743,
+      "fromAppliedMs": 3742,
+      "ratio": 0.77,
+      "reducedRatio": 0.72,
+      "spread": 0.08,
+      "samples": 6,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 4367,
+      "fromAppliedMs": 3744,
+      "ratio": 0.86,
+      "reducedRatio": 0.9,
+      "spread": 0.04,
+      "samples": 8,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 3787,
+      "fromAppliedMs": 3787,
+      "ratio": 0.72,
+      "reducedRatio": 0.72,
+      "spread": 0.03,
+      "samples": 42,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 4407,
+      "fromAppliedMs": 3789,
+      "ratio": 0.56,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 59,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 4899,
+      "fromAppliedMs": 3878,
+      "ratio": 0.85,
+      "reducedRatio": 0.9,
+      "spread": 0.03,
+      "samples": 8,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 4542,
+      "fromAppliedMs": 3922,
+      "ratio": 0.88,
+      "reducedRatio": 0.9,
+      "spread": 0.04,
+      "samples": 60,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 16889,
+      "phase": "afterApplied",
+      "fromUseMs": 4676,
+      "fromAppliedMs": 4053,
+      "ratio": 0.87,
+      "reducedRatio": 0.88,
+      "spread": 0.06,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 36962,
+      "phase": "afterApplied",
+      "fromUseMs": 4055,
+      "fromAppliedMs": 4054,
+      "ratio": 0.91,
+      "reducedRatio": 0.93,
+      "spread": 0.02,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 4138,
+      "fromAppliedMs": 4138,
+      "ratio": 0.65,
+      "reducedRatio": 0.72,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 4144,
+      "fromAppliedMs": 4143,
+      "ratio": 0.75,
+      "reducedRatio": 0.72,
+      "spread": 0.03,
+      "samples": 42,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 16889,
+      "phase": "afterApplied",
+      "fromUseMs": 4895,
+      "fromAppliedMs": 4231,
+      "ratio": 0.97,
+      "reducedRatio": 0.88,
+      "spread": 0.06,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 4231,
+      "fromAppliedMs": 4231,
+      "ratio": 0.74,
+      "reducedRatio": 0.72,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25857,
+      "phase": "afterApplied",
+      "fromUseMs": 4276,
+      "fromAppliedMs": 4275,
+      "ratio": 0.91,
+      "reducedRatio": 0.97,
+      "spread": 0.01,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 4278,
+      "fromAppliedMs": 4278,
+      "ratio": 0.71,
+      "reducedRatio": 0.72,
+      "spread": 0.02,
+      "samples": 5,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 4280,
+      "fromAppliedMs": 4280,
+      "ratio": 0.72,
+      "reducedRatio": 0.72,
+      "spread": 0.01,
+      "samples": 7,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 4901,
+      "fromAppliedMs": 4280,
+      "ratio": 0.87,
+      "reducedRatio": 0.9,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 7535,
+      "phase": "afterApplied",
+      "fromUseMs": 4988,
+      "fromAppliedMs": 4368,
+      "ratio": 0.88,
+      "reducedRatio": 0.9,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 4456,
+      "fromAppliedMs": 4456,
+      "ratio": 0.69,
+      "reducedRatio": 0.72,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 4720,
+      "fromAppliedMs": 4720,
+      "ratio": 0.73,
+      "reducedRatio": 0.72,
+      "spread": 0.03,
+      "samples": 42,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 4945,
+      "fromAppliedMs": 4945,
+      "ratio": 0.74,
+      "reducedRatio": 0.72,
+      "spread": 0.03,
+      "samples": 42,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    },
+    {
+      "action": 25746,
+      "phase": "afterApplied",
+      "fromUseMs": 4951,
+      "fromAppliedMs": 4951,
+      "ratio": 0.74,
+      "reducedRatio": 0.72,
+      "spread": 0.04,
+      "samples": 49,
+      "appliedBeforeLanding": false,
+      "appliedAfterCastEndMs": null
+    }
+  ]
+}

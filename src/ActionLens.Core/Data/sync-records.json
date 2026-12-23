@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "observations": [
+    {
+      "content": 939,
+      "level": 90,
+      "itemLevelCap": 635,
+      "party": "solo",
+      "gameVersion": "2026.11.25",
+      "date": "2026-12-22",
+      "locationStatusIds": [],
+      "maxHpAndDefense": "unverified",
+      "entry": {
+        "unrestrictedParty": true,
+        "levelSync": true,
+        "minimumItemLevel": true,
+        "silenceEcho": true
+      }
+    },
+    {
+      "content": 939,
+      "level": 90,
+      "itemLevelCap": 660,
+      "party": "solo",
+      "gameVersion": "2026.11.25",
+      "date": "2026-12-22",
+      "locationStatusIds": [],
+      "maxHpAndDefense": "notRecorded",
+      "entry": {
+        "unrestrictedParty": true,
+        "levelSync": true,
+        "minimumItemLevel": false,
+        "silenceEcho": null
+      }
+    },
+    {
+      "content": 868,
+      "level": 90,
+      "itemLevelCap": 635,
+      "party": "solo",
+      "gameVersion": "2026.11.25",
+      "date": "2026-12-22",
+      "locationStatusIds": [
+        3568,
+        4892,
+        3355,
+        3356
+      ],
+      "maxHpAndDefense": "suspectedDifferent"
+    },
+    {
+      "content": 822,
+      "level": 90,
+      "itemLevelCap": 660,
+      "party": "solo",
+      "gameVersion": "2026.11.25",
+      "date": "2026-12-22",
+      "locationStatusIds": [],
+      "maxHpAndDefense": "notRecorded",
+      "entry": {
+        "unrestrictedParty": null,
+        "levelSync": true,
+        "minimumItemLevel": false,
+        "silenceEcho": null
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "target": 908,
+      "alternative": 868,
+      "status": "candidate",
+      "healingInputs": "unverified",
+      "maxHpAndDefense": "suspectedDifferent",
+      "note": "VariantNotComparedWithTarget"
+    },
+    {
+      "target": 878,
+      "alternative": 868,
+      "status": "candidate",
+      "healingInputs": "unverified",
+      "maxHpAndDefense": "suspectedDifferent",
+      "note": "VariantNotComparedWithTarget"
+    },
+    {
+      "target": 879,
+      "alternative": 868,
+      "status": "candidate",
+      "healingInputs": "unverified",
+      "maxHpAndDefense": "suspectedDifferent",
+      "note": "VariantNotComparedWithTarget"
+    },
+    {
+      "target": 908,
+      "alternative": 939,
+      "match": "minimumItemLevel",
+      "status": "candidate",
+      "healingInputs": "unverified",
+      "maxHpAndDefense": "unverified",
+      "note": "MinimumItemLevelNotComparedWithTarget"
+    },
+    {
+      "target": 878,
+      "alternative": 939,
+      "match": "minimumItemLevel",
+      "status": "candidate",
+      "healingInputs": "unverified",
+      "maxHpAndDefense": "unverified",
+      "note": "MinimumItemLevelNotComparedWithTarget"
+    },
+    {
+      "target": 879,
+      "alternative": 939,
+      "match": "minimumItemLevel",
+      "status": "candidate",
+      "healingInputs": "unverified",
+      "maxHpAndDefense": "unverified",
+      "note": "MinimumItemLevelNotComparedWithTarget"
+    }
+  ]
+}

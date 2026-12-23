@@ -1,0 +1,3546 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "2026.11.25.0000.0000",
+  "periodMs": 44.4,
+  "source": "ACT network log (lines 21/22, 26, 37, 38/43). docs/防御技の効果適用タイミング.md",
+  "requestToEffect": {
+    "count": 571,
+    "p5Ms": 28,
+    "medianMs": 51,
+    "p95Ms": 110
+  },
+  "actions": [
+    {
+      "actionId": 22,
+      "nameJa": "ブルワーク",
+      "nameEn": "Bulwark",
+      "onset": "onUse",
+      "isReference": false,
+      "isRange": false,
+      "uses": 19,
+      "first": {
+        "count": 19,
+        "minMs": 0,
+        "medianMs": 0,
+        "maxMs": 1
+      },
+      "result": {
+        "count": 19,
+        "minMs": 526,
+        "medianMs": 532,
+        "maxMs": 537
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "self",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 77,
+          "nameJa": "ブルワーク",
+          "nameEn": "Bulwark",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 19,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 1
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 22,
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 30,
+      "nameJa": "インビンシブル",
+      "nameEn": "Hallowed Ground",
+      "onset": "onUse",
+      "isReference": false,
+      "isRange": false,
+      "uses": 12,
+      "first": {
+        "count": 12,
+        "minMs": 0,
+        "medianMs": 0,
+        "maxMs": 2
+      },
+      "result": {
+        "count": 11,
+        "minMs": 618,
+        "medianMs": 620,
+        "maxMs": 623
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "self",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 82,
+          "nameJa": "インビンシブル",
+          "nameEn": "Hallowed Ground",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 12,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 2
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 30,
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 157,
+      "nameJa": "マバリア",
+      "nameEn": "Manaward",
+      "onset": "delayed",
+      "isReference": true,
+      "isRange": false,
+      "uses": 3,
+      "first": {
+        "count": 3,
+        "minMs": 1106,
+        "medianMs": 1106,
+        "maxMs": 1108
+      },
+      "result": {
+        "count": 3,
+        "minMs": 1106,
+        "medianMs": 1106,
+        "maxMs": 1108
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "self",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 168,
+          "nameJa": "マバリア",
+          "nameEn": "Manaward",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 3,
+            "minMs": 1106,
+            "medianMs": 1106,
+            "maxMs": 1108
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 157,
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 185,
+      "nameJa": "鼓舞激励の策",
+      "nameEn": "Adloquium",
+      "onset": "onUse",
+      "isReference": false,
+      "isRange": false,
+      "uses": 15,
+      "first": {
+        "count": 15,
+        "minMs": 0,
+        "medianMs": 0,
+        "maxMs": 3
+      },
+      "result": {
+        "count": 15,
+        "minMs": 974,
+        "medianMs": 976,
+        "maxMs": 984
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "target",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 297,
+          "nameJa": "鼓舞",
+          "nameEn": "Galvanize",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 15,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 3
+          }
+        },
+        {
+          "statusId": 1918,
+          "nameJa": "激励",
+          "nameEn": "Catalyze",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 13,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 3
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 185,
+        "castType": 1,
+        "range": 30,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": true,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 188,
+      "nameJa": "野戦治療の陣",
+      "nameEn": "Sacred Soil",
+      "onset": "delayed",
+      "isReference": false,
+      "isRange": false,
+      "uses": 13,
+      "first": {
+        "count": 13,
+        "minMs": 619,
+        "medianMs": 623,
+        "maxMs": 626
+      },
+      "result": {
+        "count": 13,
+        "minMs": 619,
+        "medianMs": 623,
+        "maxMs": 626
+      },
+      "hasDamage": false,
+      "isArea": true,
+      "recipients": "party",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 1944,
+          "nameJa": "野戦治療の陣",
+          "nameEn": "Sacred Soil",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 13,
+            "minMs": 619,
+            "medianMs": 623,
+            "maxMs": 626
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 188,
+        "castType": 7,
+        "range": 30,
+        "effectRange": 15,
+        "xAxisModifier": 0,
+        "targetArea": true,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 2887,
+      "nameJa": "ウェポンブレイク",
+      "nameEn": "Dismantle",
+      "onset": "delayed",
+      "isReference": true,
+      "isRange": true,
+      "uses": 6,
+      "first": {
+        "count": 6,
+        "minMs": 618,
+        "medianMs": 623,
+        "maxMs": 664
+      },
+      "result": {
+        "count": 6,
+        "minMs": 618,
+        "medianMs": 623,
+        "maxMs": 664
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "target",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 860,
+          "nameJa": "ウェポンブレイク",
+          "nameEn": "Dismantled",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 6,
+            "minMs": 618,
+            "medianMs": 623,
+            "maxMs": 664
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 2887,
+        "castType": 1,
+        "range": -1,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 3540,
+      "nameJa": "ディヴァインヴェール",
+      "nameEn": "Divine Veil",
+      "onset": "onUse",
+      "isReference": false,
+      "isRange": false,
+      "uses": 13,
+      "first": {
+        "count": 13,
+        "minMs": 0,
+        "medianMs": 0,
+        "maxMs": 3
+      },
+      "result": {
+        "count": 13,
+        "minMs": 618,
+        "medianMs": 621,
+        "maxMs": 659
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "party",
+      "stepMs": 0,
+      "orders": [
+        {
+          "order": 1,
+          "timing": {
+            "count": 13,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 3
+          }
+        },
+        {
+          "order": 2,
+          "timing": {
+            "count": 4,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 0
+          }
+        }
+      ],
+      "statuses": [
+        {
+          "statusId": 1362,
+          "nameJa": "ディヴァインヴェール",
+          "nameEn": "Divine Veil",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 13,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 3
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 3540,
+        "castType": 2,
+        "range": 0,
+        "effectRange": 30,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 7382,
+      "nameJa": "インターベンション",
+      "nameEn": "Intervention",
+      "onset": "delayed",
+      "isReference": true,
+      "isRange": false,
+      "uses": 3,
+      "first": {
+        "count": 3,
+        "minMs": 797,
+        "medianMs": 798,
+        "maxMs": 801
+      },
+      "result": {
+        "count": 3,
+        "minMs": 797,
+        "medianMs": 798,
+        "maxMs": 801
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "target",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 1174,
+          "nameJa": "インターベンション",
+          "nameEn": "Intervention",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 3,
+            "minMs": 797,
+            "medianMs": 798,
+            "maxMs": 801
+          }
+        },
+        {
+          "statusId": 2675,
+          "nameJa": "ナイトの堅守",
+          "nameEn": "Knight's Resolve",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 3,
+            "minMs": 797,
+            "medianMs": 798,
+            "maxMs": 801
+          }
+        },
+        {
+          "statusId": 2676,
+          "nameJa": "ナイトの加護",
+          "nameEn": "Knight's Benediction",
+          "isDefensive": false,
+          "onset": "delayed",
+          "timing": {
+            "count": 3,
+            "minMs": 797,
+            "medianMs": 798,
+            "maxMs": 801
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 7382,
+        "castType": 1,
+        "range": 30,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": true,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 7388,
+      "nameJa": "シェイクオフ",
+      "nameEn": "Shake It Off",
+      "onset": "onUse",
+      "isReference": false,
+      "isRange": false,
+      "uses": 37,
+      "first": {
+        "count": 37,
+        "minMs": 0,
+        "medianMs": 0,
+        "maxMs": 3
+      },
+      "result": {
+        "count": 37,
+        "minMs": 794,
+        "medianMs": 797,
+        "maxMs": 803
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "party",
+      "stepMs": 0,
+      "orders": [
+        {
+          "order": 1,
+          "timing": {
+            "count": 37,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 3
+          }
+        },
+        {
+          "order": 2,
+          "timing": {
+            "count": 8,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 2
+          }
+        },
+        {
+          "order": 3,
+          "timing": {
+            "count": 4,
+            "minMs": 0,
+            "medianMs": 1,
+            "maxMs": 2
+          }
+        },
+        {
+          "order": 4,
+          "timing": {
+            "count": 4,
+            "minMs": 0,
+            "medianMs": 1,
+            "maxMs": 2
+          }
+        },
+        {
+          "order": 5,
+          "timing": {
+            "count": 4,
+            "minMs": 0,
+            "medianMs": 1,
+            "maxMs": 2
+          }
+        },
+        {
+          "order": 6,
+          "timing": {
+            "count": 4,
+            "minMs": 0,
+            "medianMs": 1,
+            "maxMs": 2
+          }
+        },
+        {
+          "order": 7,
+          "timing": {
+            "count": 4,
+            "minMs": 0,
+            "medianMs": 1,
+            "maxMs": 2
+          }
+        },
+        {
+          "order": 8,
+          "timing": {
+            "count": 2,
+            "minMs": 0,
+            "medianMs": 1,
+            "maxMs": 2
+          }
+        }
+      ],
+      "statuses": [
+        {
+          "statusId": 1457,
+          "nameJa": "シェイクオフ",
+          "nameEn": "Shake It Off",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 37,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 3
+          }
+        },
+        {
+          "statusId": 2108,
+          "nameJa": "シェイクオフ［被］",
+          "nameEn": "Shake It Off (Over Time)",
+          "isDefensive": false,
+          "onset": "onUse",
+          "timing": {
+            "count": 37,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 3
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 7388,
+        "castType": 2,
+        "range": 0,
+        "effectRange": 30,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 7432,
+      "nameJa": "ディヴァインベニゾン",
+      "nameEn": "Divine Benison",
+      "onset": "delayed",
+      "isReference": false,
+      "isRange": false,
+      "uses": 111,
+      "first": {
+        "count": 111,
+        "minMs": 793,
+        "medianMs": 798,
+        "maxMs": 803
+      },
+      "result": {
+        "count": 111,
+        "minMs": 793,
+        "medianMs": 798,
+        "maxMs": 803
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "target",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 1218,
+          "nameJa": "ディヴァインベニゾン",
+          "nameEn": "Divine Benison",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 111,
+            "minMs": 793,
+            "medianMs": 798,
+            "maxMs": 803
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 7432,
+        "castType": 1,
+        "range": 30,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": true,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 7433,
+      "nameJa": "インドゥルゲンティア",
+      "nameEn": "Plenary Indulgence",
+      "onset": "delayed",
+      "isReference": false,
+      "isRange": false,
+      "uses": 16,
+      "first": {
+        "count": 16,
+        "minMs": 794,
+        "medianMs": 800,
+        "maxMs": 803
+      },
+      "result": {
+        "count": 16,
+        "minMs": 794,
+        "medianMs": 800,
+        "maxMs": 803
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "party",
+      "stepMs": 132,
+      "orders": [
+        {
+          "order": 1,
+          "timing": {
+            "count": 16,
+            "minMs": 794,
+            "medianMs": 800,
+            "maxMs": 803
+          }
+        },
+        {
+          "order": 2,
+          "timing": {
+            "count": 4,
+            "minMs": 929,
+            "medianMs": 930,
+            "maxMs": 932
+          }
+        }
+      ],
+      "statuses": [
+        {
+          "statusId": 1219,
+          "nameJa": "インドゥルゲンティア",
+          "nameEn": "Confession",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 16,
+            "minMs": 794,
+            "medianMs": 800,
+            "maxMs": 803
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 7433,
+        "castType": 2,
+        "range": 0,
+        "effectRange": 30,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 7531,
+      "nameJa": "ランパート",
+      "nameEn": "Rampart",
+      "onset": "delayed",
+      "isReference": false,
+      "isRange": true,
+      "uses": 123,
+      "first": {
+        "count": 123,
+        "minMs": 615,
+        "medianMs": 621,
+        "maxMs": 666
+      },
+      "result": {
+        "count": 123,
+        "minMs": 615,
+        "medianMs": 621,
+        "maxMs": 666
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "self",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 1191,
+          "nameJa": "ランパート",
+          "nameEn": "Rampart",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 123,
+            "minMs": 615,
+            "medianMs": 621,
+            "maxMs": 666
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 7531,
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 7535,
+      "nameJa": "リプライザル",
+      "nameEn": "Reprisal",
+      "onset": "delayed",
+      "isReference": false,
+      "isRange": true,
+      "uses": 93,
+      "first": {
+        "count": 93,
+        "minMs": 615,
+        "medianMs": 620,
+        "maxMs": 667
+      },
+      "result": {
+        "count": 93,
+        "minMs": 615,
+        "medianMs": 620,
+        "maxMs": 667
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "enemies",
+      "stepMs": 134,
+      "orders": [
+        {
+          "order": 1,
+          "timing": {
+            "count": 93,
+            "minMs": 615,
+            "medianMs": 620,
+            "maxMs": 667
+          }
+        },
+        {
+          "order": 2,
+          "timing": {
+            "count": 3,
+            "minMs": 750,
+            "medianMs": 754,
+            "maxMs": 757
+          }
+        },
+        {
+          "order": 3,
+          "timing": {
+            "count": 3,
+            "minMs": 883,
+            "medianMs": 887,
+            "maxMs": 887
+          }
+        },
+        {
+          "order": 4,
+          "timing": {
+            "count": 3,
+            "minMs": 1017,
+            "medianMs": 1021,
+            "maxMs": 1021
+          }
+        },
+        {
+          "order": 5,
+          "timing": {
+            "count": 2,
+            "minMs": 1154,
+            "medianMs": 1155,
+            "maxMs": 1155
+          }
+        },
+        {
+          "order": 6,
+          "timing": {
+            "count": 1,
+            "minMs": 1290,
+            "medianMs": 1290,
+            "maxMs": 1290
+          }
+        }
+      ],
+      "statuses": [
+        {
+          "statusId": 1193,
+          "nameJa": "リプライザル",
+          "nameEn": "Reprisal",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 93,
+            "minMs": 615,
+            "medianMs": 620,
+            "maxMs": 667
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 7535,
+        "castType": 2,
+        "range": 0,
+        "effectRange": 5,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 7549,
+      "nameJa": "牽制",
+      "nameEn": "Feint",
+      "onset": "delayed",
+      "isReference": false,
+      "isRange": false,
+      "uses": 32,
+      "first": {
+        "count": 32,
+        "minMs": 525,
+        "medianMs": 531,
+        "maxMs": 536
+      },
+      "result": {
+        "count": 32,
+        "minMs": 525,
+        "medianMs": 531,
+        "maxMs": 536
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "target",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 1195,
+          "nameJa": "牽制",
+          "nameEn": "Feint",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 32,
+            "minMs": 525,
+            "medianMs": 531,
+            "maxMs": 536
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 7549,
+        "castType": 1,
+        "range": 10,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 7560,
+      "nameJa": "アドル",
+      "nameEn": "Addle",
+      "onset": "delayed",
+      "isReference": true,
+      "isRange": false,
+      "uses": 5,
+      "first": {
+        "count": 5,
+        "minMs": 619,
+        "medianMs": 622,
+        "maxMs": 626
+      },
+      "result": {
+        "count": 5,
+        "minMs": 619,
+        "medianMs": 622,
+        "maxMs": 626
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "target",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 1203,
+          "nameJa": "アドル",
+          "nameEn": "Addle",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 5,
+            "minMs": 619,
+            "medianMs": 622,
+            "maxMs": 626
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 7560,
+        "castType": 1,
+        "range": 25,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 16012,
+      "nameJa": "守りのサンバ",
+      "nameEn": "Shield Samba",
+      "onset": "onUse",
+      "isReference": true,
+      "isRange": false,
+      "uses": 3,
+      "first": {
+        "count": 3,
+        "minMs": 0,
+        "medianMs": 1,
+        "maxMs": 3
+      },
+      "result": {
+        "count": 3,
+        "minMs": 528,
+        "medianMs": 531,
+        "maxMs": 532
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "party",
+      "stepMs": 0,
+      "orders": [
+        {
+          "order": 1,
+          "timing": {
+            "count": 3,
+            "minMs": 0,
+            "medianMs": 1,
+            "maxMs": 3
+          }
+        },
+        {
+          "order": 2,
+          "timing": {
+            "count": 3,
+            "minMs": 0,
+            "medianMs": 1,
+            "maxMs": 3
+          }
+        },
+        {
+          "order": 3,
+          "timing": {
+            "count": 3,
+            "minMs": 0,
+            "medianMs": 1,
+            "maxMs": 3
+          }
+        },
+        {
+          "order": 4,
+          "timing": {
+            "count": 3,
+            "minMs": 0,
+            "medianMs": 1,
+            "maxMs": 3
+          }
+        },
+        {
+          "order": 5,
+          "timing": {
+            "count": 3,
+            "minMs": 0,
+            "medianMs": 1,
+            "maxMs": 3
+          }
+        }
+      ],
+      "statuses": [
+        {
+          "statusId": 1826,
+          "nameJa": "守りのサンバ",
+          "nameEn": "Shield Samba",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 3,
+            "minMs": 0,
+            "medianMs": 1,
+            "maxMs": 3
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 16012,
+        "castType": 2,
+        "range": 0,
+        "effectRange": 30,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 16139,
+      "nameJa": "ブルータルシェル",
+      "nameEn": "Brutal Shell",
+      "onset": "onUse",
+      "isReference": false,
+      "isRange": false,
+      "uses": 202,
+      "first": {
+        "count": 202,
+        "minMs": 0,
+        "medianMs": 0,
+        "maxMs": 3
+      },
+      "result": {
+        "count": 199,
+        "minMs": 1051,
+        "medianMs": 1065,
+        "maxMs": 1072
+      },
+      "hasDamage": true,
+      "isArea": false,
+      "recipients": "self",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 1898,
+          "nameJa": "ブルータルシェル",
+          "nameEn": "Brutal Shell",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 202,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 3
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 16139,
+        "castType": 1,
+        "range": -1,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 16140,
+      "nameJa": "カモフラージュ",
+      "nameEn": "Camouflage",
+      "onset": "delayed",
+      "isReference": false,
+      "isRange": true,
+      "uses": 21,
+      "first": {
+        "count": 21,
+        "minMs": 616,
+        "medianMs": 621,
+        "maxMs": 663
+      },
+      "result": {
+        "count": 21,
+        "minMs": 616,
+        "medianMs": 621,
+        "maxMs": 663
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "self",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 1832,
+          "nameJa": "カモフラージュ",
+          "nameEn": "Camouflage",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 21,
+            "minMs": 616,
+            "medianMs": 621,
+            "maxMs": 663
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 16140,
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 16152,
+      "nameJa": "ボーライド",
+      "nameEn": "Superbolide",
+      "onset": "onUse",
+      "isReference": true,
+      "isRange": false,
+      "uses": 5,
+      "first": {
+        "count": 5,
+        "minMs": 0,
+        "medianMs": 0,
+        "maxMs": 0
+      },
+      "result": {
+        "count": 5,
+        "minMs": 617,
+        "medianMs": 619,
+        "maxMs": 623
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "self",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 1836,
+          "nameJa": "ボーライド",
+          "nameEn": "Superbolide",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 5,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 0
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 16152,
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 16160,
+      "nameJa": "ハート・オブ・ライト",
+      "nameEn": "Heart of Light",
+      "onset": "delayed",
+      "isReference": true,
+      "isRange": true,
+      "uses": 9,
+      "first": {
+        "count": 9,
+        "minMs": 613,
+        "medianMs": 620,
+        "maxMs": 662
+      },
+      "result": {
+        "count": 9,
+        "minMs": 613,
+        "medianMs": 620,
+        "maxMs": 662
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "party",
+      "stepMs": 133,
+      "orders": [
+        {
+          "order": 1,
+          "timing": {
+            "count": 9,
+            "minMs": 613,
+            "medianMs": 620,
+            "maxMs": 662
+          }
+        },
+        {
+          "order": 2,
+          "timing": {
+            "count": 4,
+            "minMs": 752,
+            "medianMs": 775,
+            "maxMs": 799
+          }
+        },
+        {
+          "order": 3,
+          "timing": {
+            "count": 4,
+            "minMs": 886,
+            "medianMs": 908,
+            "maxMs": 930
+          }
+        },
+        {
+          "order": 4,
+          "timing": {
+            "count": 4,
+            "minMs": 1019,
+            "medianMs": 1041,
+            "maxMs": 1062
+          }
+        },
+        {
+          "order": 5,
+          "timing": {
+            "count": 4,
+            "minMs": 1155,
+            "medianMs": 1179,
+            "maxMs": 1200
+          }
+        },
+        {
+          "order": 6,
+          "timing": {
+            "count": 4,
+            "minMs": 1290,
+            "medianMs": 1309,
+            "maxMs": 1330
+          }
+        },
+        {
+          "order": 7,
+          "timing": {
+            "count": 3,
+            "minMs": 1421,
+            "medianMs": 1426,
+            "maxMs": 1462
+          }
+        },
+        {
+          "order": 8,
+          "timing": {
+            "count": 1,
+            "minMs": 1559,
+            "medianMs": 1559,
+            "maxMs": 1559
+          }
+        }
+      ],
+      "statuses": [
+        {
+          "statusId": 1839,
+          "nameJa": "ハート・オブ・ライト",
+          "nameEn": "Heart of Light",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 9,
+            "minMs": 613,
+            "medianMs": 620,
+            "maxMs": 662
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 16160,
+        "castType": 2,
+        "range": 0,
+        "effectRange": 30,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 16464,
+      "nameJa": "原初の猛り",
+      "nameEn": "Nascent Flash",
+      "onset": "delayed",
+      "isReference": true,
+      "isRange": false,
+      "uses": 4,
+      "first": {
+        "count": 4,
+        "minMs": 616,
+        "medianMs": 618,
+        "maxMs": 619
+      },
+      "result": {
+        "count": 4,
+        "minMs": 616,
+        "medianMs": 618,
+        "maxMs": 619
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "target",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 1857,
+          "nameJa": "原初の猛り",
+          "nameEn": "Nascent Flash",
+          "isDefensive": false,
+          "onset": "delayed",
+          "timing": {
+            "count": 4,
+            "minMs": 616,
+            "medianMs": 618,
+            "maxMs": 619
+          }
+        },
+        {
+          "statusId": 1858,
+          "nameJa": "原初の猛り［被］",
+          "nameEn": "Nascent Glint",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 4,
+            "minMs": 616,
+            "medianMs": 618,
+            "maxMs": 619
+          }
+        },
+        {
+          "statusId": 2679,
+          "nameJa": "原初の血潮",
+          "nameEn": "Stem the Flow",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 4,
+            "minMs": 616,
+            "medianMs": 618,
+            "maxMs": 619
+          }
+        },
+        {
+          "statusId": 2680,
+          "nameJa": "原初の血煙",
+          "nameEn": "Stem the Tide",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 4,
+            "minMs": 616,
+            "medianMs": 618,
+            "maxMs": 619
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 16464,
+        "castType": 1,
+        "range": 30,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": true,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 16536,
+      "nameJa": "テンパランス",
+      "nameEn": "Temperance",
+      "onset": "delayed",
+      "isReference": false,
+      "isRange": false,
+      "uses": 17,
+      "first": {
+        "count": 17,
+        "minMs": 617,
+        "medianMs": 620,
+        "maxMs": 625
+      },
+      "result": {
+        "count": 17,
+        "minMs": 617,
+        "medianMs": 620,
+        "maxMs": 625
+      },
+      "hasDamage": false,
+      "isArea": true,
+      "recipients": "self",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 1872,
+          "nameJa": "テンパランス",
+          "nameEn": "Temperance",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 17,
+            "minMs": 617,
+            "medianMs": 620,
+            "maxMs": 625
+          }
+        },
+        {
+          "statusId": 3881,
+          "nameJa": "ディヴァインカレス実行可",
+          "nameEn": "Divine Grace",
+          "isDefensive": false,
+          "onset": "onUse",
+          "timing": {
+            "count": 17,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 2
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 16536,
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 16548,
+      "nameJa": "セラフィックヴェール",
+      "nameEn": "Seraphic Veil",
+      "onset": "onUse",
+      "isReference": true,
+      "isRange": false,
+      "uses": 7,
+      "first": {
+        "count": 7,
+        "minMs": 0,
+        "medianMs": 4,
+        "maxMs": 4
+      },
+      "result": {
+        "count": 7,
+        "minMs": 1021,
+        "medianMs": 1025,
+        "maxMs": 1027
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "target",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 1917,
+          "nameJa": "セラフィックヴェール",
+          "nameEn": "Seraphic Veil",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 7,
+            "minMs": 0,
+            "medianMs": 4,
+            "maxMs": 4
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 16548,
+        "castType": 1,
+        "range": 40,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": true,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 16556,
+      "nameJa": "星天交差",
+      "nameEn": "Celestial Intersection",
+      "onset": "onUse",
+      "isReference": true,
+      "isRange": false,
+      "uses": 3,
+      "first": {
+        "count": 3,
+        "minMs": 0,
+        "medianMs": 0,
+        "maxMs": 2
+      },
+      "result": {
+        "count": 3,
+        "minMs": 620,
+        "medianMs": 625,
+        "maxMs": 662
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "target",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 1889,
+          "nameJa": "星天交差",
+          "nameEn": "Intersection",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 3,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 2
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 16556,
+        "castType": 1,
+        "range": 30,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": true,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 16889,
+      "nameJa": "タクティシャン",
+      "nameEn": "Tactician",
+      "onset": "delayed",
+      "isReference": false,
+      "isRange": true,
+      "uses": 16,
+      "first": {
+        "count": 16,
+        "minMs": 618,
+        "medianMs": 623,
+        "maxMs": 667
+      },
+      "result": {
+        "count": 16,
+        "minMs": 618,
+        "medianMs": 623,
+        "maxMs": 667
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "party",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 1951,
+          "nameJa": "タクティシャン",
+          "nameEn": "Tactician",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 16,
+            "minMs": 618,
+            "medianMs": 623,
+            "maxMs": 667
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 16889,
+        "castType": 2,
+        "range": 0,
+        "effectRange": 30,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 24291,
+      "nameJa": "エウクラシア・ディアグノシス",
+      "nameEn": "Eukrasian Diagnosis",
+      "onset": "onUse",
+      "isReference": false,
+      "isRange": false,
+      "uses": 29,
+      "first": {
+        "count": 29,
+        "minMs": 0,
+        "medianMs": 0,
+        "maxMs": 2
+      },
+      "result": {
+        "count": 29,
+        "minMs": 661,
+        "medianMs": 666,
+        "maxMs": 669
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "target",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 2607,
+          "nameJa": "エウクラシア・ディアグノシス",
+          "nameEn": "Eukrasian Diagnosis",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 29,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 2
+          }
+        },
+        {
+          "statusId": 2608,
+          "nameJa": "エウクラシア・ディアグノシス［強］",
+          "nameEn": "Differential Diagnosis",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 8,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 1
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 24291,
+        "castType": 1,
+        "range": 30,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": true,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 24298,
+      "nameJa": "ケーラコレ",
+      "nameEn": "Kerachole",
+      "onset": "delayed",
+      "isReference": false,
+      "isRange": false,
+      "uses": 63,
+      "first": {
+        "count": 63,
+        "minMs": 794,
+        "medianMs": 799,
+        "maxMs": 803
+      },
+      "result": {
+        "count": 63,
+        "minMs": 794,
+        "medianMs": 799,
+        "maxMs": 803
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "party",
+      "stepMs": 133,
+      "orders": [
+        {
+          "order": 1,
+          "timing": {
+            "count": 63,
+            "minMs": 794,
+            "medianMs": 799,
+            "maxMs": 803
+          }
+        },
+        {
+          "order": 2,
+          "timing": {
+            "count": 13,
+            "minMs": 930,
+            "medianMs": 934,
+            "maxMs": 937
+          }
+        },
+        {
+          "order": 3,
+          "timing": {
+            "count": 9,
+            "minMs": 1060,
+            "medianMs": 1067,
+            "maxMs": 1068
+          }
+        },
+        {
+          "order": 4,
+          "timing": {
+            "count": 9,
+            "minMs": 1196,
+            "medianMs": 1200,
+            "maxMs": 1203
+          }
+        },
+        {
+          "order": 5,
+          "timing": {
+            "count": 8,
+            "minMs": 1328,
+            "medianMs": 1333,
+            "maxMs": 1339
+          }
+        },
+        {
+          "order": 6,
+          "timing": {
+            "count": 3,
+            "minMs": 1465,
+            "medianMs": 1467,
+            "maxMs": 1468
+          }
+        },
+        {
+          "order": 7,
+          "timing": {
+            "count": 3,
+            "minMs": 1597,
+            "medianMs": 1599,
+            "maxMs": 1603
+          }
+        },
+        {
+          "order": 8,
+          "timing": {
+            "count": 3,
+            "minMs": 1733,
+            "medianMs": 1734,
+            "maxMs": 1734
+          }
+        }
+      ],
+      "statuses": [
+        {
+          "statusId": 2618,
+          "nameJa": "ケーラコレ",
+          "nameEn": "Kerachole",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 63,
+            "minMs": 794,
+            "medianMs": 799,
+            "maxMs": 803
+          }
+        },
+        {
+          "statusId": 2938,
+          "nameJa": "ケーラコレ［回］",
+          "nameEn": "Kerakeia",
+          "isDefensive": false,
+          "onset": "delayed",
+          "timing": {
+            "count": 63,
+            "minMs": 794,
+            "medianMs": 799,
+            "maxMs": 803
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 24298,
+        "castType": 2,
+        "range": 0,
+        "effectRange": 30,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 24305,
+      "nameJa": "ハイマ",
+      "nameEn": "Haima",
+      "onset": "delayed",
+      "isReference": true,
+      "isRange": false,
+      "uses": 6,
+      "first": {
+        "count": 6,
+        "minMs": 748,
+        "medianMs": 754,
+        "maxMs": 757
+      },
+      "result": {
+        "count": 6,
+        "minMs": 748,
+        "medianMs": 754,
+        "maxMs": 757
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "target",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 2612,
+          "nameJa": "ハイマ",
+          "nameEn": "Haima",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 6,
+            "minMs": 748,
+            "medianMs": 754,
+            "maxMs": 757
+          }
+        },
+        {
+          "statusId": 2642,
+          "nameJa": "ハイマの印",
+          "nameEn": "Haimatinon",
+          "isDefensive": false,
+          "onset": "delayed",
+          "timing": {
+            "count": 6,
+            "minMs": 1,
+            "medianMs": 43,
+            "maxMs": 133
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 24305,
+        "castType": 1,
+        "range": 30,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": true,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 24310,
+      "nameJa": "ホーリズム",
+      "nameEn": "Holos",
+      "onset": "onUse",
+      "isReference": true,
+      "isRange": false,
+      "uses": 5,
+      "first": {
+        "count": 5,
+        "minMs": 0,
+        "medianMs": 0,
+        "maxMs": 0
+      },
+      "result": {
+        "count": 5,
+        "minMs": 660,
+        "medianMs": 664,
+        "maxMs": 668
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "party",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 3003,
+          "nameJa": "ホーリズム",
+          "nameEn": "Holos",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 5,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 0
+          }
+        },
+        {
+          "statusId": 3365,
+          "nameJa": "ホーリズム［バリア］",
+          "nameEn": "Holosakos",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 5,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 0
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 24310,
+        "castType": 2,
+        "range": 0,
+        "effectRange": 30,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 24311,
+      "nameJa": "パンハイマ",
+      "nameEn": "Panhaima",
+      "onset": "delayed",
+      "isReference": true,
+      "isRange": false,
+      "uses": 7,
+      "first": {
+        "count": 7,
+        "minMs": 662,
+        "medianMs": 663,
+        "maxMs": 670
+      },
+      "result": {
+        "count": 7,
+        "minMs": 662,
+        "medianMs": 663,
+        "maxMs": 670
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "party",
+      "stepMs": 133,
+      "orders": [
+        {
+          "order": 1,
+          "timing": {
+            "count": 7,
+            "minMs": 662,
+            "medianMs": 663,
+            "maxMs": 670
+          }
+        },
+        {
+          "order": 2,
+          "timing": {
+            "count": 3,
+            "minMs": 800,
+            "medianMs": 801,
+            "maxMs": 803
+          }
+        },
+        {
+          "order": 3,
+          "timing": {
+            "count": 2,
+            "minMs": 931,
+            "medianMs": 934,
+            "maxMs": 937
+          }
+        },
+        {
+          "order": 4,
+          "timing": {
+            "count": 2,
+            "minMs": 1064,
+            "medianMs": 1066,
+            "maxMs": 1069
+          }
+        },
+        {
+          "order": 5,
+          "timing": {
+            "count": 2,
+            "minMs": 1198,
+            "medianMs": 1199,
+            "maxMs": 1200
+          }
+        }
+      ],
+      "statuses": [
+        {
+          "statusId": 2613,
+          "nameJa": "パンハイマ",
+          "nameEn": "Panhaima",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 7,
+            "minMs": 662,
+            "medianMs": 663,
+            "maxMs": 670
+          }
+        },
+        {
+          "statusId": 2643,
+          "nameJa": "パンハイマの印",
+          "nameEn": "Panhaimatinon",
+          "isDefensive": false,
+          "onset": "delayed",
+          "timing": {
+            "count": 7,
+            "minMs": 45,
+            "medianMs": 501,
+            "maxMs": 670
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 24311,
+        "castType": 2,
+        "range": 0,
+        "effectRange": 30,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 25746,
+      "nameJa": "ホーリーシェルトロン",
+      "nameEn": "Holy Sheltron",
+      "onset": "onUse",
+      "isReference": false,
+      "isRange": false,
+      "uses": 231,
+      "first": {
+        "count": 231,
+        "minMs": 0,
+        "medianMs": 0,
+        "maxMs": 4
+      },
+      "result": null,
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "self",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 2674,
+          "nameJa": "ホーリーシェルトロン",
+          "nameEn": "Holy Sheltron",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 231,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 4
+          }
+        },
+        {
+          "statusId": 2675,
+          "nameJa": "ナイトの堅守",
+          "nameEn": "Knight's Resolve",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 231,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 4
+          }
+        },
+        {
+          "statusId": 2676,
+          "nameJa": "ナイトの加護",
+          "nameEn": "Knight's Benediction",
+          "isDefensive": false,
+          "onset": "onUse",
+          "timing": {
+            "count": 231,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 4
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 25746,
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 25751,
+      "nameJa": "原初の血気",
+      "nameEn": "Bloodwhetting",
+      "onset": "delayed",
+      "isReference": false,
+      "isRange": false,
+      "uses": 203,
+      "first": {
+        "count": 203,
+        "minMs": 569,
+        "medianMs": 576,
+        "maxMs": 582
+      },
+      "result": {
+        "count": 203,
+        "minMs": 569,
+        "medianMs": 576,
+        "maxMs": 582
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "self",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 2678,
+          "nameJa": "原初の血気",
+          "nameEn": "Bloodwhetting",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 203,
+            "minMs": 569,
+            "medianMs": 576,
+            "maxMs": 582
+          }
+        },
+        {
+          "statusId": 2679,
+          "nameJa": "原初の血潮",
+          "nameEn": "Stem the Flow",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 203,
+            "minMs": 569,
+            "medianMs": 576,
+            "maxMs": 582
+          }
+        },
+        {
+          "statusId": 2680,
+          "nameJa": "原初の血煙",
+          "nameEn": "Stem the Tide",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 203,
+            "minMs": 569,
+            "medianMs": 576,
+            "maxMs": 582
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 25751,
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 25758,
+      "nameJa": "ハート・オブ・コランダム",
+      "nameEn": "Heart of Corundum",
+      "onset": "delayed",
+      "isReference": false,
+      "isRange": false,
+      "uses": 58,
+      "first": {
+        "count": 58,
+        "minMs": 662,
+        "medianMs": 666,
+        "maxMs": 670
+      },
+      "result": {
+        "count": 58,
+        "minMs": 662,
+        "medianMs": 666,
+        "maxMs": 670
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "target",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 2683,
+          "nameJa": "ハート・オブ・コランダム",
+          "nameEn": "Heart of Corundum",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 58,
+            "minMs": 662,
+            "medianMs": 666,
+            "maxMs": 670
+          }
+        },
+        {
+          "statusId": 2684,
+          "nameJa": "クラリティー・オブ・コランダム",
+          "nameEn": "Clarity of Corundum",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 58,
+            "minMs": 662,
+            "medianMs": 666,
+            "maxMs": 670
+          }
+        },
+        {
+          "statusId": 2685,
+          "nameJa": "カタルシス・オブ・コランダム",
+          "nameEn": "Catharsis of Corundum",
+          "isDefensive": false,
+          "onset": "delayed",
+          "timing": {
+            "count": 58,
+            "minMs": 662,
+            "medianMs": 666,
+            "maxMs": 670
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 25758,
+        "castType": 1,
+        "range": 30,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": true,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 25857,
+      "nameJa": "バマジク",
+      "nameEn": "Magick Barrier",
+      "onset": "onUse",
+      "isReference": true,
+      "isRange": false,
+      "uses": 4,
+      "first": {
+        "count": 4,
+        "minMs": 0,
+        "medianMs": 0,
+        "maxMs": 1
+      },
+      "result": {
+        "count": 4,
+        "minMs": 619,
+        "medianMs": 620,
+        "maxMs": 623
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "party",
+      "stepMs": 0,
+      "orders": [
+        {
+          "order": 1,
+          "timing": {
+            "count": 4,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 1
+          }
+        },
+        {
+          "order": 2,
+          "timing": {
+            "count": 1,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 0
+          }
+        },
+        {
+          "order": 3,
+          "timing": {
+            "count": 1,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 0
+          }
+        },
+        {
+          "order": 4,
+          "timing": {
+            "count": 1,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 0
+          }
+        },
+        {
+          "order": 5,
+          "timing": {
+            "count": 1,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 0
+          }
+        },
+        {
+          "order": 6,
+          "timing": {
+            "count": 1,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 0
+          }
+        },
+        {
+          "order": 7,
+          "timing": {
+            "count": 1,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 0
+          }
+        },
+        {
+          "order": 8,
+          "timing": {
+            "count": 1,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 0
+          }
+        }
+      ],
+      "statuses": [
+        {
+          "statusId": 2707,
+          "nameJa": "バマジク",
+          "nameEn": "Magick Barrier",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 4,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 1
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 25857,
+        "castType": 2,
+        "range": 0,
+        "effectRange": 30,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 25861,
+      "nameJa": "アクアヴェール",
+      "nameEn": "Aquaveil",
+      "onset": "delayed",
+      "isReference": false,
+      "isRange": false,
+      "uses": 37,
+      "first": {
+        "count": 37,
+        "minMs": 616,
+        "medianMs": 620,
+        "maxMs": 625
+      },
+      "result": {
+        "count": 37,
+        "minMs": 616,
+        "medianMs": 620,
+        "maxMs": 625
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "target",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 2708,
+          "nameJa": "アクアヴェール",
+          "nameEn": "Aquaveil",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 37,
+            "minMs": 616,
+            "medianMs": 620,
+            "maxMs": 625
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 25861,
+        "castType": 1,
+        "range": 30,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": true,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 25868,
+      "nameJa": "疾風怒濤の計",
+      "nameEn": "Expedient",
+      "onset": "onUse",
+      "isReference": true,
+      "isRange": false,
+      "uses": 5,
+      "first": {
+        "count": 5,
+        "minMs": 0,
+        "medianMs": 0,
+        "maxMs": 0
+      },
+      "result": {
+        "count": 5,
+        "minMs": 618,
+        "medianMs": 624,
+        "maxMs": 664
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "party",
+      "stepMs": 0,
+      "orders": [
+        {
+          "order": 1,
+          "timing": {
+            "count": 5,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 0
+          }
+        },
+        {
+          "order": 2,
+          "timing": {
+            "count": 3,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 0
+          }
+        },
+        {
+          "order": 3,
+          "timing": {
+            "count": 3,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 0
+          }
+        }
+      ],
+      "statuses": [
+        {
+          "statusId": 2711,
+          "nameJa": "怒濤の計",
+          "nameEn": "Desperate Measures",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 5,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 0
+          }
+        },
+        {
+          "statusId": 2712,
+          "nameJa": "疾風の計",
+          "nameEn": "Expedience",
+          "isDefensive": false,
+          "onset": "onUse",
+          "timing": {
+            "count": 5,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 0
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 25868,
+        "castType": 2,
+        "range": 0,
+        "effectRange": 30,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 34685,
+      "nameJa": "テンペラコート",
+      "nameEn": "Tempera Coat",
+      "onset": "onUse",
+      "isReference": true,
+      "isRange": false,
+      "uses": 5,
+      "first": {
+        "count": 5,
+        "minMs": 0,
+        "medianMs": 0,
+        "maxMs": 1
+      },
+      "result": null,
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "self",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 3686,
+          "nameJa": "テンペラコート",
+          "nameEn": "Tempera Coat",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 5,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 1
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 34685,
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 36920,
+      "nameJa": "エクストリームガード",
+      "nameEn": "Guardian",
+      "onset": "delayed",
+      "isReference": false,
+      "isRange": false,
+      "uses": 21,
+      "first": {
+        "count": 21,
+        "minMs": 524,
+        "medianMs": 532,
+        "maxMs": 537
+      },
+      "result": {
+        "count": 21,
+        "minMs": 524,
+        "medianMs": 532,
+        "maxMs": 537
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "self",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 3829,
+          "nameJa": "エクストリームガード",
+          "nameEn": "Guardian",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 21,
+            "minMs": 524,
+            "medianMs": 532,
+            "maxMs": 537
+          }
+        },
+        {
+          "statusId": 3830,
+          "nameJa": "エクストリームガード［バリア］",
+          "nameEn": "Guardian's Will",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 21,
+            "minMs": 524,
+            "medianMs": 532,
+            "maxMs": 537
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 36920,
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 36923,
+      "nameJa": "ダムネーション",
+      "nameEn": "Damnation",
+      "onset": "delayed",
+      "isReference": false,
+      "isRange": false,
+      "uses": 33,
+      "first": {
+        "count": 33,
+        "minMs": 615,
+        "medianMs": 619,
+        "maxMs": 626
+      },
+      "result": {
+        "count": 33,
+        "minMs": 615,
+        "medianMs": 619,
+        "maxMs": 626
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "self",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 3832,
+          "nameJa": "ダムネーション",
+          "nameEn": "Damnation",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 33,
+            "minMs": 615,
+            "medianMs": 619,
+            "maxMs": 626
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 36923,
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 36935,
+      "nameJa": "グレートネビュラ",
+      "nameEn": "Great Nebula",
+      "onset": "delayed",
+      "isReference": false,
+      "isRange": false,
+      "uses": 10,
+      "first": {
+        "count": 10,
+        "minMs": 529,
+        "medianMs": 532,
+        "maxMs": 537
+      },
+      "result": {
+        "count": 10,
+        "minMs": 529,
+        "medianMs": 532,
+        "maxMs": 537
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "self",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 3838,
+          "nameJa": "グレートネビュラ",
+          "nameEn": "Great Nebula",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 10,
+            "minMs": 529,
+            "medianMs": 532,
+            "maxMs": 537
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 36935,
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 36962,
+      "nameJa": "天眼通",
+      "nameEn": "Tengentsu",
+      "onset": "onUse",
+      "isReference": false,
+      "isRange": false,
+      "uses": 100,
+      "first": {
+        "count": 100,
+        "minMs": 0,
+        "medianMs": 0,
+        "maxMs": 3
+      },
+      "result": {
+        "count": 99,
+        "minMs": 613,
+        "medianMs": 621,
+        "maxMs": 666
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "self",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 3853,
+          "nameJa": "天眼通",
+          "nameEn": "Tengentsu",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 100,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 3
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 36962,
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 37011,
+      "nameJa": "ディヴァインカレス",
+      "nameEn": "Divine Caress",
+      "onset": "onUse",
+      "isReference": false,
+      "isRange": false,
+      "uses": 16,
+      "first": {
+        "count": 16,
+        "minMs": 0,
+        "medianMs": 0,
+        "maxMs": 2
+      },
+      "result": {
+        "count": 15,
+        "minMs": 1017,
+        "medianMs": 1021,
+        "maxMs": 1061
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "party",
+      "stepMs": 0,
+      "orders": [
+        {
+          "order": 1,
+          "timing": {
+            "count": 16,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 2
+          }
+        },
+        {
+          "order": 2,
+          "timing": {
+            "count": 4,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 2
+          }
+        }
+      ],
+      "statuses": [
+        {
+          "statusId": 3903,
+          "nameJa": "ディヴァインカレス［バリア］",
+          "nameEn": "Divine Caress",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 16,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 2
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 37011,
+        "castType": 2,
+        "range": 0,
+        "effectRange": 30,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 37013,
+      "nameJa": "意気軒昂の策",
+      "nameEn": "Concitation",
+      "onset": "onUse",
+      "isReference": false,
+      "isRange": false,
+      "uses": 11,
+      "first": {
+        "count": 11,
+        "minMs": 0,
+        "medianMs": 0,
+        "maxMs": 2
+      },
+      "result": {
+        "count": 9,
+        "minMs": 1106,
+        "medianMs": 1108,
+        "maxMs": 1110
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "party",
+      "stepMs": 0,
+      "orders": [
+        {
+          "order": 1,
+          "timing": {
+            "count": 11,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 2
+          }
+        },
+        {
+          "order": 2,
+          "timing": {
+            "count": 8,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 2
+          }
+        },
+        {
+          "order": 3,
+          "timing": {
+            "count": 7,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 2
+          }
+        }
+      ],
+      "statuses": [
+        {
+          "statusId": 297,
+          "nameJa": "鼓舞",
+          "nameEn": "Galvanize",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 11,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 2
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 37013,
+        "castType": 2,
+        "range": 0,
+        "effectRange": 20,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 37025,
+      "nameJa": "ビエルゴの塔",
+      "nameEn": "the Spire",
+      "onset": "delayed",
+      "isReference": true,
+      "isRange": false,
+      "uses": 4,
+      "first": {
+        "count": 4,
+        "minMs": 618,
+        "medianMs": 621,
+        "maxMs": 623
+      },
+      "result": {
+        "count": 4,
+        "minMs": 618,
+        "medianMs": 621,
+        "maxMs": 623
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "target",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 3892,
+          "nameJa": "ビエルゴの塔",
+          "nameEn": "The Spire",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 4,
+            "minMs": 618,
+            "medianMs": 621,
+            "maxMs": 623
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 37025,
+        "castType": 1,
+        "range": 30,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": true,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 37027,
+      "nameJa": "世界樹の幹",
+      "nameEn": "the Bole",
+      "onset": "delayed",
+      "isReference": true,
+      "isRange": true,
+      "uses": 4,
+      "first": {
+        "count": 4,
+        "minMs": 618,
+        "medianMs": 640,
+        "maxMs": 661
+      },
+      "result": {
+        "count": 4,
+        "minMs": 618,
+        "medianMs": 640,
+        "maxMs": 661
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "target",
+      "stepMs": null,
+      "orders": [],
+      "statuses": [
+        {
+          "statusId": 3890,
+          "nameJa": "世界樹の幹",
+          "nameEn": "The Bole",
+          "isDefensive": true,
+          "onset": "delayed",
+          "timing": {
+            "count": 4,
+            "minMs": 618,
+            "medianMs": 640,
+            "maxMs": 661
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 37027,
+        "castType": 1,
+        "range": 30,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": true,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 37034,
+      "nameJa": "エウクラシア・プログノシスII",
+      "nameEn": "Eukrasian Prognosis II",
+      "onset": "onUse",
+      "isReference": false,
+      "isRange": false,
+      "uses": 34,
+      "first": {
+        "count": 34,
+        "minMs": 0,
+        "medianMs": 0,
+        "maxMs": 3
+      },
+      "result": {
+        "count": 34,
+        "minMs": 927,
+        "medianMs": 932,
+        "maxMs": 938
+      },
+      "hasDamage": false,
+      "isArea": false,
+      "recipients": "party",
+      "stepMs": 0,
+      "orders": [
+        {
+          "order": 1,
+          "timing": {
+            "count": 34,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 3
+          }
+        },
+        {
+          "order": 2,
+          "timing": {
+            "count": 22,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 3
+          }
+        },
+        {
+          "order": 3,
+          "timing": {
+            "count": 18,
+            "minMs": 0,
+            "medianMs": 1,
+            "maxMs": 3
+          }
+        },
+        {
+          "order": 4,
+          "timing": {
+            "count": 17,
+            "minMs": 0,
+            "medianMs": 1,
+            "maxMs": 3
+          }
+        },
+        {
+          "order": 5,
+          "timing": {
+            "count": 14,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 2
+          }
+        },
+        {
+          "order": 6,
+          "timing": {
+            "count": 3,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 0
+          }
+        },
+        {
+          "order": 7,
+          "timing": {
+            "count": 3,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 0
+          }
+        },
+        {
+          "order": 8,
+          "timing": {
+            "count": 2,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 1
+          }
+        }
+      ],
+      "statuses": [
+        {
+          "statusId": 2609,
+          "nameJa": "エウクラシア・プログノシス",
+          "nameEn": "Eukrasian Prognosis",
+          "isDefensive": true,
+          "onset": "onUse",
+          "timing": {
+            "count": 34,
+            "minMs": 0,
+            "medianMs": 0,
+            "maxMs": 3
+          }
+        }
+      ],
+      "raw": {
+        "actionId": 37034,
+        "castType": 2,
+        "range": 0,
+        "effectRange": 20,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    }
+  ],
+  "notAdopted": [
+    {
+      "actionId": 17,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 43,
+      "reason": "tooFew"
+    },
+    {
+      "actionId": 44,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 186,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 805,
+      "reason": "tooFew"
+    },
+    {
+      "actionId": 2241,
+      "reason": "tooFew"
+    },
+    {
+      "actionId": 3542,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 3551,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 3613,
+      "reason": "tooFew"
+    },
+    {
+      "actionId": 3634,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 3636,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 3638,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 7385,
+      "reason": "tooFew"
+    },
+    {
+      "actionId": 7393,
+      "reason": "tooFew"
+    },
+    {
+      "actionId": 7394,
+      "reason": "tooFew"
+    },
+    {
+      "actionId": 7405,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 7498,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 11388,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 11417,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 11424,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 16148,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 16161,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 16471,
+      "reason": "tooFew"
+    },
+    {
+      "actionId": 16538,
+      "reason": "noDefensiveStatus"
+    },
+    {
+      "actionId": 16546,
+      "reason": "noDefensiveStatus"
+    },
+    {
+      "actionId": 16547,
+      "reason": "tooFew"
+    },
+    {
+      "actionId": 16551,
+      "reason": "tooFew"
+    },
+    {
+      "actionId": 16559,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 18304,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 18315,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 23273,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 23280,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 24292,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 24303,
+      "reason": "tooFew"
+    },
+    {
+      "actionId": 24404,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 25754,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 25789,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 25799,
+      "reason": "noDefensiveStatus"
+    },
+    {
+      "actionId": 25841,
+      "reason": "tooFew"
+    },
+    {
+      "actionId": 25873,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 34575,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 34686,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 36927,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 37015,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 37016,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 37031,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 44886,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 44896,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 44897,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 44899,
+      "reason": "noRecord"
+    },
+    {
+      "actionId": 44901,
+      "reason": "noRecord"
+    }
+  ]
+}

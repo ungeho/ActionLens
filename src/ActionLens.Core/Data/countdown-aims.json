@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "2026.11.25.0000.0000",
+  "source": "ActionLens の計測(1つの通信環境)。docs/入力タイミングの調査.md 第8章",
+  "maxQueuedInputMs": 596,
+  "actions": [
+    {
+      "actionId": 24,
+      "nameJa": "シールドロブ",
+      "nameEn": "Shield Lob",
+      "aimSeconds": 0.9,
+      "measured": {
+        "count": 2,
+        "minMs": 929.4,
+        "medianMs": 936.1,
+        "maxMs": 942.8
+      },
+      "estimated": {
+        "basisActionId": 46,
+        "shiftMs": 178,
+        "minMs": 915.4,
+        "medianMs": 953.9,
+        "maxMs": 1006.7
+      }
+    },
+    {
+      "actionId": 46,
+      "nameJa": "トマホーク",
+      "nameEn": "Tomahawk",
+      "aimSeconds": 0.8,
+      "measured": {
+        "count": 29,
+        "minMs": 737.4,
+        "medianMs": 775.9,
+        "maxMs": 828.7
+      },
+      "estimated": null
+    },
+    {
+      "actionId": 3624,
+      "nameJa": "アンメンド",
+      "nameEn": "Unmend",
+      "aimSeconds": 1.0,
+      "measured": {
+        "count": 2,
+        "minMs": 1015.0,
+        "medianMs": 1023.0,
+        "maxMs": 1030.9
+      },
+      "estimated": {
+        "basisActionId": 46,
+        "shiftMs": 268,
+        "minMs": 1005.4,
+        "medianMs": 1043.9,
+        "maxMs": 1096.7
+      }
+    },
+    {
+      "actionId": 16143,
+      "nameJa": "サンダーバレット",
+      "nameEn": "Lightning Shot",
+      "aimSeconds": 0.8,
+      "measured": {
+        "count": 2,
+        "minMs": 770.7,
+        "medianMs": 776.7,
+        "maxMs": 782.6
+      },
+      "estimated": {
+        "basisActionId": 46,
+        "shiftMs": 0,
+        "minMs": 737.4,
+        "medianMs": 775.9,
+        "maxMs": 828.7
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/src/">
+    <Project Path="src/ActionLens/ActionLens.csproj" />
+    <Project Path="src/ActionLens.Core/ActionLens.Core.csproj" />
+    <Project Path="src/ActionLens.Graphics/ActionLens.Graphics.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ActionLens.Core.Tests/ActionLens.Core.Tests.csproj" />
+    <Project Path="tests/ActionLens.Graphics.Tests/ActionLens.Graphics.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/ActLogReport/ActLogReport.csproj" />
+    <Project Path="tools/ActionAreaReport/ActionAreaReport.csproj" />
+    <Project Path="tools/ActionDataProbe/ActionDataProbe.csproj" />
+    <Project Path="tools/ActionEffectReport/ActionEffectReport.csproj" />
+    <Project Path="tools/ActionPotencyReport/ActionPotencyReport.csproj" />
+    <Project Path="tools/ActionRangeReport/ActionRangeReport.csproj" />
+    <Project Path="tools/ActionTimingReport/ActionTimingReport.csproj" />
+    <Project Path="tools/AreaFigureReport/AreaFigureReport.csproj" />
+    <Project Path="tools/PublicTestData/PublicTestData.csproj" />
+    <Project Path="tools/WorldRenderReport/WorldRenderReport.csproj" />
+  </Folder>
+</Solution>

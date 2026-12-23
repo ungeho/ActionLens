@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- D3D11 での描画。Dalamud とゲームに依存しないので、ゲームの外のデバイスで同じ処理を試せる。 -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <!-- D3D11 は Windows だけで動く。プラグインもゲームも Windows 用。 -->
+    <NoWarn>CA1416</NoWarn>
+    <PackageLicenseExpression>AGPL-3.0-or-later</PackageLicenseExpression>
+    <DalamudLibPath Condition="'$(DalamudLibPath)' == ''">$(APPDATA)\XIVLauncher\addon\Hooks\dev\</DalamudLibPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ActionLens.Core\ActionLens.Core.csproj" />
+    <!-- Dalamud が実行時に提供する。配布物には含めない。 -->
+    <Reference Include="TerraFX.Interop.Windows"><HintPath>$(DalamudLibPath)TerraFX.Interop.Windows.dll</HintPath><Private>false</Private></Reference>
+    <EmbeddedResource Include="WorldSurface.hlsl" LogicalName="ActionLens.Graphics.WorldSurface.hlsl" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,43 @@
+Lumina repo game ver: ex1=2026.10.29.0000.0000,ex2=2026.10.29.0000.0000,ex3=2026.11.25.0000.0000,ex4=2026.11.25.0000.0000,ex5=2026.11.25.0000.0000,ffxiv=2026.11.25.0000.0000
+0		parent=0	IsPlayerAction&&!PvP=23	all!PvP=2899
+1	GLA	parent=1	IsPlayerAction&&!PvP=10	all!PvP=10
+2	PGL	parent=2	IsPlayerAction&&!PvP=10	all!PvP=10
+3	MRD	parent=3	IsPlayerAction&&!PvP=11	all!PvP=11
+4	LNC	parent=4	IsPlayerAction&&!PvP=8	all!PvP=8
+5	ARC	parent=5	IsPlayerAction&&!PvP=10	all!PvP=10
+6	CNJ	parent=6	IsPlayerAction&&!PvP=9	all!PvP=9
+7	THM	parent=7	IsPlayerAction&&!PvP=11	all!PvP=11
+19	PLD	parent=1	IsPlayerAction&&!PvP=22	all!PvP=22
+20	MNK	parent=2	IsPlayerAction&&!PvP=24	all!PvP=24
+21	WAR	parent=3	IsPlayerAction&&!PvP=17	all!PvP=17
+22	DRG	parent=4	IsPlayerAction&&!PvP=22	all!PvP=22
+23	BRD	parent=5	IsPlayerAction&&!PvP=23	all!PvP=23
+24	WHM	parent=6	IsPlayerAction&&!PvP=27	all!PvP=27
+25	BLM	parent=7	IsPlayerAction&&!PvP=22	all!PvP=22
+26	ACN	parent=26	IsPlayerAction&&!PvP=15	all!PvP=15
+27	SMN	parent=26	IsPlayerAction&&!PvP=19	all!PvP=19
+28	SCH	parent=26	IsPlayerAction&&!PvP=37	all!PvP=37
+29	ROG	parent=29	IsPlayerAction&&!PvP=9	all!PvP=9
+30	NIN	parent=29	IsPlayerAction&&!PvP=20	all!PvP=20
+31	MCH	parent=31	IsPlayerAction&&!PvP=32	all!PvP=32
+32	DRK	parent=32	IsPlayerAction&&!PvP=30	all!PvP=30
+33	AST	parent=33	IsPlayerAction&&!PvP=37	all!PvP=37
+34	SAM	parent=34	IsPlayerAction&&!PvP=29	all!PvP=29
+35	RDM	parent=35	IsPlayerAction&&!PvP=31	all!PvP=31
+36	BLU	parent=36	IsPlayerAction&&!PvP=125	all!PvP=125
+37	GNB	parent=37	IsPlayerAction&&!PvP=28	all!PvP=28
+38	DNC	parent=38	IsPlayerAction&&!PvP=24	all!PvP=24
+39	RPR	parent=39	IsPlayerAction&&!PvP=24	all!PvP=24
+40	SGE	parent=40	IsPlayerAction&&!PvP=33	all!PvP=33
+41	VPR	parent=41	IsPlayerAction&&!PvP=18	all!PvP=18
+42	PCT	parent=42	IsPlayerAction&&!PvP=20	all!PvP=20
+43	BST	parent=43	IsPlayerAction&&!PvP=20	all!PvP=20
+CastType 0: 9 e.g. 240:Collect(ER0,X0,R0), 815:Collect(ER0,X0,R0), 22182:Scour(ER0,X0,R0), 22183:Brazen Prospector(ER0,X0,R0), 22184:Meticulous Prospector(ER0,X0,R0), 22186:Scour(ER0,X0,R0)
+CastType 1: 820 e.g. 9:Fast Blade(ER0,X0,R-1), 15:Riot Blade(ER0,X0,R-1), 16:Shield Bash(ER0,X0,R-1), 17:Sentinel(ER0,X0,R0), 20:Fight or Flight(ER0,X0,R0), 21:Rage of Halone(ER0,X0,R-1)
+CastType 2: 287 e.g. 23:Circle of Scorn(ER5,X0,R0), 41:Overpower(ER5,X0,R0), 51:Steel Cyclone(ER5,X0,R0), 62:Arm of the Destroyer(ER5,X0,R0), 65:Mantra(ER30,X0,R0), 70:Rockbreaker(ER5,X0,R0)
+CastType 3: 39 e.g. 106:Quick Nock(ER12,X0,R12), 2870:Spread Shot(ER12,X0,R12), 7483:Fuga(ER8,X0,R8), 7513:Moulinet(ER8,X0,R8), 8830:Tenka Goken(ER8,X0,R8), 11383:Snort(ER6,X0,R0)
+CastType 4: 42 e.g. 86:Doom Spike(ER10,X4,R10), 3555:Geirskogul(ER15,X4,R15), 4249:Terminal Velocity(ER30,X4,R30), 7397:Sonic Thrust(ER10,X4,R10), 7400:Nastrond(ER15,X4,R15), 7496:Hissatsu: Guren(ER10,X4,R10)
+CastType 7: 13 e.g. 188:Sacred Soil(ER15,X0,R30), 2262:Shukuchi(ER1,X0,R20), 3569:Asylum(ER15,X0,R30), 3573:Ley Lines(ER3,X0,R0), 7385:Passage of Arms(ER8,X0,R0), 7419:Between the Lines(ER0,X0,R25)
+CastType 8: 1 e.g. 7857:Hissatsu: Soten(ER1,X4,R20)
+CastType 10: 1 e.g. 11420:the Dragon's Voice(ER20,X0,R0)
+roles: 69

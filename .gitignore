@@ -1,0 +1,24 @@
+# ---- ビルドの生成物 ----
+bin/
+obj/
+TestResults/
+
+# ---- 個人の環境・エディターの設定(共有しない) ----
+.vs/
+.idea/
+*.user
+*.suo
+*.rsuser
+*.DotSettings.user
+.vscode/
+.claude/settings.local.json
+
+# ---- ローカルの検証データ(ACT のログの抽出、計測の出力。他人の名前・ID を含みうる) ----
+verification-logs/
+*.log
+
+# ---- GitHub Actions で展開する Dalamud ----
+.dalamud/
+
+# ---- 手元のゲームデータから作るもの(公式の説明文を含む。tools/README.md) ----
+local-data/

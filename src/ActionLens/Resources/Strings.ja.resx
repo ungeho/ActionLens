@@ -1,0 +1,2004 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Tooltip.Header" xml:space="preserve"><value>ActionLens</value></data>
+  <data name="Tooltip.ActionId" xml:space="preserve"><value>アクションID</value></data>
+  <data name="Tooltip.OriginalId" xml:space="preserve"><value>元ID</value></data>
+  <data name="Tooltip.AdjustedId" xml:space="preserve"><value>変化後ID</value></data>
+  <data name="Tooltip.ManagerAdjustedId" xml:space="preserve"><value>ActionManager</value></data>
+  <data name="Tooltip.Unavailable" xml:space="preserve"><value>取得不可</value></data>
+  <data name="Tooltip.EffectiveLevel" xml:space="preserve"><value>有効レベル</value></data>
+  <data name="Tooltip.LevelSynced" xml:space="preserve"><value>シンク中</value></data>
+  <data name="Tooltip.Upgraded" xml:space="preserve"><value>アップグレード後</value></data>
+  <data name="Tooltip.GameData" xml:space="preserve"><value>ゲームデータ</value></data>
+  <data name="Config.WindowTitle" xml:space="preserve"><value>ActionLens 設定</value></data>
+  <data name="Config.ShowTooltipInfo" xml:space="preserve"><value>アクションのTooltipに補足情報を表示する</value></data>
+  <data name="Config.ShowTooltipInfoHelp" xml:space="preserve"><value>元の説明文の下に、範囲の形状・発生位置・寸法を追記します。元の説明文はそのまま残ります。PvPでは表示しません。</value></data>
+  <data name="Config.ShowAreaFigure" xml:space="preserve"><value>アクションのTooltipの右端に範囲の図形を表示する</value></data>
+  <data name="Config.ShowAreaFigureHelp" xml:space="preserve"><value>形状と発生位置を示す模式図です。
+- 縮尺や扇形の角度は、実際の判定と一致しません
+- 輪郭の破線は、寸法が不明または未検証の部分です
+- 色は、その範囲の効果の種類を示します(凡例タブ)
+- 表示中は「距離」と「範囲」を図形の左へ移します。空きがないときは表示しません</value></data>
+  <data name="Effect.Attack" xml:space="preserve"><value>攻撃(継続ダメージを含む)</value></data>
+  <data name="Effect.AttackSupport" xml:space="preserve"><value>攻撃支援(与ダメージ・クリティカル率の上昇など)</value></data>
+  <data name="Effect.Recovery" xml:space="preserve"><value>回復・維持支援(HP・MPの回復、MP消費の軽減、バリア、蘇生など)</value></data>
+  <data name="Effect.Mitigation" xml:space="preserve"><value>防御・軽減(敵の与ダメージ低下、ノックバック無効などを含む)</value></data>
+  <data name="Effect.Disruption" xml:space="preserve"><value>妨害・弱体(スタン、睡眠、バインド、ヘヴィなど)</value></data>
+  <data name="Effect.Unknown" xml:space="preserve"><value>未分類・不明</value></data>
+  <data name="Config.AreaFigureLegend" xml:space="preserve"><value>- 複数の効果がある範囲は、色の違う輪郭を重ねて示します。1色だけが破線なら、その効果の半径は未確認です。どの色も、一部分だけの効果ではありません。離れた円は、半径の違う別の範囲です。
+- 3種類以上の効果がある扇形は、輪郭を1色にし、中の記号で種類を示します。
+- 緑の丸は自分、赤いひし形は敵、黄緑の四角は味方、白い十字は地面の指定位置です。範囲の中の小さな印は効果が及ぶ相手の種類を示し、実際の数や位置ではありません。
+- 次の記号は、範囲ではありません。
+- 水色の十字: HPの回復。中が空の水色の盾: バリア。十字の入った盾: その両方です。
+- 自分の印を囲む水色の盾は、範囲とは別の、自分だけへのバリアです。
+- 範囲の外の小さな記号: 付随する回復・バリア・MP回復で、範囲に及ぶとは限りません。攻撃に付随するものは自分への効果で、ほかの相手なら印を添えます。
+- 小さな円で囲んだ記号: コンボの成立時、効果時間の終了時、被弾時など、条件を満たしたときや後で出る効果です。
+- 白い矢印: 移動。白い三角は自分の設置物、味方から自分への矢印は引き寄せです。矢印の長さは距離を示しません。
+- 赤い山形: 敵視。上向きは増加、下向きは減少です。印だけの自分の上にあるものは敵視の獲得量で、白い斜線はその解除です。
+- 大きな青い盾: ∞はほとんどの攻撃の無効、1はHPが1未満にならない効果です。
+- 左右の壁は吹き飛ばし・引き寄せの無効、上下の囲みは行動妨害の無効、下の横棒は詠唱中断の防止です。
+- しずく: MPの回復または消費の軽減です。
+- 自分の下の弧と記号: 後のアクションの準備です。稲妻は攻撃、太い矢印は攻撃支援、十字は回復と回復量の上昇など、しずくはMP、塗りつぶした青い盾は防御、ばつ印は妨害を示します。ほかの図形の隅にある小さな記号も同じ意味です。</value></data>
+  <data name="Config.Language" xml:space="preserve"><value>表示言語</value></data>
+  <data name="Config.Language.Auto" xml:space="preserve"><value>自動(ゲームのクライアント言語)</value></data>
+  <data name="Config.Language.Japanese" xml:space="preserve"><value>日本語</value></data>
+  <data name="Config.Language.English" xml:space="preserve"><value>English</value></data>
+  <data name="Config.DevNotice" xml:space="preserve"><value>開発版です。「未検証」の値は、ゲーム内で確認していません。</value></data>
+  <data name="Command.Help" xml:space="preserve"><value>ActionLens の設定を開きます。「/actionlens dump」でTooltipの文字列をログに出力、「/actionlens json」でアクションの診断情報をクリップボードにコピーします。「/actionlens timing」で開発者向けの計測画面、「/actionlens sim」で回復量シミュレーション、「/actionlens preview」で範囲プレビューを開きます。「/actionlens world」で、範囲プレビューのワールド表示を切り替えます（非戦闘状態かつコンテンツ外のみ）。</value></data>
+  <data name="Command.Dumped" xml:space="preserve"><value>ActionLens: アクションTooltipの文字列をDalamudのログ(/xllog)に出力しました。</value></data>
+  <data name="Command.DumpNoTooltip" xml:space="preserve"><value>ActionLens: アクションTooltipのデータがありません。先にアクションにカーソルを合わせてください。</value></data>
+  <data name="Area.Shape.Unknown" xml:space="preserve"><value>形状不明</value></data>
+  <data name="Area.Shape.SingleTarget" xml:space="preserve"><value>単体</value></data>
+  <data name="Area.Shape.Circle" xml:space="preserve"><value>円形</value></data>
+  <data name="Area.Shape.Rectangle" xml:space="preserve"><value>長方形</value></data>
+  <data name="Area.Shape.Cone" xml:space="preserve"><value>扇形</value></data>
+  <data name="Area.Shape.Donut" xml:space="preserve"><value>ドーナツ形</value></data>
+  <data name="Area.Shape.Special" xml:space="preserve"><value>特殊な範囲</value></data>
+  <data name="Area.Origin.Unknown" xml:space="preserve"><value>発生位置不明の</value></data>
+  <data name="Area.Origin.Self" xml:space="preserve"><value>自己中心</value></data>
+  <data name="Area.Origin.Target" xml:space="preserve"><value>対象中心</value></data>
+  <data name="Area.Origin.SelfTowardTarget" xml:space="preserve"><value>対象方向への</value></data>
+  <data name="Area.Origin.SelfFront" xml:space="preserve"><value>自分の正面への</value></data>
+  <data name="Area.Origin.SelfBack" xml:space="preserve"><value>自分の後方への</value></data>
+  <data name="Area.Origin.SelfPlaced" xml:space="preserve"><value>足元設置の</value></data>
+  <data name="Area.Origin.Ground" xml:space="preserve"><value>地面指定位置中心</value></data>
+  <data name="Area.Origin.PetOrObject" xml:space="preserve"><value>ペット・設置物基準の</value></data>
+  <data name="Area.Origin.LinkedAlly" xml:space="preserve"><value>特定の味方中心</value></data>
+  <data name="Area.Origin.Multiple" xml:space="preserve"><value>複数箇所の</value></data>
+  <data name="Area.Field.Shape" xml:space="preserve"><value>形状</value></data>
+  <data name="Area.Field.Origin" xml:space="preserve"><value>発生位置</value></data>
+  <data name="Area.Field.Radius" xml:space="preserve"><value>半径</value></data>
+  <data name="Area.Field.Length" xml:space="preserve"><value>長さ</value></data>
+  <data name="Area.Field.Width" xml:space="preserve"><value>全幅</value></data>
+  <data name="Area.Field.ConeAngle" xml:space="preserve"><value>扇の開き角</value></data>
+  <data name="Area.Field.InnerRadius" xml:space="preserve"><value>内側半径</value></data>
+  <data name="Area.Field.OuterRadius" xml:space="preserve"><value>外側半径</value></data>
+  <data name="Area.Field.Note" xml:space="preserve"><value>補足</value></data>
+  <data name="Area.Field.RelatedActionId" xml:space="preserve"><value>関連アクション</value></data>
+  <data name="Area.Category.Classified" xml:space="preserve"><value>分類済み</value></data>
+  <data name="Area.Category.MissingDimension" xml:space="preserve"><value>寸法の一部が不明</value></data>
+  <data name="Area.Category.Special" xml:space="preserve"><value>特殊</value></data>
+  <data name="Area.Category.Unclassified" xml:space="preserve"><value>未分類</value></data>
+  <data name="Area.Correction.None" xml:space="preserve"><value>なし</value></data>
+  <data name="Area.Correction.Applied" xml:space="preserve"><value>適用</value></data>
+  <data name="Area.Correction.NotApplicable" xml:space="preserve"><value>対象外(レベル条件、または未解決事項のみ)</value></data>
+  <data name="Area.Correction.Stale" xml:space="preserve"><value>未適用(ゲームデータが変化)</value></data>
+  <data name="Area.Correction.Rejected" xml:space="preserve"><value>未適用(矛盾)</value></data>
+  <data name="Area.Verification.Unverified" xml:space="preserve"><value>未検証</value></data>
+  <data name="Area.Verification.ExternalSource" xml:space="preserve"><value>外部資料</value></data>
+  <data name="Area.Verification.GameData" xml:space="preserve"><value>ゲームデータ</value></data>
+  <data name="Area.Verification.RelatedActionData" xml:space="preserve"><value>関連アクションのデータ</value></data>
+  <data name="Area.Verification.GameDescription" xml:space="preserve"><value>ゲーム内説明文</value></data>
+  <data name="Area.Verification.InGame" xml:space="preserve"><value>ゲーム内で実測</value></data>
+  <data name="Area.Dimension.Radius" xml:space="preserve"><value>半径{0}m</value></data>
+  <data name="Area.Dimension.Length" xml:space="preserve"><value>長さ{0}m</value></data>
+  <data name="Area.Dimension.Width" xml:space="preserve"><value>全幅{0}m</value></data>
+  <data name="Area.Dimension.ConeAngle" xml:space="preserve"><value>開き角{0}度</value></data>
+  <data name="Area.Dimension.InnerRadius" xml:space="preserve"><value>内側半径{0}m</value></data>
+  <data name="Area.Dimension.OuterRadius" xml:space="preserve"><value>外側半径{0}m</value></data>
+  <data name="Area.SingleSelf" xml:space="preserve"><value>単体(自分)</value></data>
+  <data name="Area.SingleTarget" xml:space="preserve"><value>単体(対象)</value></data>
+  <data name="Area.Movement" xml:space="preserve"><value>移動のみ(範囲効果なし)</value></data>
+  <data name="Area.Format" xml:space="preserve"><value>{0}{1}</value></data>
+  <data name="Area.Separator" xml:space="preserve"><value>・</value></data>
+  <data name="Area.ListSeparator" xml:space="preserve"><value>、</value></data>
+  <data name="Area.Label" xml:space="preserve"><value>範囲</value></data>
+  <data name="Area.AdditionalLabel" xml:space="preserve"><value>追加の範囲</value></data>
+  <data name="Area.HasAdditional" xml:space="preserve"><value>ほかにも範囲効果あり</value></data>
+  <data name="Area.Range" xml:space="preserve"><value>射程</value></data>
+  <data name="Area.RangeUnavailable" xml:space="preserve"><value>取得できません</value></data>
+  <data name="Area.RangeUnavailableWeapon" xml:space="preserve"><value>取得できません(装備中の主武器で決まる)</value></data>
+  <data name="Area.RangeUnavailableRaw" xml:space="preserve"><value>取得できません(データ上は{0}m)</value></data>
+  <data name="Area.RangeAmbiguousZero" xml:space="preserve"><value>0m(確定できません)</value></data>
+  <data name="Area.RangeDiffers" xml:space="preserve"><value>(標準Tooltipの表示は{0}m)</value></data>
+  <data name="Area.DevRange" xml:space="preserve"><value>射程の解決</value></data>
+  <data name="Area.DevRangeId" xml:space="preserve"><value>生の値 {0} / 解決値 {1} / ID {2} ({3})</value></data>
+  <data name="Area.DevRangeIdDiffers" xml:space="preserve"><value>、表示中のIDと異なる</value></data>
+  <data name="Area.DevRangeBasis" xml:space="preserve"><value>射程の根拠</value></data>
+  <data name="Area.DevRangeReduced" xml:space="preserve"><value>、水鏡で短縮 {0}/16</value></data>
+  <data name="Area.DevRangeTooltip" xml:space="preserve"><value>標準Tooltip</value></data>
+  <data name="Area.RangeIdSource.None" xml:space="preserve"><value>特定できない</value></data>
+  <data name="Area.RangeIdSource.AgentActionId" xml:space="preserve"><value>ActionId</value></data>
+  <data name="Area.RangeIdSource.AgentAdjustedId" xml:space="preserve"><value>AdjustedId</value></data>
+  <data name="Area.RangeFailure.None" xml:space="preserve"><value>なし</value></data>
+  <data name="Area.RangeFailure.ActionIdUnresolved" xml:space="preserve"><value>IDを特定できない</value></data>
+  <data name="Area.RangeFailure.ActionNotFound" xml:space="preserve"><value>ゲームデータにIDがない</value></data>
+  <data name="Area.RangeFailure.NotMainThread" xml:space="preserve"><value>メインスレッドではない</value></data>
+  <data name="Area.RangeFailure.PlayerNotLoaded" xml:space="preserve"><value>キャラクターの情報がない</value></data>
+  <data name="Area.RangeFailure.CallFailed" xml:space="preserve"><value>取得処理のエラー</value></data>
+  <data name="Area.RangeFailure.InvalidValue" xml:space="preserve"><value>不正な値</value></data>
+  <data name="Area.RangeBasis.Unknown" xml:space="preserve"><value>不明</value></data>
+  <data name="Area.RangeBasis.SheetValue" xml:space="preserve"><value>アクションのデータ</value></data>
+  <data name="Area.RangeBasis.MainHandWeapon" xml:space="preserve"><value>装備中の主武器</value></data>
+  <data name="Area.RangeBasis.GameValue" xml:space="preserve"><value>ゲームの計算結果</value></data>
+  <data name="Area.RangeTooltip.NotCompared" xml:space="preserve"><value>照合なし</value></data>
+  <data name="Area.RangeTooltip.TextUnreadable" xml:space="preserve"><value>読み取れない</value></data>
+  <data name="Area.RangeTooltip.Matches" xml:space="preserve"><value>一致</value></data>
+  <data name="Area.RangeTooltip.Differs" xml:space="preserve"><value>不一致</value></data>
+  <data name="Area.RangeValue" xml:space="preserve"><value>{0}m</value></data>
+  <data name="Area.Missing" xml:space="preserve"><value>不明</value></data>
+  <data name="Area.Unverified" xml:space="preserve"><value>未検証</value></data>
+  <data name="Area.DevRaw" xml:space="preserve"><value>対象条件</value></data>
+  <data name="Area.DevDataOnly" xml:space="preserve"><value>補正前</value></data>
+  <data name="Area.DevCategory" xml:space="preserve"><value>分類結果</value></data>
+  <data name="Area.DevCorrection" xml:space="preserve"><value>補正</value></data>
+  <data name="Area.DevSources" xml:space="preserve"><value>情報源</value></data>
+  <data name="Config.ShowHpEstimate" xml:space="preserve"><value>アクションの推定回復量・推定バリア量を表示する</value></data>
+  <data name="Config.ShowHpEstimateHelp" xml:space="preserve"><value>## 数値の意味
+- **回復力**: スキルの説明文の威力。能力値によらない
+- **回復量**: 現在の能力値から計算したHPの量(理論値。満タンを超える分も含む)
+- **推定幅**: 「中心 ± 幅」の幅。計算上の最小値と最大値の半分の差で、乱数などによる計算上の幅(平均や標準偏差ではない)
+- 係数は実測に基づく暫定値です
+## 変動する条件
+- 装備・能力値
+- レベルシンク・アイテムレベルシンク
+- ロールボーナス(パーティボーナス。ソロとパーティでは条件が違います)
+## 計算に含まれないもの
+- 状態による回復量の上昇・低下(自分や他者のバフ・デバフ)。アクション自身が付ける、測定で確かめた補正だけは含みます
+- オーバーヒールによる実際の回復量の減少(推定は満タンを超える分も含みます)
+## 能力値の扱い
+- ゲームが現在示す能力値をそのまま使い、ActionLensはシンクやロールボーナスの補正を重ねません
+- 武器の基本性能だけは装備のデータから読み、シンクの上限を当てはめます
+- 取得した能力値がシンクとロールボーナスを含むことは、ゲーム内の表示と照合して確認済みです(レベルシンク・アイテムレベルシンク各1条件、ロールボーナスはフェイスの編成)
+## 未検証の条件
+- プレイヤーのパーティでのロールボーナスの反映は未確認です
+- 今の条件に当てはまる未検証の条件は、詳細表示の「推定の未検証条件」に出ます。根拠が足りない条件(Lv80〜89・91〜99など)では推定しません
+## 利用方法
+- 同じ環境・条件(装備、シンク、パーティ構成)なら、スキル間の回復量の比較にも使えます
+- 無効にしても、回復力の表示は残ります</value></data>
+  <data name="Config.DisplayMode" xml:space="preserve"><value>表示モード</value></data>
+  <data name="Config.DisplayMode.Normal" xml:space="preserve"><value>通常</value></data>
+  <data name="Config.DisplayMode.Detailed" xml:space="preserve"><value>詳細</value></data>
+  <data name="Config.DisplayMode.Developer" xml:space="preserve"><value>開発者</value></data>
+  <data name="Config.DisplayMode.NormalHelp" xml:space="preserve"><value>形状・発生位置・主な寸法を表示します。</value></data>
+  <data name="Config.DisplayMode.DetailedHelp" xml:space="preserve"><value>射程、追加の範囲、不明・未検証の項目も表示します。</value></data>
+  <data name="Config.DisplayMode.DeveloperHelp" xml:space="preserve"><value>アクションID、ゲームデータの生の値、分類と補正の状況、情報源も表示します。</value></data>
+  <data name="Command.JsonCopied" xml:space="preserve"><value>ActionLens: アクションの診断情報(JSON)をクリップボードにコピーしました。</value></data>
+  <data name="Command.JsonUnavailable" xml:space="preserve"><value>ActionLens: 診断できるアクションがありません。先に対象のアクションにカーソルを合わせてください(PvPは対象外です)。</value></data>
+  <data name="Area.UnverifiedMark" xml:space="preserve"><value>(未検証)</value></data>
+  <data name="Perf.CandidateEqual.Damage" xml:space="preserve"><value>{0}体で{1}と同威力</value></data>
+  <data name="Perf.CandidateEqual.Healing" xml:space="preserve"><value>{0}人で{1}と同回復力</value></data>
+  <data name="Perf.CandidateHigher.Damage" xml:space="preserve"><value>{0}体以上で{1}より高威力</value></data>
+  <data name="Perf.CandidateHigher.Healing" xml:space="preserve"><value>{0}人以上で合計回復力が{1}より高い</value></data>
+  <data name="Perf.BaselineEqual.Damage" xml:space="preserve"><value>{0}体で{1}と同威力</value></data>
+  <data name="Perf.BaselineEqual.Healing" xml:space="preserve"><value>{0}人で{1}と同回復力</value></data>
+  <data name="Perf.BaselineLower.Damage" xml:space="preserve"><value>{0}体以上で{1}より低威力</value></data>
+  <data name="Perf.BaselineLower.Healing" xml:space="preserve"><value>{0}人以上で合計回復力が{1}より低い</value></data>
+  <data name="Perf.Row.Damage" xml:space="preserve"><value>{0}体 {1}対{2}({3})</value></data>
+  <data name="Perf.Row.Healing" xml:space="preserve"><value>{0}人 {1}対{2}({3})</value></data>
+  <data name="Perf.Equal.Damage" xml:space="preserve"><value>同威力になる対象数: {0}体</value></data>
+  <data name="Perf.Equal.Healing" xml:space="preserve"><value>同回復力になる対象数: {0}人</value></data>
+  <data name="Perf.NoEqual.Damage" xml:space="preserve"><value>同威力になる対象数: なし({0}体まで)</value></data>
+  <data name="Perf.NoEqual.Healing" xml:space="preserve"><value>同回復力になる対象数: なし({0}人まで)</value></data>
+  <data name="Perf.CompareLabel.Damage" xml:space="preserve"><value>威力の比較</value></data>
+  <data name="Perf.CompareLabel.Healing" xml:space="preserve"><value>回復力の比較</value></data>
+  <data name="Perf.TheoryNote.Damage" xml:space="preserve"><value>説明文の威力だけの理論値(バフ・追加効果・リソース獲得は含まず、最適行動の判定ではない)</value></data>
+  <data name="Perf.TheoryNote.Healing" xml:space="preserve"><value>説明文の回復力だけによる理論値で、オーバーヒールや状況に合うかは考慮しない</value></data>
+  <data name="Perf.Outcome.Lower" xml:space="preserve"><value>下回る</value></data>
+  <data name="Perf.Outcome.Equal" xml:space="preserve"><value>同じ</value></data>
+  <data name="Perf.Outcome.Higher" xml:space="preserve"><value>上回る</value></data>
+  <data name="Perf.Condition.BloodLilyReady" xml:space="preserve"><value>ブラッドリリー完成時</value></data>
+  <data name="Perf.Condition.ThreeLilies" xml:space="preserve"><value>リリー3つから</value></data>
+  <data name="Perf.Reason.NotLearnedAtLevel" xml:space="preserve"><value>現在のレベルでは未習得</value></data>
+  <data name="Perf.Reason.NotUnlocked" xml:space="preserve"><value>習得条件が未達成</value></data>
+  <data name="Perf.Reason.ActionNotFound" xml:space="preserve"><value>ゲームデータにない</value></data>
+  <data name="Perf.Reason.NoUniquePotency" xml:space="preserve"><value>無条件の値を1つに決められない</value></data>
+  <data name="Perf.Reason.UnsupportedEffect" xml:space="preserve"><value>解析できない効果がある</value></data>
+  <data name="Perf.Reason.UnknownArea" xml:space="preserve"><value>単体か範囲か不明</value></data>
+  <data name="Perf.Reason.DifferentRecast" xml:space="preserve"><value>リキャストタイムが違う</value></data>
+  <data name="Perf.Reason.NotGlobalCooldown" xml:space="preserve"><value>GCDを共有しない</value></data>
+  <data name="Perf.Reason.DifferentGcdCount" xml:space="preserve"><value>GCDの回数が違う</value></data>
+  <data name="Perf.Status.NoPotency" xml:space="preserve"><value>威力・回復力の記載なし</value></data>
+  <data name="Perf.Status.Parsed" xml:space="preserve"><value>構造化済み</value></data>
+  <data name="Perf.Status.Partial" xml:space="preserve"><value>一部だけ構造化</value></data>
+  <data name="Perf.Status.Unsupported" xml:space="preserve"><value>未対応</value></data>
+  <data name="Perf.Status.NoDescription" xml:space="preserve"><value>説明文なし</value></data>
+  <data name="Perf.Kind.Damage" xml:space="preserve"><value>威力</value></data>
+  <data name="Perf.Kind.Heal" xml:space="preserve"><value>回復力</value></data>
+  <data name="Perf.Kind.DamageOverTime" xml:space="preserve"><value>継続ダメージ</value></data>
+  <data name="Perf.Kind.HealOverTime" xml:space="preserve"><value>継続回復</value></data>
+  <data name="Perf.Kind.Barrier" xml:space="preserve"><value>バリア</value></data>
+  <data name="Perf.ConditionKind.Combo" xml:space="preserve"><value>コンボ</value></data>
+  <data name="Perf.ConditionKind.Positional" xml:space="preserve"><value>方向指定</value></data>
+  <data name="Perf.ConditionKind.ComboPositional" xml:space="preserve"><value>コンボかつ方向指定</value></data>
+  <data name="Perf.ConditionKind.State" xml:space="preserve"><value>状態</value></data>
+  <data name="Perf.ConditionKind.StackCount" xml:space="preserve"><value>スタック</value></data>
+  <data name="Perf.ConditionKind.ScalingMaximum" xml:space="preserve"><value>変動の上限</value></data>
+  <data name="Perf.ConditionKind.Triggered" xml:space="preserve"><value>発動条件</value></data>
+  <data name="Perf.Unsupported.UnrecognizedPotencyText" xml:space="preserve"><value>未対応の構文</value></data>
+  <data name="Perf.Unsupported.ValueWithoutContext" xml:space="preserve"><value>何の値か不明</value></data>
+  <data name="Perf.Unsupported.PerStackFormula" xml:space="preserve"><value>スタック等による加算</value></data>
+  <data name="Perf.Unsupported.AdditiveBonus" xml:space="preserve"><value>効果中の一律加算</value></data>
+  <data name="Perf.Unsupported.Probabilistic" xml:space="preserve"><value>確率による変化</value></data>
+  <data name="Perf.Unsupported.AmbiguousHitCount" xml:space="preserve"><value>1回分か合計か不明</value></data>
+  <data name="Perf.Unsupported.PetOrDeployable" xml:space="preserve"><value>ペット・設置物の攻撃</value></data>
+  <data name="Perf.Unsupported.AccumulatedAmount" xml:space="preserve"><value>蓄積量に依存</value></data>
+  <data name="Perf.Unsupported.UnknownMacro" xml:space="preserve"><value>未対応のマクロ</value></data>
+  <data name="Perf.Barrier.EquivalentPotency" xml:space="preserve"><value>回復力{0}相当</value></data>
+  <data name="Perf.Barrier.PercentOfHealing" xml:space="preserve"><value>回復量の{0}%</value></data>
+  <data name="Perf.Barrier.PercentOfMaximumHp" xml:space="preserve"><value>最大HPの{0}%</value></data>
+  <data name="Perf.Rounding.Exact" xml:space="preserve"><value>端数処理なし</value></data>
+  <data name="Perf.Rounding.FloorPerTarget" xml:space="preserve"><value>対象ごとに切り捨て</value></data>
+  <data name="Perf.Conditional" xml:space="preserve"><value>(条件付き)</value></data>
+  <data name="Perf.Indeterminate" xml:space="preserve"><value>判定不能</value></data>
+  <data name="Perf.IndeterminateLabel" xml:space="preserve"><value>比較: {0}</value></data>
+  <data name="Perf.ReasonLabel" xml:space="preserve"><value>理由</value></data>
+  <data name="Perf.With" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="Perf.Calculation" xml:space="preserve"><value>計算</value></data>
+  <data name="Perf.PerTarget" xml:space="preserve"><value>{0}×対象数</value></data>
+  <data name="Perf.PerTargetFalloff" xml:space="preserve"><value>{0}+{1}×(対象数-1)[残り{2}%、原文「{3}」]</value></data>
+  <data name="Perf.Versus" xml:space="preserve"><value>{0} 対 {1}</value></data>
+  <data name="Perf.ConditionLabel" xml:space="preserve"><value>比較条件</value></data>
+  <data name="Perf.Level" xml:space="preserve"><value>有効レベル{0}</value></data>
+  <data name="Perf.SameRecast" xml:space="preserve"><value>リキャスト{0}秒で同じ</value></data>
+  <data name="Perf.Bonus" xml:space="preserve"><value>{0}の追加回復(1人+{1}、{2})が発生する場合: {3}</value></data>
+  <data name="Perf.List" xml:space="preserve"><value>、</value></data>
+  <data name="Perf.Step" xml:space="preserve"><value>{0}×{1}回</value></data>
+  <data name="Perf.Plus" xml:space="preserve"><value>+</value></data>
+  <data name="Perf.DevStatus" xml:space="preserve"><value>威力の解析</value></data>
+  <data name="Perf.DevComponents" xml:space="preserve"><value>構造化した値</value></data>
+  <data name="Perf.DevBefore" xml:space="preserve"><value>解析前(英語)</value></data>
+  <data name="Perf.DevAfter" xml:space="preserve"><value>条件の評価後(英語)</value></data>
+  <data name="Perf.DevRule" xml:space="preserve"><value>比較ルール</value></data>
+  <data name="Perf.DevNoRule" xml:space="preserve"><value>比較ルール: なし</value></data>
+  <data name="Perf.DevUnsupported" xml:space="preserve"><value>未解析の効果</value></data>
+  <data name="Perf.DevNone" xml:space="preserve"><value>なし</value></data>
+  <data name="Perf.DevUnlock" xml:space="preserve"><value>習得条件</value></data>
+  <data name="Perf.Unlocked" xml:space="preserve"><value>達成済み</value></data>
+  <data name="Perf.NotUnlocked" xml:space="preserve"><value>未達成</value></data>
+  <data name="Perf.UnlockUnknown" xml:space="preserve"><value>判定できない</value></data>
+  <data name="Perf.LevelOnly" xml:space="preserve"><value>レベルのみ</value></data>
+  <data name="Perf.Truncated" xml:space="preserve"><value>…(全文は /actionlens json)</value></data>
+  <data name="Perf.BonusOne" xml:space="preserve"><value>{0}だけに適用</value></data>
+  <data name="Perf.BonusBoth" xml:space="preserve"><value>両方に適用</value></data>
+  <data name="Sustained.Basis.Description" xml:space="preserve"><value>説明文</value></data>
+  <data name="Sustained.Basis.Measured" xml:space="preserve"><value>実測</value></data>
+  <data name="Sustained.Basis.PublicSource" xml:space="preserve"><value>資料</value></data>
+  <data name="Sustained.Basis.Assumed" xml:space="preserve"><value>仮定</value></data>
+  <data name="Sustained.Delivery.Attached" xml:space="preserve"><value>対象付与</value></data>
+  <data name="Sustained.Delivery.Ground" xml:space="preserve"><value>設置</value></data>
+  <data name="Sustained.Delivery.Channeled" xml:space="preserve"><value>構え中</value></data>
+  <data name="Sustained.Activation.OnUse" xml:space="preserve"><value>使用時</value></data>
+  <data name="Sustained.Activation.Combo" xml:space="preserve"><value>コンボ成立時</value></data>
+  <data name="Sustained.Activation.BarrierExpired" xml:space="preserve"><value>バリア終了時</value></data>
+  <data name="Sustained.Activation.BarrierAbsorbed" xml:space="preserve"><value>バリアを使い切った時</value></data>
+  <data name="Sustained.Activation.DamageTaken" xml:space="preserve"><value>被弾時</value></data>
+  <data name="Sustained.Activation.ExpiredOrDamageTaken" xml:space="preserve"><value>効果終了時または被弾時</value></data>
+  <data name="Sustained.Activation.LowHpOrExpired" xml:space="preserve"><value>HP低下時または効果終了時</value></data>
+  <data name="Sustained.Activation.StackScaling" xml:space="preserve"><value>スタック数で増加・下限</value></data>
+  <data name="Sustained.Activation.StackMaximum" xml:space="preserve"><value>スタック数で増加・上限</value></data>
+  <data name="Sustained.Activation.Unclassified" xml:space="preserve"><value>条件付き</value></data>
+  <data name="Sustained.Actor.Player" xml:space="preserve"><value>本人</value></data>
+  <data name="Sustained.Actor.Faerie" xml:space="preserve"><value>フェアリー</value></data>
+  <data name="Sustained.Actor.Seraph" xml:space="preserve"><value>セラフィム</value></data>
+  <data name="Sustained.Actor.FaerieOrSeraph" xml:space="preserve"><value>フェアリーまたはセラフィム</value></data>
+  <data name="Sustained.Actor.OtherPet" xml:space="preserve"><value>ペット</value></data>
+  <data name="Sustained.Actor.Unknown" xml:space="preserve"><value>不明</value></data>
+  <data name="Sustained.Modifier.HealingReceived" xml:space="preserve"><value>被回復+{0}%</value></data>
+  <data name="Sustained.Modifier.HealingDone" xml:space="preserve"><value>回復量+{0}%</value></data>
+  <data name="Sustained.Modifier.DamageDealt" xml:space="preserve"><value>与ダメージ+{0}%</value></data>
+  <data name="Sustained.BasisMark" xml:space="preserve"><value>〔{0}〕</value></data>
+  <data name="Sustained.TotalDamage" xml:space="preserve"><value>合計威力</value></data>
+  <data name="Sustained.TotalHeal" xml:space="preserve"><value>合計回復力</value></data>
+  <data name="Sustained.Times" xml:space="preserve"><value>{0}×{1}回</value></data>
+  <data name="Sustained.TimesRange" xml:space="preserve"><value>{0}×{1}〜{2}回</value></data>
+  <data name="Sustained.ValueRange" xml:space="preserve"><value>{0}〜{1}</value></data>
+  <data name="Sustained.AtPlacement" xml:space="preserve"><value>設置時{0}</value></data>
+  <data name="Sustained.AtUse" xml:space="preserve"><value>発動時{0}</value></data>
+  <data name="Sustained.Immediate" xml:space="preserve"><value>着弾{0}</value></data>
+  <data name="Sustained.Periodic" xml:space="preserve"><value>継続{0}</value></data>
+  <data name="Sustained.Labeled" xml:space="preserve"><value>{0}({1})</value></data>
+  <data name="Sustained.Summary" xml:space="preserve"><value>{0}({1})</value></data>
+  <data name="Sustained.PerTick" xml:space="preserve"><value>1回{0}({1})</value></data>
+  <data name="Sustained.OpenEnded" xml:space="preserve"><value>終了時間が決まらないため合計なし</value></data>
+  <data name="Sustained.IntervalUnknown" xml:space="preserve"><value>発生間隔が不明なため合計なし</value></data>
+  <data name="Sustained.DurationUnknown" xml:space="preserve"><value>継続時間が不明なため合計なし</value></data>
+  <data name="Sustained.CountUnknown" xml:space="preserve"><value>回数を確かめられないため合計なし</value></data>
+  <data name="Sustained.DurationMissing" xml:space="preserve"><value>時間不明</value></data>
+  <data name="Sustained.Interval" xml:space="preserve"><value>{0}秒間隔</value></data>
+  <data name="Sustained.IntervalMissing" xml:space="preserve"><value>間隔不明</value></data>
+  <data name="Sustained.InitialUnknown" xml:space="preserve"><value>設置時tickの有無は不明(合計外)</value></data>
+  <data name="Sustained.SelfEffect" xml:space="preserve"><value>自己補正</value></data>
+  <data name="Sustained.ModifierApplies" xml:space="preserve"><value>{0}を全tickに適用</value></data>
+  <data name="Sustained.ModifierDoesNotApply" xml:space="preserve"><value>{0}はこの継続効果に適用外</value></data>
+  <data name="Sustained.ModifierUnknown" xml:space="preserve"><value>{0}の適用は不明(合計外)</value></data>
+  <data name="Sustained.EndsEarly" xml:space="preserve"><value>途中終了: 移動・他アクション(以降は発生なし)</value></data>
+  <data name="Sustained.Renewed" xml:space="preserve"><value>再付与: 範囲内にいる間(合計は1回の付与分)</value></data>
+  <data name="Sustained.Exclusive" xml:space="preserve"><value>終了前の再使用: {0}×{1}+{2}={3}</value></data>
+  <data name="Sustained.PetNote" xml:space="preserve"><value>実行: {0}(本人と別の能力値)</value></data>
+  <data name="Sustained.DeliveryFor.Attached" xml:space="preserve"><value>対象付与・{0}秒</value></data>
+  <data name="Sustained.DeliveryFor.Ground" xml:space="preserve"><value>設置{0}秒</value></data>
+  <data name="Sustained.DeliveryFor.Channeled" xml:space="preserve"><value>構え中・最大{0}秒</value></data>
+  <data name="Sustained.ImmediateDamage" xml:space="preserve"><value>着弾威力</value></data>
+  <data name="Sustained.ImmediateHeal" xml:space="preserve"><value>直接回復力</value></data>
+  <data name="Sustained.AtPlacementDamage" xml:space="preserve"><value>設置時威力</value></data>
+  <data name="Sustained.AtPlacementHeal" xml:space="preserve"><value>設置時回復力</value></data>
+  <data name="Sustained.AtUseDamage" xml:space="preserve"><value>発動時威力</value></data>
+  <data name="Sustained.AtUseHeal" xml:space="preserve"><value>発動時回復力</value></data>
+  <data name="Sustained.PeriodicDamage" xml:space="preserve"><value>継続威力</value></data>
+  <data name="Sustained.PeriodicHeal" xml:space="preserve"><value>継続回復力</value></data>
+  <data name="Sustained.Product" xml:space="preserve"><value>{0}×{1}={2}</value></data>
+  <data name="Sustained.Timing" xml:space="preserve"><value>発生</value></data>
+  <data name="Sustained.Separator" xml:space="preserve"><value>・</value></data>
+  <data name="Sustained.ModifierInitialOnly" xml:space="preserve"><value>{0}を最初のtickにのみ適用</value></data>
+  <data name="Sustained.ModifierPeriodicOnly" xml:space="preserve"><value>{0}を継続tickにのみ適用</value></data>
+  <data name="Sustained.MainTarget" xml:space="preserve"><value>主対象</value></data>
+  <data name="Sustained.ExclusiveNote" xml:space="preserve"><value>(上の合計と排他)</value></data>
+  <data name="Sustained.DevValues" xml:space="preserve"><value>補正前の値</value></data>
+  <data name="Sustained.DevSources" xml:space="preserve"><value>継続効果の根拠</value></data>
+  <data name="Sustained.DevIssues" xml:space="preserve"><value>継続効果のデータの問題</value></data>
+  <data name="Hp.Heal" xml:space="preserve"><value>推定回復量</value></data>
+  <data name="Hp.Barrier" xml:space="preserve"><value>推定バリア量</value></data>
+  <data name="Hp.Range" xml:space="preserve"><value>{0} ± {1}</value></data>
+  <data name="Hp.Immediate" xml:space="preserve"><value>直接回復量</value></data>
+  <data name="Hp.AtPlacement" xml:space="preserve"><value>設置時回復量</value></data>
+  <data name="Hp.AtUse" xml:space="preserve"><value>発動時回復量</value></data>
+  <data name="Hp.Periodic" xml:space="preserve"><value>継続回復量</value></data>
+  <data name="Hp.Total" xml:space="preserve"><value>合計回復量</value></data>
+  <data name="Hp.BarrierDetail" xml:space="preserve"><value>バリア量</value></data>
+  <data name="Hp.Labeled" xml:space="preserve"><value>{0}({1})</value></data>
+  <data name="Hp.PerTick" xml:space="preserve"><value>1回あたり{0}</value></data>
+  <data name="Hp.Times" xml:space="preserve"><value>{0}、{1}回合計{2}</value></data>
+  <data name="Hp.HasUnverified" xml:space="preserve"><value>〔未検証の条件あり〕</value></data>
+  <data name="Hp.UnverifiedLabel" xml:space="preserve"><value>推定の未検証条件</value></data>
+  <data name="Hp.UnsupportedLabel" xml:space="preserve"><value>回復量の推定</value></data>
+  <data name="Hp.UnsupportedText" xml:space="preserve"><value>未対応({0})</value></data>
+  <data name="Hp.ConditionPotency" xml:space="preserve"><value>{0}・回復力{1}</value></data>
+  <data name="Hp.Note" xml:space="preserve"><value>推定は理論値(オーバーヒール込み・回復量アップ等の状態は除く)</value></data>
+  <data name="Hp.HpOwner.Self" xml:space="preserve"><value>自分の最大HP</value></data>
+  <data name="Hp.HpOwner.Target" xml:space="preserve"><value>自分を対象とした推定値</value></data>
+  <data name="Hp.HpOwner.Unspecified" xml:space="preserve"><value>自分を対象とした推定値</value></data>
+  <data name="Hp.Condition.Level" xml:space="preserve"><value>このレベルの係数</value></data>
+  <data name="Hp.Condition.Job" xml:space="preserve"><value>このジョブ</value></data>
+  <data name="Hp.Condition.EffectKind" xml:space="preserve"><value>このジョブでのこの種類の回復</value></data>
+  <data name="Hp.Condition.ItemLevelSync" xml:space="preserve"><value>アイテムレベルシンク</value></data>
+  <data name="Hp.Condition.RoleBonus" xml:space="preserve"><value>プレイヤーのパーティでのロールボーナス</value></data>
+  <data name="Hp.Condition.PetRoleBonus" xml:space="preserve"><value>ロールボーナスがペットに乗るか(乗らなければ過大)</value></data>
+  <data name="Hp.Condition.FoodOrMedicine" xml:space="preserve"><value>食事・薬の効果中</value></data>
+  <data name="Hp.Condition.SelfModifier" xml:space="preserve"><value>自身の補正の適用(含めていない)</value></data>
+  <data name="Hp.Condition.TickCount" xml:space="preserve"><value>発生回数</value></data>
+  <data name="Hp.Condition.BarrierModel" xml:space="preserve"><value>回復力相当バリアの計算式・乱数・クリティカルの有無</value></data>
+  <data name="Hp.Condition.BarrierRatio" xml:space="preserve"><value>回復量に対するバリアの割合</value></data>
+  <data name="Hp.Condition.TargetMaximumHp" xml:space="preserve"><value>自分以外を対象とした場合の最大HP</value></data>
+  <data name="Hp.Unsupported.StatsUnavailable" xml:space="preserve"><value>能力値を取得できない</value></data>
+  <data name="Hp.Unsupported.LevelCoefficient" xml:space="preserve"><value>このレベルの係数が未検証</value></data>
+  <data name="Hp.Unsupported.LimitedJob" xml:space="preserve"><value>リミテッドジョブ</value></data>
+  <data name="Hp.Unsupported.PetModel" xml:space="preserve"><value>このペットの計算が未検証</value></data>
+  <data name="Hp.Unsupported.UnknownActor" xml:space="preserve"><value>誰の能力値で計算されるか不明</value></data>
+  <data name="Hp.Unsupported.VarianceUnknown" xml:space="preserve"><value>乱数の幅が不明</value></data>
+  <data name="Hp.Unsupported.BarrierBase" xml:space="preserve"><value>基準の回復量が不明</value></data>
+  <data name="Hp.DevInput" xml:space="preserve"><value>推定の入力</value></data>
+  <data name="Hp.DevModel" xml:space="preserve"><value>推定の倍率</value></data>
+  <data name="Hp.DevRange" xml:space="preserve"><value>回復量の最小〜最大</value></data>
+  <data name="Hp.NoCritical" xml:space="preserve"><value>クリティカルなし</value></data>
+  <data name="Hp.BarrierSum" xml:space="preserve"><value>{0}+追加{1}</value></data>
+  <data name="Hp.OnSelf" xml:space="preserve"><value>自分が対象</value></data>
+  <data name="Hp.Condition.PlacedObjectModifier" xml:space="preserve"><value>設置物固有の補正(含めていない)</value></data>
+  <data name="Hp.StackTriggered" xml:space="preserve"><value>推定回復量(被弾時)</value></data>
+  <data name="Hp.StackRemaining" xml:space="preserve"><value>推定回復量(終了時・再使用時)</value></data>
+  <data name="Hp.StackPerHit" xml:space="preserve"><value>{0}/回、最大{1}回</value></data>
+  <data name="Hp.StackPerStack" xml:space="preserve"><value>{0}/残り1スタック</value></data>
+  <data name="Hp.StackPotency" xml:space="preserve"><value>総回復力</value></data>
+  <data name="Hp.StackPotencyValue" xml:space="preserve"><value>{0}〜{1}(発動回数による)</value></data>
+  <data name="Hp.StackNote" xml:space="preserve"><value>本人の能力値と特性による参考値。ベル固有の補正は未確定(含めていない)。既存ログでは本人の回復の{0}〜{1}倍だったが、これは今回の実測範囲で、将来の回復量を保証しない</value></data>
+  <data name="Hp.FaerieNote" xml:space="preserve"><value>フェアリー時の推定値(セラフィム時は未対応)</value></data>
+  <data name="Perf.Basis.SharedRecast" xml:space="preserve"><value>リキャストを共有</value></data>
+  <data name="Perf.Basis.SharedResource" xml:space="preserve"><value>同じリソースを消費</value></data>
+  <data name="Perf.Basis.SameSlot" xml:space="preserve"><value>同じ使用枠のGCD</value></data>
+  <data name="Perf.Reason.RecastNotShared" xml:space="preserve"><value>リキャストを共有していない</value></data>
+  <data name="Perf.Variant" xml:space="preserve"><value>条件付きの威力({0}) {1}対{2}: {3}</value></data>
+  <data name="Perf.VariantEqual" xml:space="preserve"><value>{0}体で同じ</value></data>
+  <data name="Perf.VariantHigher" xml:space="preserve"><value>{0}体以上で上回る</value></data>
+  <data name="Perf.VariantLower" xml:space="preserve"><value>{0}体以上で下回る</value></data>
+  <data name="Perf.VariantNever" xml:space="preserve"><value>逆転しない</value></data>
+  <data name="Perf.VariantSummary" xml:space="preserve"><value>(条件付きの威力では{0}体以上)</value></data>
+  <data name="Perf.Falloff" xml:space="preserve"><value>威力減衰: 主対象{0}、2体目以降{1}(残り{2}%)、合計は2体で{3}・3体で{4}</value></data>
+  <data name="Perf.FalloffConditional" xml:space="preserve"><value>{1}[{0}]</value></data>
+  <data name="Perf.FalloffRatio" xml:space="preserve"><value>威力減衰: 2体目以降は主対象の{0}%</value></data>
+  <data name="Perf.VariantSummaryPartial" xml:space="preserve"><value>(条件によっては{0}体以上)</value></data>
+  <data name="Perf.HitsInTotal" xml:space="preserve"><value>{0}の威力{1}は、{2}回の攻撃の合計とみなす(外部資料とログの集計による)</value></data>
+  <data name="Perf.DevHitsInTotal" xml:space="preserve"><value>({0}回の合計)</value></data>
+  <data name="Perf.DevRecast" xml:space="preserve"><value>リキャスト</value></data>
+  <data name="Perf.DevRecastStep" xml:space="preserve"><value>{0} 現在{1}・基礎値{2}秒</value></data>
+  <data name="Perf.DevRecastUnknown" xml:space="preserve"><value>不明</value></data>
+  <data name="Perf.DevRecastUnit" xml:space="preserve"><value>{0}秒</value></data>
+  <data name="Perf.Combo.Name.Basic.Single" xml:space="preserve"><value>単体コンボ</value></data>
+  <data name="Perf.Combo.Name.Basic.Area" xml:space="preserve"><value>範囲コンボ</value></data>
+  <data name="Perf.Combo.Name.Extended.Single" xml:space="preserve"><value>単体コンボ</value></data>
+  <data name="Perf.Combo.Name.Extended.Area" xml:space="preserve"><value>範囲コンボ(使えるようになる技を含む)</value></data>
+  <data name="Perf.Combo.Name.Chain.Single" xml:space="preserve"><value>単体連続技</value></data>
+  <data name="Perf.Combo.Name.Chain.Area" xml:space="preserve"><value>範囲連続技</value></data>
+  <data name="Perf.Combo.Summary" xml:space="preserve"><value>{0}：{1}（{3}平均威力/GCD{2}）</value></data>
+  <data name="Perf.Combo.SummaryTimed" xml:space="preserve"><value>{0}：{1}（{3}時間あたり{2}）</value></data>
+  <data name="Perf.Combo.Higher" xml:space="preserve"><value>{0}体以上で{1}より高威力</value></data>
+  <data name="Perf.Combo.Equal" xml:space="preserve"><value>{0}体で{1}と同威力</value></data>
+  <data name="Perf.Combo.HigherAfterEqual" xml:space="preserve"><value>{0}体以上で高威力</value></data>
+  <data name="Perf.Combo.Never" xml:space="preserve"><value>{0}体まででは{1}を上回らない</value></data>
+  <data name="Perf.Combo.ShortHigher" xml:space="preserve"><value>{0}体以上</value></data>
+  <data name="Perf.Combo.ShortEqual" xml:space="preserve"><value>{0}体で同威力</value></data>
+  <data name="Perf.Combo.ShortNever" xml:space="preserve"><value>{0}体まで上回らない</value></data>
+  <data name="Perf.Combo.SameOverTime" xml:space="preserve"><value>、平均威力/GCDでも同じ</value></data>
+  <data name="Perf.Combo.TimingUnknown" xml:space="preserve"><value>。GCD間隔が違い、優劣は決まらない</value></data>
+  <data name="Perf.Combo.Positional" xml:space="preserve"><value>、方向指定がすべて成功すると{0}</value></data>
+  <data name="Perf.Combo.Branch" xml:space="preserve"><value>、分岐によっては{0}</value></data>
+  <data name="Perf.Combo.Indeterminate" xml:space="preserve"><value>{0}との比較: 計算できない({1})</value></data>
+  <data name="Perf.Combo.Route" xml:space="preserve"><value>{0}: {1} ＝ 合計{2}、{3}GCD、平均{4}/GCD</value></data>
+  <data name="Perf.Combo.BranchName" xml:space="preserve"><value>[{0}]</value></data>
+  <data name="Perf.Combo.Arrow" xml:space="preserve"><value>→</value></data>
+  <data name="Perf.Combo.SegmentSeparator" xml:space="preserve"><value> ＋ </value></data>
+  <data name="Perf.Combo.Segment" xml:space="preserve"><value>({0})×{1}回</value></data>
+  <data name="Perf.Combo.Step" xml:space="preserve"><value>{0} {1}</value></data>
+  <data name="Perf.Combo.StepCount" xml:space="preserve"><value>{0} {1}×{2}回</value></data>
+  <data name="Perf.Combo.Rows" xml:space="preserve"><value>対象数ごとの平均威力/GCD{0}(範囲対単体): {1} → {2}</value></data>
+  <data name="Perf.Combo.Row" xml:space="preserve"><value>{0}体 {1}対{2}({3})</value></data>
+  <data name="Perf.Combo.RowsTimed" xml:space="preserve"><value>対象数ごとの威力/秒{0}(範囲対単体): {1} → {2}</value></data>
+  <data name="Perf.Combo.RowTimed" xml:space="preserve"><value>{0}体 {1}対{2}({3})</value></data>
+  <data name="Perf.Combo.Interval" xml:space="preserve"><value>GCDの平均間隔: 範囲{0}秒、単体{1}秒</value></data>
+  <data name="Perf.Combo.PositionalRows" xml:space="preserve"><value>方向指定がすべて成功した場合{0}: 単体の平均{1}/GCD → {3}</value></data>
+  <data name="Perf.Combo.Gains" xml:space="preserve"><value>{0}で得られるもの: {1}</value></data>
+  <data name="Perf.Combo.GainAmount" xml:space="preserve"><value>{0} +{1}({2}/GCD)</value></data>
+  <data name="Perf.Combo.GainUnknown" xml:space="preserve"><value>{0}の回復(量の記載なし)</value></data>
+  <data name="Perf.Combo.EffectGrant" xml:space="preserve"><value>{0}[{1}: {2}]</value></data>
+  <data name="Perf.Combo.EffectCombo" xml:space="preserve"><value>コンボ成立時</value></data>
+  <data name="Perf.Combo.EffectSeconds" xml:space="preserve"><value>{0}秒</value></data>
+  <data name="Perf.Combo.EffectChance" xml:space="preserve"><value>確率{0}%</value></data>
+  <data name="Perf.Combo.EffectExtend" xml:space="preserve"><value>効果中は延長・最大{0}秒</value></data>
+  <data name="Perf.Combo.DamageOverTime" xml:space="preserve"><value>{0}の継続ダメージ(平均に含めない): {1}</value></data>
+  <data name="Perf.Combo.DamageOverTimeItem" xml:space="preserve"><value>{0} {1}/回({2})</value></data>
+  <data name="Perf.Combo.DamageOverTimeTotal" xml:space="preserve"><value>最後まで続けば合計{0}</value></data>
+  <data name="Perf.Combo.Heal" xml:space="preserve"><value>{0}の回復: {1}</value></data>
+  <data name="Perf.Combo.HealItem" xml:space="preserve"><value>{0} {2}{1}</value></data>
+  <data name="Perf.Combo.Notes" xml:space="preserve"><value>仮定と、計算に含めないもの: {0}</value></data>
+  <data name="Perf.Combo.ProcNote" xml:space="preserve"><value>確率で使えるようになる技は含まない</value></data>
+  <data name="Perf.Combo.CriticalNote" xml:space="preserve"><value>必ずクリティカルヒットする分は含まない({0})</value></data>
+  <data name="Perf.Combo.Level" xml:space="preserve"><value>有効レベル{0}</value></data>
+  <data name="Perf.Combo.DevRule" xml:space="preserve"><value>コンボのルール: {0}(単体 {1} / 範囲 {2}、リキャスト {3})</value></data>
+  <data name="Perf.Combo.Assumption.GrantedIncluded" xml:space="preserve"><value>コンボの完走で使えるようになる技を、1回の完走の分だけ含む</value></data>
+  <data name="Perf.Combo.Assumption.SteadyCycle" xml:space="preserve"><value>威力を上げる状態を途切れさせずに続ける</value></data>
+  <data name="Perf.Combo.Assumption.PreviousCombo" xml:space="preserve"><value>1手目は直前のコンボの完走で強化済み</value></data>
+  <data name="Perf.Combo.Assumption.StateRequired" xml:space="preserve"><value>使用に必要な状態の間だけ使える</value></data>
+  <data name="Perf.Combo.Assumption.Dualcast" xml:space="preserve"><value>2手目は連続魔で詠唱なし</value></data>
+  <data name="Perf.Combo.Assumption.SameFinisher" xml:space="preserve"><value>この後に続く共通の技は含まない</value></data>
+  <data name="Perf.Combo.Assumption.FollowUpAbilities" xml:space="preserve"><value>間に使うアビリティは含まない</value></data>
+  <data name="Perf.Combo.Resource.mp" xml:space="preserve"><value>ＭＰ</value></data>
+  <data name="Perf.Combo.Resource.beast" xml:space="preserve"><value>インナービースト</value></data>
+  <data name="Perf.Combo.Resource.ninki" xml:space="preserve"><value>忍気</value></data>
+  <data name="Perf.Combo.Resource.heat" xml:space="preserve"><value>ヒート</value></data>
+  <data name="Perf.Combo.Resource.battery" xml:space="preserve"><value>バッテリー</value></data>
+  <data name="Perf.Combo.Resource.blood" xml:space="preserve"><value>ブラックブラッド</value></data>
+  <data name="Perf.Combo.Resource.kenki" xml:space="preserve"><value>剣気</value></data>
+  <data name="Perf.Combo.Resource.soul" xml:space="preserve"><value>ソウルゲージ</value></data>
+  <data name="Perf.Combo.Resource.serpent" xml:space="preserve"><value>霊力ゲージ</value></data>
+  <data name="Perf.Combo.Resource.palette" xml:space="preserve"><value>パレットゲージ</value></data>
+  <data name="Perf.Combo.Resource.blackMana" xml:space="preserve"><value>ブラックマナ</value></data>
+  <data name="Perf.Combo.Resource.whiteMana" xml:space="preserve"><value>ホワイトマナ</value></data>
+  <data name="Perf.Combo.Resource.firstminds" xml:space="preserve"><value>天竜眼</value></data>
+  <data name="Perf.Combo.Resource.cartridge" xml:space="preserve"><value>ソイル</value></data>
+  <data name="Perf.Combo.Resource.getsu" xml:space="preserve"><value>月の閃</value></data>
+  <data name="Perf.Combo.Resource.ka" xml:space="preserve"><value>花の閃</value></data>
+  <data name="Perf.Combo.Resource.setsu" xml:space="preserve"><value>雪の閃</value></data>
+  <data name="Perf.Combo.Resource.manaStack" xml:space="preserve"><value>マナスタック</value></data>
+  <data name="Perf.Combo.Resource.meditation" xml:space="preserve"><value>剣圧</value></data>
+  <data name="Perf.Combo.Resource.whitePaint" xml:space="preserve"><value>ホワイトペイント</value></data>
+  <data name="Perf.Combo.Resource.rattlingCoil" xml:space="preserve"><value>飛蛇の魂</value></data>
+  <data name="Perf.Combo.Effect.surgingTempest" xml:space="preserve"><value>戦嵐</value></data>
+  <data name="Perf.Combo.Effect.powerSurge" xml:space="preserve"><value>竜槍</value></data>
+  <data name="Perf.Combo.Effect.fugetsu" xml:space="preserve"><value>風月</value></data>
+  <data name="Perf.Combo.Effect.fuka" xml:space="preserve"><value>風花</value></data>
+  <data name="Perf.Combo.Effect.huntersInstinct" xml:space="preserve"><value>猛襲</value></data>
+  <data name="Perf.Combo.Effect.swiftscaled" xml:space="preserve"><value>疾速</value></data>
+  <data name="Perf.Combo.Effect.divineMight" xml:space="preserve"><value>神聖魔法効果アップ</value></data>
+  <data name="Perf.Combo.Effect.atonementReady" xml:space="preserve"><value>ロイエ実行可</value></data>
+  <data name="Perf.Combo.Effect.draconianFire" xml:space="preserve"><value>竜眼</value></data>
+  <data name="Perf.Combo.Effect.silkenSymmetry" xml:space="preserve"><value>対称投擲</value></data>
+  <data name="Perf.Combo.Effect.silkenFlow" xml:space="preserve"><value>非対称投擲</value></data>
+  <data name="Perf.Combo.Effect.verfireReady" xml:space="preserve"><value>ヴァルファイア実行可</value></data>
+  <data name="Perf.Combo.Effect.verstoneReady" xml:space="preserve"><value>ヴァルストーン実行可</value></data>
+  <data name="Perf.Combo.Boosted" xml:space="preserve"><value>(強化時)</value></data>
+  <data name="Perf.Combo.Block.Basic" xml:space="preserve"><value>基本コンボ</value></data>
+  <data name="Perf.Combo.Block.Extended" xml:space="preserve"><value>派生技込み</value></data>
+  <data name="Perf.Combo.Block.Chain" xml:space="preserve"><value>連続技</value></data>
+  <data name="Perf.Combo.SummaryPerGcd" xml:space="preserve"><value>平均威力/GCDでは{0}</value></data>
+  <data name="Perf.Combo.Heading" xml:space="preserve"><value>{0}：{1}</value></data>
+  <data name="Perf.Combo.HeadingNote" xml:space="preserve"><value>（{0}）</value></data>
+  <data name="Perf.Combo.Advantage" xml:space="preserve"><value>{0}体以上で範囲優位</value></data>
+  <data name="Perf.Combo.AdvantageNever" xml:space="preserve"><value>{0}体まで範囲優位にならない</value></data>
+  <data name="Perf.Combo.BasisTime" xml:space="preserve"><value>時間あたり</value></data>
+  <data name="Perf.Combo.BasisUnknown" xml:space="preserve"><value>平均威力/GCD。GCD間隔が違い、優劣は決まらない</value></data>
+  <data name="Perf.Combo.BranchNote" xml:space="preserve"><value>分岐によっては{0}</value></data>
+  <data name="Perf.Combo.Single" xml:space="preserve"><value>単体</value></data>
+  <data name="Perf.Combo.Area" xml:space="preserve"><value>範囲</value></data>
+  <data name="Perf.Combo.PerTarget" xml:space="preserve"><value>/体</value></data>
+  <data name="Perf.Combo.OneTarget" xml:space="preserve"><value>(1体)</value></data>
+  <data name="Perf.Combo.IntervalNote" xml:space="preserve"><value>（平均{0}秒間隔）</value></data>
+  <data name="Perf.Combo.Boundary" xml:space="preserve"><value>{0}体時{1}: 範囲{2} 対 単体{3}{4}</value></data>
+  <data name="Perf.Combo.PerSecond" xml:space="preserve"><value>（/秒）</value></data>
+  <data name="Perf.Combo.GcdConclusion" xml:space="preserve"><value>平均威力/GCDでは{0}</value></data>
+  <data name="Perf.Combo.GcdSame" xml:space="preserve"><value>平均威力/GCDでも同じ</value></data>
+  <data name="Perf.Combo.PositionalShort" xml:space="preserve"><value>方向指定がすべて成功{0}: 単体{1}、{2}</value></data>
+  <data name="Perf.Combo.SharedFollowUp" xml:space="preserve"><value>後に続く共通の技は計算外</value></data>
+  <data name="Perf.Combo.GainsShort" xml:space="preserve"><value>追加効果({0}): {1}</value></data>
+  <data name="Perf.Combo.GainOf" xml:space="preserve"><value>{0}の{1}</value></data>
+  <data name="Perf.Combo.GainExtra" xml:space="preserve"><value>{0}・派生技で増える分</value></data>
+  <data name="Perf.Combo.EffectShort" xml:space="preserve"><value>{0}({1})</value></data>
+  <data name="Perf.Combo.RestoreShort" xml:space="preserve"><value>{0}回復</value></data>
+  <data name="Perf.Combo.DamageOverTimeShort" xml:space="preserve"><value>継続ダメージ(計算外): {0}</value></data>
+  <data name="Perf.Combo.HealShort" xml:space="preserve"><value>回復: {0}</value></data>
+  <data name="Perf.Combo.Remarks" xml:space="preserve"><value>前提: {0}</value></data>
+  <data name="Perf.Combo.DetailedNote" xml:space="preserve"><value>Lv{0}の直接威力による比較{1}。バフなどの効果は計算外で、スキル回し全体の最適解ではない。</value></data>
+  <data name="Timing.Title" xml:space="preserve"><value>アクションの時刻の計測(開発者向け)</value></data>
+  <data name="Timing.Notice" xml:space="preserve"><value>自分のアクションの時刻を、このPCの時計で記録する(ActionLensが通知を処理した時刻など。ACTログの時刻とは別の時計)。値の意味は実機で検証中で、通常の Tooltip には表示しない。アクションの使用やタイミングは変えない。</value></data>
+  <data name="Timing.Start" xml:space="preserve"><value>計測を開始</value></data>
+  <data name="Timing.Stop" xml:space="preserve"><value>停止して保存</value></data>
+  <data name="Timing.Running" xml:space="preserve"><value>計測中</value></data>
+  <data name="Timing.Stopped" xml:space="preserve"><value>停止中</value></data>
+  <data name="Timing.Error" xml:space="preserve"><value>エラー: {0}</value></data>
+  <data name="Timing.Saved" xml:space="preserve"><value>保存先: {0}</value></data>
+  <data name="Timing.Counts" xml:space="preserve"><value>記録 {0}件、結果待ち {1}件、実行されなかった入力 {2}回、入力によらない自分の攻撃 {3}回、対応付けできない ActionEffect {4}件</value></data>
+  <data name="Timing.Results" xml:space="preserve"><value>EffectResult: 呼び出し {0}回、中身 {1}件(対応 {2}件、ほかのアクション {3}件、通し番号なし {4}件)</value></data>
+  <data name="Timing.NoResultHint" xml:space="preserve"><value>NoResult: ActionEffect の後、効果の反映の通知(EffectResult)が届かなかった。HP の減らない木人(最大 HP が 44)には、ダメージだけの攻撃の EffectResult が送られない。HP も状態も変えない技(テレポなど)も同じ。HP の減る敵で測る。</value></data>
+  <data name="Timing.Frames" xml:space="preserve"><value>フレーム間隔: 平均{0}ms、最大{1}ms</value></data>
+  <data name="Timing.Summary" xml:space="preserve"><value>集計(中央値 [最小〜最大] ms、先頭の対象)</value></data>
+  <data name="Timing.Recent" xml:space="preserve"><value>直近の記録(ms)</value></data>
+  <data name="Timing.SummaryCell" xml:space="preserve"><value>{0} [{1}〜{2}]</value></data>
+  <data name="Timing.CountCell" xml:space="preserve"><value>{0}(除外{1})</value></data>
+  <data name="Timing.Column.Action" xml:space="preserve"><value>アクション</value></data>
+  <data name="Timing.Column.Distance" xml:space="preserve"><value>距離</value></data>
+  <data name="Timing.Column.Count" xml:space="preserve"><value>件数</value></data>
+  <data name="Timing.Column.Targets" xml:space="preserve"><value>対象数</value></data>
+  <data name="Timing.Column.RequestToEffect" xml:space="preserve"><value>要求→ActionEffect</value></data>
+  <data name="Timing.Column.EffectToApplied" xml:space="preserve"><value>ActionEffect→適用</value></data>
+  <data name="Timing.Column.RequestToApplied" xml:space="preserve"><value>要求→適用</value></data>
+  <data name="Timing.Column.State" xml:space="preserve"><value>状態と注意</value></data>
+  <data name="Timing.Countdown" xml:space="preserve"><value>カウントダウン({0}回)</value></data>
+  <data name="Timing.CountdownRunning" xml:space="preserve"><value>カウントダウンを記録している。結果は、計測を止めると表示する。</value></data>
+  <data name="Timing.CountdownNotice" xml:space="preserve"><value>残り0秒を0とした ms。マイナスは0秒より前。このクライアントで見えた時刻で、推奨する入力タイミングではない。戦闘開始は、ほかの原因で始まったものも含む。</value></data>
+  <data name="Timing.Column.CountdownInput" xml:space="preserve"><value>入力</value></data>
+  <data name="Timing.Column.CountdownRequest" xml:space="preserve"><value>使用要求</value></data>
+  <data name="Timing.Column.CountdownEffect" xml:space="preserve"><value>ActionEffect</value></data>
+  <data name="Timing.Column.CountdownApplied" xml:space="preserve"><value>適用(EffectResult)</value></data>
+  <data name="Timing.Column.CountdownCombat" xml:space="preserve"><value>自分の戦闘開始</value></data>
+  <data name="Timing.Column.CountdownTargetCombat" xml:space="preserve"><value>対象の戦闘開始</value></data>
+  <data name="Timing.Movement" xml:space="preserve"><value>移動スキル(ms、直近の記録)</value></data>
+  <data name="Timing.MovementNotice" xml:space="preserve"><value>このクライアントの座標をフレームごとに調べた値。誤差は1フレーム程度で、サーバー側の位置や判定とは違うことがある。技の前後は約3秒、操作で動かないこと。</value></data>
+  <data name="Timing.Stationary" xml:space="preserve"><value>移動なし(正常)</value></data>
+  <data name="Timing.Column.Moved" xml:space="preserve"><value>移動距離</value></data>
+  <data name="Timing.Column.RequestToMove" xml:space="preserve"><value>要求→移動開始</value></data>
+  <data name="Timing.Column.EffectToMove" xml:space="preserve"><value>ActionEffect→移動開始</value></data>
+  <data name="Timing.Column.MoveDuration" xml:space="preserve"><value>移動時間</value></data>
+  <data name="Timing.Column.MoveToApplied" xml:space="preserve"><value>移動完了→適用</value></data>
+  <data name="Timing.Column.StopToEdge" xml:space="preserve"><value>停止位置→対象の外縁</value></data>
+  <data name="Config.DelayDisplay" xml:space="preserve"><value>効果適用遅延の表示</value></data>
+  <data name="Config.DelayDisplay.Important" xml:space="preserve"><value>重要な技のみ</value></data>
+  <data name="Config.DelayDisplay.AllMeasured" xml:space="preserve"><value>測定済みの全アクション</value></data>
+  <data name="Config.DelayDisplay.Hidden" xml:space="preserve"><value>非表示</value></data>
+  <data name="Config.DelayDisplay.ImportantHelp" xml:space="preserve"><value>- タンクの遠隔攻撃4種類と、被ダメージ軽減・敵の与ダメージ低下・バリア・無敵の技に表示します(防御効果も持つ複合技を含む)
+- 防御の技では、EffectResultの時刻ではなく防御効果の開始(使用成立時、または適用遅延)を表示します
+- 表示モードが「開発者」のときは、測定済みの全アクションに表示します</value></data>
+  <data name="Config.DelayDisplay.AllMeasuredHelp" xml:space="preserve"><value>測定で値が一定だった、すべてのアクションに表示します。</value></data>
+  <data name="Config.DelayDisplay.HiddenHelp" xml:space="preserve"><value>どの表示モードでも表示しません。診断JSONには出力します。</value></data>
+  <data name="Config.DelayDisplayHelp" xml:space="preserve"><value>ACTログ上の、ActionEffect(アクションの結果の通知)とEffectResult(ダメージ・回復・状態の反映の通知)の時刻の差による目安です。
+- ACTログの時刻はサーバーが通知に付けたとみられる時刻で、このPCで受け取った時刻でも、サーバー内部で判定・適用された時刻そのものでもありません
+- 使用してからActionEffectまでの通信・処理待ちは含みません
+- 値が一定でない、または測定が足りないアクションには表示しません</value></data>
+  <data name="Config.ShowCountdownAim" xml:space="preserve"><value>0秒着弾の目安を表示する</value></data>
+  <data name="Config.ShowCountdownAimHelp" xml:space="preserve"><value>トマホーク、サンダーバレット、シールドロブ、アンメンドに、カウントダウン0秒に着弾させるときの残り秒数の目安を表示します。
+- 0秒とのずれを小さくすることを優先した値です
+- 入力や発動は変えません
+- 「効果適用遅延の表示」が「非表示」のときは表示しません</value></data>
+  <data name="CountdownAim.Label" xml:space="preserve"><value>0秒着弾の目安</value></data>
+  <data name="CountdownAim.Value" xml:space="preserve"><value>残り約{0}秒</value></data>
+  <data name="CountdownAim.Measured" xml:space="preserve"><value>使用から効果適用まで(この技の実測)</value></data>
+  <data name="CountdownAim.MeasuredValue" xml:space="preserve"><value>{0}〜{1}秒・{2}件</value></data>
+  <data name="CountdownAim.EstimatedValue" xml:space="preserve"><value>{0}〜{1}秒(トマホークの実測のばらつきを当てはめた範囲。この技の実測ではない)</value></data>
+  <data name="CountdownAim.Difference" xml:space="preserve"><value>効果適用遅延はACTログ上のActionEffectの時刻から、目安はActionLensの計測による入力からの時間。目安には、入力からActionEffectまでの待ち時間も含む</value></data>
+  <data name="CountdownAim.EarlyOrLate" xml:space="preserve"><value>目安どおりに使っても、0秒より早い着弾と遅い着弾のどちらも起こりうる</value></data>
+  <data name="CountdownAim.Network" xml:space="preserve"><value>目安は1つの通信環境での値。通信環境によって変わる</value></data>
+  <data name="CountdownAim.Queued" xml:space="preserve"><value>直前の技の後で先行入力になると、着弾が最大で約{0}秒遅れる</value></data>
+  <data name="CountdownAim.Digits" xml:space="preserve"><value>画面のカウントダウンの数字が切り替わる瞬間との対応は未検証</value></data>
+  <data name="CountdownAim.VersionDiffers" xml:space="preserve"><value>目安は {0} で測定(現在の {1} では未確認)</value></data>
+  <data name="CountdownAim.DevSource" xml:space="preserve"><value>目安の出典</value></data>
+  <data name="CountdownAim.DevUnverified" xml:space="preserve"><value>目安の未確認条件</value></data>
+  <data name="CountdownAim.Condition.GameVersion" xml:space="preserve"><value>現在のゲームバージョン</value></data>
+  <data name="CountdownAim.Condition.FewSamples" xml:space="preserve"><value>この技の実測が少ない</value></data>
+  <data name="CountdownAim.Condition.OtherNetwork" xml:space="preserve"><value>ほかの通信環境</value></data>
+  <data name="CountdownAim.Condition.DisplayedDigits" xml:space="preserve"><value>画面の数字との対応</value></data>
+  <data name="CountdownAim.Condition.OtherCountdownLength" xml:space="preserve"><value>16秒以外のカウントダウン</value></data>
+  <data name="Delay.Label" xml:space="preserve"><value>効果適用遅延</value></data>
+  <data name="Delay.Value" xml:space="preserve"><value>約{0}秒</value></data>
+  <data name="Delay.OneTarget" xml:space="preserve"><value>(対象1体の記録)</value></data>
+  <data name="Delay.Definition" xml:space="preserve"><value>ACTログ上の、ActionEffectとEffectResultのサーバー通知時刻の差(使用要求からActionEffectまでの待ち時間は含まない)</value></data>
+  <data name="Delay.OneTargetNote" xml:space="preserve"><value>遅延は1体だけに適用された記録に基づく値(複数の対象では未確認)</value></data>
+  <data name="Delay.StatusOnly" xml:space="preserve"><value>遅延は状態が付くまでの時間(継続効果の発生時刻ではない)</value></data>
+  <data name="Delay.VersionDiffers" xml:space="preserve"><value>遅延は {0} で測定(現在の {1} では未確認)</value></data>
+  <data name="Delay.NoValue" xml:space="preserve"><value>固定値なし({0})</value></data>
+  <data name="Delay.DevMeasured" xml:space="preserve"><value>遅延の測定</value></data>
+  <data name="Delay.DevMeasuredValue" xml:space="preserve"><value>中央値 {0:0}ms({1:0}〜{2:0})・{3}件</value></data>
+  <data name="Delay.DevDistribution" xml:space="preserve"><value>遅延の分布</value></data>
+  <data name="Delay.DevDistributionValue" xml:space="preserve"><value>{0}周期: {1}件(1周期は約{2}ms)</value></data>
+  <data name="Delay.DevZones" xml:space="preserve"><value>遅延の測定場所</value></data>
+  <data name="Delay.DevSource" xml:space="preserve"><value>遅延の出典</value></data>
+  <data name="Delay.DevUnverified" xml:space="preserve"><value>遅延の未確認条件</value></data>
+  <data name="Delay.Status.Adopted" xml:space="preserve"><value>採用</value></data>
+  <data name="Delay.Status.DataChanged" xml:space="preserve"><value>測定後にアクションのデータが変更</value></data>
+  <data name="Delay.Status.HeldForOtherTargets" xml:space="preserve"><value>対象によって異なる</value></data>
+  <data name="Delay.Status.TwoAdjacent" xml:space="preserve"><value>2つの周期に分かれる</value></data>
+  <data name="Delay.Status.Varied" xml:space="preserve"><value>値がばらつく</value></data>
+  <data name="Delay.Status.TooFew" xml:space="preserve"><value>測定件数が不足</value></data>
+  <data name="Delay.Status.NotObserved" xml:space="preserve"><value>適用時刻未取得</value></data>
+  <data name="Delay.Status.NoRecord" xml:space="preserve"><value>記録なし</value></data>
+  <data name="Delay.Condition.GameVersion" xml:space="preserve"><value>現在のゲームバージョン</value></data>
+  <data name="Delay.Condition.MultipleTargets" xml:space="preserve"><value>複数の対象</value></data>
+  <data name="Delay.Condition.OtherZones" xml:space="preserve"><value>別のエリア</value></data>
+  <data name="Delay.Condition.OtherMeasurement" xml:space="preserve"><value>ACTログ以外の測定</value></data>
+  <data name="Delay.Condition.ReferenceMismatch" xml:space="preserve"><value>BossModの値と異なる理由</value></data>
+  <data name="Delay.Condition.Congestion" xml:space="preserve"><value>混雑時・別のデータセンター</value></data>
+  <data name="Delay.Condition.ServerJudgement" xml:space="preserve"><value>サーバーの判定時刻との関係</value></data>
+  <data name="Delay.EffectTimesUnverified" xml:space="preserve"><value>遅延はEffectResultまでの1つの値(複数の効果のうち、バリアや軽減がそれぞれ付く時刻は未確認)</value></data>
+  <data name="Delay.DevPriority" xml:space="preserve"><value>遅延の標準表示</value></data>
+  <data name="Delay.DevPriorityNone" xml:space="preserve"><value>対象外</value></data>
+  <data name="Delay.DevPriorityUnknown" xml:space="preserve"><value>対象外(説明文を解析できない)</value></data>
+  <data name="Delay.DevConditional" xml:space="preserve"><value>(条件付き)</value></data>
+  <data name="Delay.Priority.TankRanged" xml:space="preserve"><value>タンクの遠隔攻撃</value></data>
+  <data name="Delay.Priority.DamageTakenDown" xml:space="preserve"><value>被ダメージ軽減</value></data>
+  <data name="Delay.Priority.EnemyDamageDown" xml:space="preserve"><value>敵の与ダメージ低下</value></data>
+  <data name="Delay.Priority.Barrier" xml:space="preserve"><value>バリア</value></data>
+  <data name="Delay.Priority.Invulnerability" xml:space="preserve"><value>無敵</value></data>
+  <data name="Config.ShowMovementTiming" xml:space="preserve"><value>移動スキルの移動時刻と移動先を表示する</value></data>
+  <data name="Config.ShowMovementTimingHelp" xml:space="preserve"><value>使用要求から移動の開始・完了までの時間の目安と、移動先です。
+- 実測した技だけに表示します
+- 効果適用遅延とは起点が異なります</value></data>
+  <data name="Movement.Times" xml:space="preserve"><value>移動(使用から): 開始 {0} / 完了 {1}</value></data>
+  <data name="Movement.Value" xml:space="preserve"><value>約{0}秒</value></data>
+  <data name="Movement.Range" xml:space="preserve"><value>約{0}〜{1}秒</value></data>
+  <data name="Movement.Reference" xml:space="preserve"><value>(参考値)</value></data>
+  <data name="Movement.Definition" xml:space="preserve"><value>移動の時刻は使用要求が起点(入力から使用要求までの待ち時間は含まない)。クライアント座標の測定値で、サーバー側の位置ではない</value></data>
+  <data name="Movement.NotDamage" xml:space="preserve"><value>移動の時刻はダメージ適用の時刻ではない(効果適用遅延とは起点と測り方が異なる)</value></data>
+  <data name="Movement.TimesEnemy" xml:space="preserve"><value>移動(敵が対象、使用から): 開始 {0} / 完了 {1}</value></data>
+  <data name="Movement.Destination.TargetEdge" xml:space="preserve"><value>移動先: 対象のタゲサ外縁から約{0}m手前</value></data>
+  <data name="Movement.DestinationEnemy" xml:space="preserve"><value>移動先: 敵のタゲサ外縁から約{0}m手前</value></data>
+  <data name="Movement.Destination.GroundLocation" xml:space="preserve"><value>移動先: 指定した地点</value></data>
+  <data name="Movement.Destination.SelfForward" xml:space="preserve"><value>移動先: 自分の向きの前方へ約{0}m</value></data>
+  <data name="Movement.Destination.SelfBackward" xml:space="preserve"><value>移動先: 自分の向きの後方へ約{0}m</value></data>
+  <data name="Movement.Destination.AwayFromTarget" xml:space="preserve"><value>移動先: 対象から離れる方向へ約{0}m</value></data>
+  <data name="Movement.Destination.Hellsgate" xml:space="preserve"><value>移動先: ヘルズゲートの位置</value></data>
+  <data name="Movement.Destination.LeyLines" xml:space="preserve"><value>移動先: 黒魔紋の位置</value></data>
+  <data name="Movement.LeyLinesBasis" xml:space="preserve"><value>停止位置は使用要求が示す位置と一致。黒魔紋の中心かは説明文による</value></data>
+  <data name="Movement.PartDistanceSingle" xml:space="preserve"><value>・距離{0:0.0}m</value></data>
+  <data name="Movement.Destination.NoPositionChange" xml:space="preserve"><value>移動: クライアント座標上では移動しない</value></data>
+  <data name="Movement.DefinitionStationary" xml:space="preserve"><value>クライアント座標の測定値で、サーバー側の位置ではない。見た目の動きは含まない</value></data>
+  <data name="Movement.EnemyOnly" xml:space="preserve"><value>移動の測定は敵が対象の場合だけ。味方が対象の場合は未確認</value></data>
+  <data name="Movement.FacingBasis" xml:space="preserve"><value>移動の方向は、使用した時点の自分の向きが基準</value></data>
+  <data name="Movement.FacingBasisSelected" xml:space="preserve"><value>(選択中の敵の方向とは関係しない。{0}件で確認)</value></data>
+  <data name="Movement.AwayBasis" xml:space="preserve"><value>移動の方向は対象の位置が基準。距離は使用した位置から測ったもので、対象との間隔ではない</value></data>
+  <data name="Movement.Conditions" xml:space="preserve"><value>移動の測定: {0}件{1}・Lv{2}</value></data>
+  <data name="Movement.PartDistance" xml:space="preserve"><value>・距離{0:0.0}〜{1:0.0}m</value></data>
+  <data name="Movement.PartRadii" xml:space="preserve"><value>・対象の半径{0}m</value></data>
+  <data name="Movement.PartTravel" xml:space="preserve"><value>・移動距離{0:0.0}m</value></data>
+  <data name="Movement.PartTravelRange" xml:space="preserve"><value>・移動距離{0:0.0}〜{1:0.0}m</value></data>
+  <data name="Movement.DevTravel" xml:space="preserve"><value>移動距離</value></data>
+  <data name="Movement.DevTravelValue" xml:space="preserve"><value>中央値 {0:0.00}m({1:0.00}〜{2:0.00})</value></data>
+  <data name="Movement.DevLocationError" xml:space="preserve"><value>指定した位置と停止位置の差</value></data>
+  <data name="Movement.DevLocationErrorValue" xml:space="preserve"><value>最大 {0:0.000}m</value></data>
+  <data name="Movement.Condition.AllyTarget" xml:space="preserve"><value>味方を対象とした使用</value></data>
+  <data name="Movement.Condition.OtherTargetSize" xml:space="preserve"><value>ほかの大きさの対象</value></data>
+  <data name="Movement.Condition.EnemySelected" xml:space="preserve"><value>敵を選んだままの使用</value></data>
+  <data name="Movement.Condition.NoTargetSelected" xml:space="preserve"><value>対象を選ばない使用</value></data>
+  <data name="Movement.Condition.OtherGateDistance" xml:space="preserve"><value>測定と違う距離にあるヘルズゲート</value></data>
+  <data name="Movement.ReferenceReason" xml:space="preserve"><value>({0}件未満のため参考値)</value></data>
+  <data name="Movement.Error" xml:space="preserve"><value>移動の測定誤差: 約1フレーム(実際は表示より最大{0:0}ms早い)</value></data>
+  <data name="Movement.StaysInside" xml:space="preserve"><value>対象に深く重なった位置からは移動しない({0}件で確認)</value></data>
+  <data name="Movement.VersionDiffers" xml:space="preserve"><value>移動の時刻は {0} で測定(現在の {1} では未確認)</value></data>
+  <data name="Movement.DataChanged" xml:space="preserve"><value>移動の測定: 測定後にアクションのデータが変更されたため非表示</value></data>
+  <data name="Movement.DevStart" xml:space="preserve"><value>移動開始</value></data>
+  <data name="Movement.DevEnd" xml:space="preserve"><value>移動完了</value></data>
+  <data name="Movement.DevDuration" xml:space="preserve"><value>移動時間</value></data>
+  <data name="Movement.DevSpan" xml:space="preserve"><value>中央値 {0:0}ms({1:0}〜{2:0})</value></data>
+  <data name="Movement.DevStop" xml:space="preserve"><value>停止位置</value></data>
+  <data name="Movement.DevStopValue" xml:space="preserve"><value>自分の中心から対象の外縁まで {0:0.000}m({1:0.000}〜{2:0.000})・自分の半径{3:0.0}m</value></data>
+  <data name="Movement.DevSource" xml:space="preserve"><value>移動の出典</value></data>
+  <data name="Movement.DevUnverified" xml:space="preserve"><value>移動の未確認条件</value></data>
+  <data name="Movement.Condition.GameVersion" xml:space="preserve"><value>現在のゲームバージョン</value></data>
+  <data name="Movement.Condition.HighLatency" xml:space="preserve"><value>通信遅延の大きい環境</value></data>
+  <data name="Movement.Condition.MovingTarget" xml:space="preserve"><value>動き続ける対象</value></data>
+  <data name="Movement.Condition.Terrain" xml:space="preserve"><value>高低差・障害物</value></data>
+  <data name="Movement.Condition.Overlap" xml:space="preserve"><value>対象と重なった位置からの使用</value></data>
+  <data name="Movement.Condition.ShallowOverlap" xml:space="preserve"><value>対象と浅く重なった位置からの使用</value></data>
+  <data name="Movement.Condition.ServerPosition" xml:space="preserve"><value>サーバー側の位置</value></data>
+  <data name="Movement.Condition.WithoutPlugins" xml:space="preserve"><value>ほかのプラグインがない環境</value></data>
+  <data name="Defense.OnsetLabel" xml:space="preserve"><value>防御効果の開始</value></data>
+  <data name="Defense.OnUse" xml:space="preserve"><value>使用成立時</value></data>
+  <data name="Defense.DelayLabel" xml:space="preserve"><value>防御効果の適用遅延</value></data>
+  <data name="Defense.Value" xml:space="preserve"><value>約{0}秒</value></data>
+  <data name="Defense.RangeValue" xml:space="preserve"><value>約{0}〜{1}秒</value></data>
+  <data name="Defense.Reference" xml:space="preserve"><value>(参考値)</value></data>
+  <data name="Defense.FirstEnemy" xml:space="preserve"><value>(敵1体目)</value></data>
+  <data name="Defense.PartyValue" xml:space="preserve"><value>使用者 {0} / {1}人目 {2}</value></data>
+  <data name="Defense.Computed" xml:space="preserve"><value>(計算値)</value></data>
+  <data name="Defense.LastMeasuredMark" xml:space="preserve"><value>(実測)</value></data>
+  <data name="Defense.OnUseNote" xml:space="preserve"><value>使用成立時は、このアクションのActionEffect(アクションの結果の通知)の時点。ボタンを押した瞬間ではなく、押してから約{0}〜{1}秒後(ActionLensの計測。1つの通信環境での5〜95%)</value></data>
+  <data name="Defense.DelayedNote" xml:space="preserve"><value>ACTログ上のActionEffectの時刻からの時間。押してからActionEffectまでの約{0}〜{1}秒(ActionLensの計測。1つの通信環境での5〜95%)は含まない</value></data>
+  <data name="Defense.ResultArrival" xml:space="preserve"><value>EffectResultの時刻: 約{0}秒後(ACTログ上。防御効果の開始とは別。回復などのHPの変化は、この通知で反映される)</value></data>
+  <data name="Defense.ResultSame" xml:space="preserve"><value>防御効果は、EffectResultと同じ時刻に付く(ACTログ上)</value></data>
+  <data name="Defense.DamageDelay" xml:space="preserve"><value>効果適用遅延は、攻撃のダメージや回復を知らせるEffectResultまでの時間(ACTログ上の時刻の差)。防御効果の開始とは別</value></data>
+  <data name="Defense.NoResult" xml:space="preserve"><value>EffectResultは届かない(防御効果は使用成立時に付く)</value></data>
+  <data name="Defense.Evidence" xml:space="preserve"><value>根拠: ACTログ {0}回(先頭の対象 {1}〜{2}秒)</value></data>
+  <data name="Defense.ReferenceEvidence" xml:space="preserve"><value>根拠: ACTログ {0}回(先頭の対象 {1}〜{2}秒)。10回未満なので参考値</value></data>
+  <data name="Defense.Effects" xml:space="preserve"><value>防御効果はすべて同時に付く: {0}</value></data>
+  <data name="Defense.PartyStep" xml:space="preserve"><value>使用者が最初に付き、ほかの人は1人ごとに約{0}秒遅れる(使用者より後の並びの決まり方は未確認)</value></data>
+  <data name="Defense.LastMeasured" xml:space="preserve"><value>{0}人目: 約{1}秒(実測 {2}回)</value></data>
+  <data name="Defense.LastComputed" xml:space="preserve"><value>{0}人目: 約{1}秒(計算値。{0}人目の実測は{2}回)</value></data>
+  <data name="Defense.FewerMembers" xml:space="preserve"><value>{0}人のときの最後: 約{1}秒({3})</value></data>
+  <data name="Defense.PartySimultaneous" xml:space="preserve"><value>全員に同時に付く</value></data>
+  <data name="Defense.OtherMembersUnknown" xml:space="preserve"><value>ほかのメンバーに付く時刻は記録がない</value></data>
+  <data name="Defense.EnemyStep" xml:space="preserve"><value>敵1体ごとに約{0}秒遅れる({1}体目まで実測)</value></data>
+  <data name="Defense.AreaNote" xml:space="preserve"><value>範囲内のほかの人には、範囲に入った後に付く</value></data>
+  <data name="Defense.Hit" xml:space="preserve"><value>敵の攻撃のActionEffectより前に付いていないと、その攻撃には効かない(ACTログからの推定。サーバー内部の判定時刻は未確認)</value></data>
+  <data name="Defense.VersionDiffers" xml:space="preserve"><value>防御効果の時刻は{0}で測定({1}では未確認)</value></data>
+  <data name="Defense.DataChanged" xml:space="preserve"><value>測定の後にアクションのデータが変わったため表示しない</value></data>
+  <data name="Defense.NameLanguage" xml:space="preserve"><value>ja</value></data>
+  <data name="Defense.DevStatuses" xml:space="preserve"><value>防御効果の状態</value></data>
+  <data name="Defense.DevStatusValue" xml:space="preserve"><value>{0} {1}・{2}回</value></data>
+  <data name="Defense.DevOther" xml:space="preserve"><value>防御以外の状態</value></data>
+  <data name="Defense.DevSource" xml:space="preserve"><value>防御効果の出典</value></data>
+  <data name="Defense.DevUnverified" xml:space="preserve"><value>防御効果の未確認</value></data>
+  <data name="Defense.Condition.GameVersion" xml:space="preserve"><value>今のゲームバージョン</value></data>
+  <data name="Defense.Condition.FewSamples" xml:space="preserve"><value>10回以上の記録</value></data>
+  <data name="Defense.Condition.OtherZones" xml:space="preserve"><value>ほかのエリア、混雑時、別のデータセンター</value></data>
+  <data name="Defense.Condition.ServerTime" xml:space="preserve"><value>サーバーが効果を有効にした時刻(約44msより細かい差)</value></data>
+  <data name="Defense.Condition.TargetOrder" xml:space="preserve"><value>使用者より後の並びの決まり方</value></data>
+  <data name="Defense.Condition.LastTargetComputed" xml:space="preserve"><value>8人目の実測</value></data>
+  <data name="Defense.Condition.OtherMembers" xml:space="preserve"><value>ほかのメンバーに付く時刻</value></data>
+  <data name="Defense.OnUseEvidence" xml:space="preserve"><value>根拠: ACTログ {0}回(すべてActionEffectと同時)</value></data>
+  <data name="Glossary.Title" xml:space="preserve"><value>用語の解説</value></data>
+  <data name="Glossary.Intro" xml:space="preserve"><value>ActionLensは、測定の根拠を示すために、ゲームの通信やログの名前(ActionEffect、EffectResultなど)をそのまま使います。どれも、クライアントやログで観測できる通知の名前です。
+## 時刻には2つの時計があります
+- ACTログの時刻は、サーバーが通知に付けたとみられる時刻です
+- ActionLensの計測は、このPCの時計で、通知を処理した時刻などを記録したものです
+- どちらも、サーバー内部でダメージを判定した時刻や、効果を適用した時刻そのものではありません
+## Tooltipとの関係
+- 詳細表示と開発者表示では、その技に出てくる用語の短い説明を末尾に出します。ここには詳しい説明を載せています</value></data>
+  <data name="Glossary.Term.ActionLensMeasurement" xml:space="preserve"><value>ActionLensの計測</value></data>
+  <data name="Glossary.Text.ActionLensMeasurement" xml:space="preserve"><value>ActionLensが、このPCの時計(Stopwatch)で記録した時刻。通知を処理した時刻、入力・使用要求の時刻、移動の時刻など。通信のゆらぎとフレームの刻みを含むので、ACTログの時刻とは1件ごとに数十ms違うことがある。ACTログにない、入力から使用要求・ActionEffectまでの時間や、移動の時刻はこちらで測った</value></data>
+  <data name="Glossary.Match.ActionLensMeasurement" xml:space="preserve"><value>ActionLensの計測</value></data>
+  <data name="Glossary.Short.ActionEffect" xml:space="preserve"><value>アクションの結果の通知(サーバー内部の判定時刻とは限らない)</value></data>
+  <data name="Glossary.Short.EffectResult" xml:space="preserve"><value>HP・状態の反映の通知(内部の適用時刻とは限らない)</value></data>
+  <data name="Glossary.Short.ApplicationDelay" xml:space="preserve"><value>ACTログ上のActionEffect→EffectResultの時刻の差</value></data>
+  <data name="Glossary.Short.UseAccepted" xml:space="preserve"><value>自分のアクションのActionEffectの時点</value></data>
+  <data name="Glossary.Short.ServerCycle" xml:space="preserve"><value>時刻が約44ms単位にまとまる、観測上の間隔</value></data>
+  <data name="Glossary.Short.Tick" xml:space="preserve"><value>継続効果の1回の発生</value></data>
+  <data name="Glossary.Short.GlobalCooldown" xml:space="preserve"><value>ウェポンスキルと魔法が共有する再使用時間</value></data>
+  <data name="Glossary.Short.ActLog" xml:space="preserve"><value>ACTが保存した通知の記録(時刻はサーバーが付けたとみられる)</value></data>
+  <data name="Glossary.Short.ActionLensMeasurement" xml:space="preserve"><value>このPCの時計で記録した時刻</value></data>
+  <data name="Glossary.Term.ActionEffect" xml:space="preserve"><value>ActionEffect</value></data>
+  <data name="Glossary.Text.ActionEffect" xml:space="preserve"><value>アクションの結果の通知。対象やダメージ量・回復量などを知らせる、サーバーからの通知。ACTログには、サーバーが通知に付けたとみられる時刻が残る。ActionLensの計測では、このPCで通知を処理した時刻を記録する。どちらの時刻も、サーバー内部でダメージなどを判定した時刻と同じとは限らない</value></data>
+  <data name="Glossary.Match.ActionEffect" xml:space="preserve"><value>ActionEffect</value></data>
+  <data name="Glossary.Term.EffectResult" xml:space="preserve"><value>EffectResult</value></data>
+  <data name="Glossary.Text.EffectResult" xml:space="preserve"><value>効果の反映の通知。HPや状態の変化を知らせる、サーバーからの通知。画面のHPはこの通知で変わる。時刻の残り方はActionEffectと同じ(ACTログとActionLensの計測で別の時計)。ゲーム内部で効果を適用した時刻と同じとは限らない</value></data>
+  <data name="Glossary.Match.EffectResult" xml:space="preserve"><value>EffectResult</value></data>
+  <data name="Glossary.Term.ApplicationDelay" xml:space="preserve"><value>効果適用遅延</value></data>
+  <data name="Glossary.Text.ApplicationDelay" xml:space="preserve"><value>ACTログ上の、ActionEffectとEffectResultの時刻の差。観測した2つの通知の時刻の差で、サーバー内部の処理時間そのものではない。このPCで受け取った間隔とも1件ごとには違う(ActionLensの計測では、中央値はほぼ同じで、ばらつきが大きかった)。使用してからActionEffectまでの時間は含まない</value></data>
+  <data name="Glossary.Match.ApplicationDelay" xml:space="preserve"><value>効果適用遅延</value></data>
+  <data name="Glossary.Term.UseAccepted" xml:space="preserve"><value>使用成立時</value></data>
+  <data name="Glossary.Text.UseAccepted" xml:space="preserve"><value>自分が使ったアクションのActionEffectの時点。ボタンを押した瞬間より、通信と処理の分だけ後になる</value></data>
+  <data name="Glossary.Match.UseAccepted" xml:space="preserve"><value>使用成立時</value></data>
+  <data name="Glossary.Term.ServerCycle" xml:space="preserve"><value>周期</value></data>
+  <data name="Glossary.Text.ServerCycle" xml:space="preserve"><value>ACTログの時刻で、効果適用遅延などが約44msの倍数にまとまる、観測上の間隔。サーバーの処理の単位とみられるが、内部の仕組みは確認していない</value></data>
+  <data name="Glossary.Match.ServerCycle" xml:space="preserve"><value>周期</value></data>
+  <data name="Glossary.Term.Tick" xml:space="preserve"><value>tick</value></data>
+  <data name="Glossary.Text.Tick" xml:space="preserve"><value>継続ダメージや継続回復などが1回発生すること</value></data>
+  <data name="Glossary.Match.Tick" xml:space="preserve"><value>tick</value></data>
+  <data name="Glossary.Term.GlobalCooldown" xml:space="preserve"><value>GCD</value></data>
+  <data name="Glossary.Text.GlobalCooldown" xml:space="preserve"><value>グローバルクールダウン。ウェポンスキルと魔法が共有する再使用時間</value></data>
+  <data name="Glossary.Match.GlobalCooldown" xml:space="preserve"><value>GCD</value></data>
+  <data name="Glossary.Term.ActLog" xml:space="preserve"><value>ACTログ</value></data>
+  <data name="Glossary.Text.ActLog" xml:space="preserve"><value>Advanced Combat Tracker(ACT)が保存した、サーバーからの通知の記録。行の時刻は、サーバーが通知に付けたとみられる時刻(ミリ秒単位。調べたPCの時計とは約0.95秒ずれていた)で、このPCで受け取った時刻ではない。効果適用遅延や防御効果の時刻の根拠に使った。ActionLensを使うのにACTは必要ない</value></data>
+  <data name="Glossary.Match.ActLog" xml:space="preserve"><value>ACTログ</value></data>
+  <data name="Tooltip.Bullet" xml:space="preserve"><value>・</value></data>
+  <data name="Tooltip.DevAlignment" xml:space="preserve"><value>整列(空白で調整): {0}組・{1}行・折り返し{2}行・位置のずれ最大{3}・折り返しの字下げの差{4}・空白1つ{5}・ノード幅{6}・フォント{7}・幅の測定{8}回・{9}ms(これまでの最大{10}ms)</value></data>
+  <data name="Tooltip.DevAlignmentUnavailable" xml:space="preserve"><value>整列: 説明文のノードが見つからないため、空白でそろえていない</value></data>
+  <data name="Tooltip.DevAlignmentOff" xml:space="preserve"><value>整列: 設定で切っているため、空白でそろえていない</value></data>
+  <data name="Config.AlignTooltipRows" xml:space="preserve"><value>詳細表示の項目を、まとまりごとに縦にそろえる</value></data>
+  <data name="Config.AlignTooltipRowsHelp" xml:space="preserve"><value>推定回復量・威力比較・移動・効果適用遅延・用語の項目で、コロンと値の開始位置をそろえます。
+- ゲーム内で文字の幅を測り、空白を入れて合わせるので、空白1つ分の半分ほどのずれが残ることがあります
+- 通常表示は変わりません</value></data>
+  <data name="Hp.RowNormal" xml:space="preserve"><value>通常</value></data>
+  <data name="Hp.RowCritical" xml:space="preserve"><value>クリティカル</value></data>
+  <data name="Hp.StackTriggeredHeading" xml:space="preserve"><value>被弾時の回復量(回復力{0}/回、最大{1}回)</value></data>
+  <data name="Hp.StackRemainingHeading" xml:space="preserve"><value>終了時・再使用時の回復量(回復力{0}/残り1スタック)</value></data>
+  <data name="Hp.StackPerHitValue" xml:space="preserve"><value>{0}/回</value></data>
+  <data name="Hp.StackPerStackValue" xml:space="preserve"><value>{0}/残り1スタック</value></data>
+  <data name="Hp.StackOutcomeHeading" xml:space="preserve"><value>内訳(回復力と回復量、クリティカルなし)</value></data>
+  <data name="Hp.StackOutcomeLabel" xml:space="preserve"><value>回復発動{0}回、残り{1}スタック</value></data>
+  <data name="Perf.RowTargets.Damage" xml:space="preserve"><value>{0}体</value></data>
+  <data name="Perf.RowTargets.Healing" xml:space="preserve"><value>{0}人</value></data>
+  <data name="Perf.RowVersus" xml:space="preserve"><value>対</value></data>
+  <data name="Perf.RowOutcome" xml:space="preserve"><value>({0})</value></data>
+  <data name="Perf.Combo.AverageDivide" xml:space="preserve"><value>÷ {0}GCD</value></data>
+  <data name="Perf.Combo.AverageResult" xml:space="preserve"><value>= {0}{1}</value></data>
+  <data name="Perf.Combo.GainsHeading" xml:space="preserve"><value>追加効果</value></data>
+  <data name="Movement.Heading" xml:space="preserve"><value>移動(使用から)</value></data>
+  <data name="Movement.HeadingEnemy" xml:space="preserve"><value>移動(敵が対象、使用から)</value></data>
+  <data name="Movement.Start" xml:space="preserve"><value>開始</value></data>
+  <data name="Movement.End" xml:space="preserve"><value>完了</value></data>
+  <data name="Defense.TimesHeading" xml:space="preserve"><value>時刻(ACTログ上、ActionEffectから)</value></data>
+  <data name="CountdownAim.RangeHeading" xml:space="preserve"><value>使用から効果適用まで</value></data>
+  <data name="CountdownAim.MeasuredShort" xml:space="preserve"><value>この技の実測</value></data>
+  <data name="CountdownAim.EstimatedShort" xml:space="preserve"><value>推定</value></data>
+  <data name="Glossary.Heading" xml:space="preserve"><value>用語</value></data>
+  <data name="Hp.CriticalTotalValue" xml:space="preserve"><value>合計{0}</value></data>
+  <data name="Movement.HeadingReference" xml:space="preserve"><value>移動(使用から、参考値)</value></data>
+  <data name="Movement.HeadingEnemyReference" xml:space="preserve"><value>移動(敵が対象、使用から、参考値)</value></data>
+  <data name="Perf.Condition.ExecutionConditionMet" xml:space="preserve"><value>発動条件を満たす場合</value></data>
+  <data name="Perf.AlwaysHigher.Damage" xml:space="preserve"><value>対象数によらず{0}より高威力</value></data>
+  <data name="Perf.AlwaysHigher.Healing" xml:space="preserve"><value>人数によらず合計回復力が{0}より高い</value></data>
+  <data name="Perf.AlwaysLower.Damage" xml:space="preserve"><value>対象数によらず{0}より低威力</value></data>
+  <data name="Perf.AlwaysLower.Healing" xml:space="preserve"><value>人数によらず合計回復力が{0}より低い</value></data>
+  <data name="Perf.AlwaysEqual.Damage" xml:space="preserve"><value>対象数によらず{0}と同威力</value></data>
+  <data name="Perf.AlwaysEqual.Healing" xml:space="preserve"><value>人数によらず{0}と同回復力</value></data>
+  <data name="Perf.BlockHeading.Damage" xml:space="preserve"><value>威力の比較(同じ数の敵N体に命中する場合)</value></data>
+  <data name="Perf.BlockHeading.Healing" xml:space="preserve"><value>回復力の比較(同じN人に効果がある場合)</value></data>
+  <data name="Perf.ReversesFrom.Damage" xml:space="preserve"><value>{0}体以上</value></data>
+  <data name="Perf.ReversesFrom.Healing" xml:space="preserve"><value>{0}人以上</value></data>
+  <data name="Perf.ReversesLabel" xml:space="preserve"><value>逆転する対象数</value></data>
+  <data name="Perf.ReversesNever" xml:space="preserve"><value>なし</value></data>
+  <data name="Perf.Scope.PerUse" xml:space="preserve"><value>使用1回あたり</value></data>
+  <data name="Perf.PerGcd" xml:space="preserve"><value>{0}GCD換算</value></data>
+  <data name="Perf.PerGcdPrefix" xml:space="preserve"><value>{0}({1}GCD換算)</value></data>
+  <data name="Perf.Including" xml:space="preserve"><value>({0}を含む)</value></data>
+  <data name="Perf.Breakdown" xml:space="preserve"><value>({0})</value></data>
+  <data name="Perf.FormulaFalloff" xml:space="preserve"><value>{0}+{1}×(N-1)</value></data>
+  <data name="Perf.FormulaPerTarget" xml:space="preserve"><value>{0}×N</value></data>
+  <data name="Perf.NameList" xml:space="preserve"><value>・</value></data>
+  <data name="Perf.Sentence" xml:space="preserve"><value>。</value></data>
+  <data name="Perf.PerUseNote" xml:space="preserve"><value>{0}はリキャスト{1}秒の技で、使用1回あたりの比較(継続的なDPSの比較ではない)</value></data>
+  <data name="Perf.PerUseNoteCharges" xml:space="preserve"><value>{0}はチャージ式(1回の回復に{1}秒)の技で、使用1回あたりの比較(継続的なDPSの比較ではない)</value></data>
+  <data name="Perf.Note.PreparedInDowntime" xml:space="preserve"><value>攻撃できない時間にリリーを準備した場合も、完成時と同じ</value></data>
+  <data name="Perf.DevLinear" xml:space="preserve"><value>1次式({0}): 基準側 {1}、比べる側 {2}、差 {3}、差が0になる対象数 {4}</value></data>
+  <data name="Perf.DevRecastGcd" xml:space="preserve"><value>、GCD {0}・固有のリキャスト {1}・最大チャージ {2}</value></data>
+  <data name="Perf.SameTargets.Damage" xml:space="preserve"><value>(同数の敵に命中時)</value></data>
+  <data name="Perf.SameTargets.Healing" xml:space="preserve"><value>(同じ人数に効果時)</value></data>
+  <data name="Config.Tab.Content" xml:space="preserve"><value>表示内容</value></data>
+  <data name="Config.Tab.Detailed" xml:space="preserve"><value>詳細表示</value></data>
+  <data name="Config.Tab.Legend" xml:space="preserve"><value>凡例</value></data>
+  <data name="Config.Tab.Glossary" xml:space="preserve"><value>用語解説</value></data>
+  <data name="Config.Tab.Developer" xml:space="preserve"><value>開発者</value></data>
+  <data name="Config.Details" xml:space="preserve"><value>詳しい説明</value></data>
+  <data name="Config.ShowAreaFigureShort" xml:space="preserve"><value>形状と発生位置の模式図です。色と記号の意味は「凡例」タブにあります。</value></data>
+  <data name="Config.ShowHpEstimateShort" xml:space="preserve"><value>現在の能力値から計算した理論値です。装備・シンク・パーティボーナスで変わります。</value></data>
+  <data name="Config.DelayDisplayShort" xml:space="preserve"><value>ACTログ上のActionEffectとEffectResultの時刻の差による目安です。</value></data>
+  <data name="Config.ShowCountdownAimShort" xml:space="preserve"><value>タンクの遠隔攻撃4種類に、カウントダウン0秒に着弾させる目安を表示します。入力や発動は変えません。</value></data>
+  <data name="Config.ShowMovementTimingShort" xml:space="preserve"><value>実測した移動スキルの、移動の開始・完了までの時間と移動先です。</value></data>
+  <data name="Config.AlignTooltipRowsShort" xml:space="preserve"><value>コロンと値の開始位置を、まとまりごとにそろえます。通常表示は変わりません。</value></data>
+  <data name="Config.InfoBlocks" xml:space="preserve"><value>表示する情報</value></data>
+  <data name="Config.InfoBlocksShort" xml:space="preserve"><value>主に詳細表示に適用します。計算結果、結果の成立条件、参考値・未検証などの重要な注記は、常に表示します。</value></data>
+  <data name="Config.InfoBlocksDetails" xml:space="preserve"><value>情報を意味のまとまり(ブロック)ごとに出し分けます。
+## 常に表示するもの
+- 威力比較の前提(範囲技どうしは「同数の敵に命中時」、単体技と範囲技は「範囲はすべての敵に命中時」)は結果の成立条件なので、常に表示します
+- 時刻の起点など数値の意味に必要な条件は、詳しい説明を隠すと短い注記で表示します
+## 隠したときに消えるもの
+- 隠した情報の見出し・空行と、隠した情報にだけ出てくる用語の解説は残しません
+## 全情報の確認
+- 表示モード「開発者」と診断JSON(/actionlens json)では、この設定にかかわらず全情報を出します</value></data>
+  <data name="Config.ShowEvidence" xml:space="preserve"><value>計算・測定の根拠</value></data>
+  <data name="Config.ShowEvidenceHelp" xml:space="preserve"><value>比較の式、合計の内訳の計算、測定の件数と範囲など。</value></data>
+  <data name="Config.ShowConditions" xml:space="preserve"><value>詳しい条件</value></data>
+  <data name="Config.ShowConditionsHelp" xml:space="preserve"><value>比較条件(レベル・リキャスト)、測定の起点や定義、測定誤差など。オフでも、時刻の起点などは短い注記で残ります。</value></data>
+  <data name="Config.ShowSupplements" xml:space="preserve"><value>補足説明</value></data>
+  <data name="Config.ShowSupplementsHelp" xml:space="preserve"><value>条件付きの威力での結果、追加効果、ほかの人への付き方など。オフでも、先行入力なしの参考値であることなどは短い注記で残ります。</value></data>
+  <data name="Config.ShowGlossary" xml:space="preserve"><value>用語解説</value></data>
+  <data name="Config.ShowGlossaryHelp" xml:space="preserve"><value>詳細表示の末尾に出す、専門用語の短い説明。</value></data>
+  <data name="Config.LegendColors" xml:space="preserve"><value>色(効果の種類)</value></data>
+  <data name="Config.LegendSymbols" xml:space="preserve"><value>輪郭と記号</value></data>
+  <data name="Config.DeveloperFullInfo" xml:space="preserve"><value>表示モード「開発者」と診断JSONでは、詳細表示の「表示する情報」の設定にかかわらず、全情報を出します。</value></data>
+  <data name="Config.DeveloperCommands" xml:space="preserve"><value>コマンド</value></data>
+  <data name="Perf.AreaHitsAll.Damage" xml:space="preserve"><value>(範囲はすべての敵に命中時)</value></data>
+  <data name="Perf.AreaHitsAll.Healing" xml:space="preserve"><value>(範囲は全員に効果時)</value></data>
+  <data name="Perf.BlockHeadingMixed.Damage" xml:space="preserve"><value>威力の比較(敵N体のうち、範囲技はN体すべて、単体技は1体に命中する場合)</value></data>
+  <data name="Perf.BlockHeadingMixed.Healing" xml:space="preserve"><value>回復力の比較(N人のうち、範囲技はN人すべて、単体技は1人に効果がある場合)</value></data>
+  <data name="Perf.BlockHeadingPlain.Damage" xml:space="preserve"><value>威力の比較</value></data>
+  <data name="Perf.BlockHeadingPlain.Healing" xml:space="preserve"><value>回復力の比較</value></data>
+  <data name="Perf.Combo.PremiseSeparator" xml:space="preserve"><value>・</value></data>
+  <data name="Perf.Combo.Premise.SameTargets" xml:space="preserve"><value>同数の敵に命中時</value></data>
+  <data name="Perf.Combo.Premise.AreaHitsAll" xml:space="preserve"><value>範囲はすべての敵に命中時</value></data>
+  <data name="Perf.Combo.NotePremise.SameTargets" xml:space="preserve"><value>(同じ数の敵に命中する場合)</value></data>
+  <data name="Perf.Combo.NotePremise.AreaHitsAll" xml:space="preserve"><value>(敵N体のうち、範囲コンボはN体すべて、単体コンボは1体に命中する場合)</value></data>
+  <data name="Delay.DefinitionShort" xml:space="preserve"><value>ACTログ上のActionEffect→EffectResultの時刻の差</value></data>
+  <data name="Defense.DelayedShort" xml:space="preserve"><value>ACTログ上のActionEffectの時刻から(押した瞬間からではない)</value></data>
+  <data name="Defense.OnUseShort" xml:space="preserve"><value>使用成立時=このアクションのActionEffectの時点(押した瞬間ではない)</value></data>
+  <data name="CountdownAim.DifferenceShort" xml:space="preserve"><value>目安は入力からの時間(ActionLensの計測)</value></data>
+  <data name="CountdownAim.QueuedShort" xml:space="preserve"><value>先行入力なしの場合の参考値(先行入力になると遅れる)</value></data>
+  <data name="Movement.DefinitionShort" xml:space="preserve"><value>使用要求からの時間。クライアント座標の測定値</value></data>
+  <data name="Movement.DefinitionStationaryShort" xml:space="preserve"><value>クライアント座標の測定値</value></data>
+  <data name="Movement.NotDamageShort" xml:space="preserve"><value>ダメージ適用の時刻ではない</value></data>
+  <data name="Config.Tab.Manage" xml:space="preserve"><value>設定の管理</value></data>
+  <data name="Config.Manage.Clipboard" xml:space="preserve"><value>コピーと読み込み</value></data>
+  <data name="Config.Manage.ClipboardShort" xml:space="preserve"><value>表示の設定を、クリップボードを使ってコピー・読み込みします。計測データ、ログ、個人情報は含みません。</value></data>
+  <data name="Config.Manage.ClipboardDetails" xml:space="preserve"><value>## コピーする内容
+- コピーした文字列には、プラグインの識別子(ActionLens)と形式バージョンが付きます
+- 計測の記録(/actionlens timing)、ログ、キャラクター名などは、コピーにも初期化にも含みません
+## 読み込むとき
+- 識別子、形式バージョン、設定の名前と値をすべて検証し、変わる設定を一覧で確認してから適用します
+- 不正なデータ、ほかのプラグインの文字列、このバージョンで読めない形式(新しい版の書き出しなど)は読み込まず、今の設定を変えません
+- 書き出しにない設定は、今の値のままです</value></data>
+  <data name="Config.Manage.Copy" xml:space="preserve"><value>現在の設定をコピー</value></data>
+  <data name="Config.Manage.Import" xml:space="preserve"><value>クリップボードから読み込む</value></data>
+  <data name="Config.Manage.Copied" xml:space="preserve"><value>現在の設定をクリップボードにコピーしました。</value></data>
+  <data name="Config.Manage.ImportFailed" xml:space="preserve"><value>読み込めませんでした({0})。設定は変えていません。</value></data>
+  <data name="Config.Manage.ImportFailedAt" xml:space="preserve"><value>読み込めませんでした({0}: {1})。設定は変えていません。</value></data>
+  <data name="Config.Manage.Error.Empty" xml:space="preserve"><value>クリップボードが空です</value></data>
+  <data name="Config.Manage.Error.TooLarge" xml:space="preserve"><value>文字列が大きすぎます</value></data>
+  <data name="Config.Manage.Error.NotJson" xml:space="preserve"><value>設定の形式(JSON)ではありません</value></data>
+  <data name="Config.Manage.Error.WrongPlugin" xml:space="preserve"><value>ActionLensの設定ではありません</value></data>
+  <data name="Config.Manage.Error.MissingFormat" xml:space="preserve"><value>形式バージョンがありません</value></data>
+  <data name="Config.Manage.Error.UnsupportedFormat" xml:space="preserve"><value>このバージョンでは読めない形式です</value></data>
+  <data name="Config.Manage.Error.MissingSettings" xml:space="preserve"><value>設定の部分がありません</value></data>
+  <data name="Config.Manage.Error.UnknownSetting" xml:space="preserve"><value>知らない設定があります</value></data>
+  <data name="Config.Manage.Error.DuplicateSetting" xml:space="preserve"><value>同じ設定が2回あります</value></data>
+  <data name="Config.Manage.Error.InvalidValue" xml:space="preserve"><value>値が不正です</value></data>
+  <data name="Config.Manage.Reset" xml:space="preserve"><value>初期化</value></data>
+  <data name="Config.Manage.ResetShort" xml:space="preserve"><value>すべての表示の設定を初期値に戻します。各タブの設定だけを戻すには、そのタブの末尾のボタンを使います。</value></data>
+  <data name="Config.Manage.ResetAll" xml:space="preserve"><value>すべての設定を初期化</value></data>
+  <data name="Config.Manage.ResetTab" xml:space="preserve"><value>このタブの設定を初期化</value></data>
+  <data name="Config.Manage.ImportTitle" xml:space="preserve"><value>設定の読み込み</value></data>
+  <data name="Config.Manage.ResetAllTitle" xml:space="preserve"><value>すべての設定の初期化</value></data>
+  <data name="Config.Manage.ResetTabTitle" xml:space="preserve"><value>このタブの設定の初期化</value></data>
+  <data name="Config.Manage.ConfirmChanges" xml:space="preserve"><value>次の設定が変わります:</value></data>
+  <data name="Config.Manage.Change" xml:space="preserve"><value>{0}: {1} → {2}</value></data>
+  <data name="Config.Manage.ConfirmNote" xml:space="preserve"><value>ほかの設定は変わりません。計測データ、ログ、個人情報には影響しません。</value></data>
+  <data name="Config.Manage.Apply" xml:space="preserve"><value>適用</value></data>
+  <data name="Config.Manage.Cancel" xml:space="preserve"><value>キャンセル</value></data>
+  <data name="Config.Manage.Applied" xml:space="preserve"><value>設定を変更しました。</value></data>
+  <data name="Config.Manage.NoChanges" xml:space="preserve"><value>変わる設定はありません。</value></data>
+  <data name="Config.Manage.On" xml:space="preserve"><value>オン</value></data>
+  <data name="Config.Manage.Off" xml:space="preserve"><value>オフ</value></data>
+  <data name="Hp.Conditional" xml:space="preserve"><value>条件付き回復量</value></data>
+  <data name="Hp.HeadingHeal" xml:space="preserve"><value>推定回復量(現在の能力値から計算)</value></data>
+  <data name="Hp.HeadingBarrier" xml:space="preserve"><value>推定バリア量(現在の能力値から計算)</value></data>
+  <data name="Hp.HeadingBoth" xml:space="preserve"><value>推定回復量・バリア量(現在の能力値から計算)</value></data>
+  <data name="Hp.Premise" xml:space="preserve"><value>推定は装備・シンク・パーティボーナスで変わる(取得した能力値はシンクとパーティボーナスを含む。フェイスで確認済み、プレイヤーのパーティは未確認)。同じ条件なら、スキル間の回復量の比較に使える</value></data>
+  <data name="Hp.PremiseShort" xml:space="preserve"><value>装備・シンク・パーティボーナスで変わる(同じ条件ならスキル間で比較できる)</value></data>
+  <data name="Perf.SummaryHeading.SameTargets.Damage" xml:space="preserve"><value>威力比較(同数の敵に命中時)</value></data>
+  <data name="Perf.SummaryHeading.AreaHitsAll.Damage" xml:space="preserve"><value>威力比較(範囲はすべての敵に命中時)</value></data>
+  <data name="Perf.SummaryHeading.Mixed.Damage" xml:space="preserve"><value>威力比較(範囲技同士は同数命中時)</value></data>
+  <data name="Perf.SummaryHeading.None.Damage" xml:space="preserve"><value>威力比較</value></data>
+  <data name="Perf.SummaryHeading.SameTargets.Healing" xml:space="preserve"><value>回復力比較(同じ人数に効果時)</value></data>
+  <data name="Perf.SummaryHeading.AreaHitsAll.Healing" xml:space="preserve"><value>回復力比較(範囲は全員に効果時)</value></data>
+  <data name="Perf.SummaryHeading.Mixed.Healing" xml:space="preserve"><value>回復力比較(範囲技同士は同じ人数に効果時)</value></data>
+  <data name="Perf.SummaryHeading.None.Healing" xml:space="preserve"><value>回復力比較</value></data>
+  <data name="Config.Legend.Group.Outline" xml:space="preserve"><value>輪郭</value></data>
+  <data name="Config.Legend.Group.Position" xml:space="preserve"><value>位置の印</value></data>
+  <data name="Config.Legend.Group.Healing" xml:space="preserve"><value>回復・バリアの記号(範囲ではない)</value></data>
+  <data name="Config.Legend.Group.Movement" xml:space="preserve"><value>移動・敵視(範囲ではない)</value></data>
+  <data name="Config.Legend.Group.Defense" xml:space="preserve"><value>防御・耐性(範囲ではない)</value></data>
+  <data name="Config.Legend.Group.Glyph" xml:space="preserve"><value>MPと準備・効果の種類の記号</value></data>
+  <data name="Config.Legend.SolidOutline" xml:space="preserve"><value>実線の輪郭</value></data>
+  <data name="Config.Legend.SolidOutlineHelp" xml:space="preserve"><value>効果範囲。塗りと輪郭の色は効果の種類を示す。縮尺や扇形の角度は実際の判定と一致しない</value></data>
+  <data name="Config.Legend.DashedOutline" xml:space="preserve"><value>破線の輪郭</value></data>
+  <data name="Config.Legend.DashedOutlineHelp" xml:space="preserve"><value>寸法が不明または未検証の部分</value></data>
+  <data name="Config.Legend.StackedOutline" xml:space="preserve"><value>色の違う輪郭の重なり</value></data>
+  <data name="Config.Legend.StackedOutlineHelp" xml:space="preserve"><value>複数の効果がある範囲。1色だけが破線なら、その効果の半径は未確認。どの色も、一部分だけの効果ではない。3種類以上の効果がある扇形は、輪郭を1色にし、中の記号で種類を示す</value></data>
+  <data name="Config.Legend.SeparateCircles" xml:space="preserve"><value>離れた円</value></data>
+  <data name="Config.Legend.SeparateCirclesHelp" xml:space="preserve"><value>半径の違う別の範囲</value></data>
+  <data name="Config.Legend.Self" xml:space="preserve"><value>緑の丸</value></data>
+  <data name="Config.Legend.SelfHelp" xml:space="preserve"><value>自分</value></data>
+  <data name="Config.Legend.Enemy" xml:space="preserve"><value>赤いひし形</value></data>
+  <data name="Config.Legend.EnemyHelp" xml:space="preserve"><value>敵</value></data>
+  <data name="Config.Legend.Ally" xml:space="preserve"><value>黄緑の四角</value></data>
+  <data name="Config.Legend.AllyHelp" xml:space="preserve"><value>味方</value></data>
+  <data name="Config.Legend.Ground" xml:space="preserve"><value>白い十字</value></data>
+  <data name="Config.Legend.GroundHelp" xml:space="preserve"><value>地面の指定位置</value></data>
+  <data name="Config.Legend.Object" xml:space="preserve"><value>白い三角</value></data>
+  <data name="Config.Legend.ObjectHelp" xml:space="preserve"><value>自分の設置物</value></data>
+  <data name="Config.Legend.Recipient" xml:space="preserve"><value>範囲の中の小さな印</value></data>
+  <data name="Config.Legend.RecipientHelp" xml:space="preserve"><value>効果が及ぶ相手の種類。実際の数や位置ではない</value></data>
+  <data name="Config.Legend.Recovery" xml:space="preserve"><value>水色の十字</value></data>
+  <data name="Config.Legend.RecoveryHelp" xml:space="preserve"><value>HPの回復</value></data>
+  <data name="Config.Legend.Barrier" xml:space="preserve"><value>中が空の水色の盾</value></data>
+  <data name="Config.Legend.BarrierHelp" xml:space="preserve"><value>バリア</value></data>
+  <data name="Config.Legend.RecoveryAndBarrier" xml:space="preserve"><value>十字の入った盾</value></data>
+  <data name="Config.Legend.RecoveryAndBarrierHelp" xml:space="preserve"><value>HPの回復とバリアの両方</value></data>
+  <data name="Config.Legend.Supplement" xml:space="preserve"><value>範囲の外の小さな記号</value></data>
+  <data name="Config.Legend.SupplementHelp" xml:space="preserve"><value>付随する回復・バリア・MP回復で、範囲に及ぶとは限らない。攻撃に付随するものは自分への効果で、ほかの相手なら印を添える</value></data>
+  <data name="Config.Legend.Ringed" xml:space="preserve"><value>小さな円で囲んだ記号</value></data>
+  <data name="Config.Legend.RingedHelp" xml:space="preserve"><value>コンボの成立時、効果時間の終了時、被弾時など、条件を満たしたときや後で出る効果</value></data>
+  <data name="Config.Legend.Movement" xml:space="preserve"><value>白い矢印</value></data>
+  <data name="Config.Legend.MovementHelp" xml:space="preserve"><value>移動。矢印の長さは距離を示さない</value></data>
+  <data name="Config.Legend.PullAlly" xml:space="preserve"><value>味方から自分への矢印</value></data>
+  <data name="Config.Legend.PullAllyHelp" xml:space="preserve"><value>味方の引き寄せ</value></data>
+  <data name="Config.Legend.MoveReturn" xml:space="preserve"><value>弧の矢印と白い三角</value></data>
+  <data name="Config.Legend.MoveReturnHelp" xml:space="preserve"><value>自分の設置物へ戻る移動</value></data>
+  <data name="Config.Legend.Enmity" xml:space="preserve"><value>赤い山形</value></data>
+  <data name="Config.Legend.EnmityHelp" xml:space="preserve"><value>敵視。上向きは増加、下向きは減少</value></data>
+  <data name="Config.Legend.EnmityGeneration" xml:space="preserve"><value>印だけの自分の上の赤い山形</value></data>
+  <data name="Config.Legend.EnmityGenerationHelp" xml:space="preserve"><value>敵視の獲得量</value></data>
+  <data name="Config.Legend.EnmityRelease" xml:space="preserve"><value>山形の上の白い斜線</value></data>
+  <data name="Config.Legend.EnmityReleaseHelp" xml:space="preserve"><value>敵視の獲得量の解除</value></data>
+  <data name="Config.Legend.Invulnerability" xml:space="preserve"><value>大きな青い盾(∞)</value></data>
+  <data name="Config.Legend.InvulnerabilityHelp" xml:space="preserve"><value>ほとんどの攻撃の無効</value></data>
+  <data name="Config.Legend.DeathPrevention" xml:space="preserve"><value>大きな青い盾(1)</value></data>
+  <data name="Config.Legend.DeathPreventionHelp" xml:space="preserve"><value>HPが1未満にならない効果</value></data>
+  <data name="Config.Legend.Knockback" xml:space="preserve"><value>左右の壁</value></data>
+  <data name="Config.Legend.KnockbackHelp" xml:space="preserve"><value>吹き飛ばし・引き寄せの無効</value></data>
+  <data name="Config.Legend.StatusImmunity" xml:space="preserve"><value>上下の囲み</value></data>
+  <data name="Config.Legend.StatusImmunityHelp" xml:space="preserve"><value>行動妨害の無効</value></data>
+  <data name="Config.Legend.CastProtection" xml:space="preserve"><value>下の横棒</value></data>
+  <data name="Config.Legend.CastProtectionHelp" xml:space="preserve"><value>詠唱中断の防止</value></data>
+  <data name="Config.Legend.Mp" xml:space="preserve"><value>しずく</value></data>
+  <data name="Config.Legend.MpHelp" xml:space="preserve"><value>MPの回復または消費の軽減</value></data>
+  <data name="Config.Legend.Preparation" xml:space="preserve"><value>自分の下の弧と記号</value></data>
+  <data name="Config.Legend.PreparationHelp" xml:space="preserve"><value>後のアクションの準備。記号は後で出る効果の種類(下の記号と同じ意味)。ほかの図形の隅にある小さな記号も同じ意味</value></data>
+  <data name="Config.Legend.GlyphAttack" xml:space="preserve"><value>稲妻</value></data>
+  <data name="Config.Legend.GlyphAttackHelp" xml:space="preserve"><value>攻撃</value></data>
+  <data name="Config.Legend.GlyphSupport" xml:space="preserve"><value>太い矢印</value></data>
+  <data name="Config.Legend.GlyphSupportHelp" xml:space="preserve"><value>攻撃支援</value></data>
+  <data name="Config.Legend.GlyphRecovery" xml:space="preserve"><value>十字</value></data>
+  <data name="Config.Legend.GlyphRecoveryHelp" xml:space="preserve"><value>回復と回復量の上昇など</value></data>
+  <data name="Config.Legend.GlyphMitigation" xml:space="preserve"><value>塗りつぶした青い盾</value></data>
+  <data name="Config.Legend.GlyphMitigationHelp" xml:space="preserve"><value>防御</value></data>
+  <data name="Config.Legend.GlyphDisruption" xml:space="preserve"><value>ばつ印</value></data>
+  <data name="Config.Legend.GlyphDisruptionHelp" xml:space="preserve"><value>妨害</value></data>
+  <data name="Config.Legend.FullText" xml:space="preserve"><value>文章での説明</value></data>
+  <data name="Config.DisabledBecauseDelayHidden" xml:space="preserve"><value>「効果適用遅延の表示」が「非表示」の間は選べません(選んでいた値は残ります)。</value></data>
+  <data name="Config.Command.Column.Command" xml:space="preserve"><value>コマンド</value></data>
+  <data name="Config.Command.Column.Purpose" xml:space="preserve"><value>用途</value></data>
+  <data name="Config.Command.Open" xml:space="preserve"><value>設定画面を開く・閉じる</value></data>
+  <data name="Config.Command.Dump" xml:space="preserve"><value>Tooltipの文字列をログに出力する</value></data>
+  <data name="Config.Command.Json" xml:space="preserve"><value>アクションの診断情報(全情報)をクリップボードにコピーする</value></data>
+  <data name="Config.Command.Timing" xml:space="preserve"><value>開発者向けの計測画面を開く</value></data>
+  <data name="Config.Manage.Column.Setting" xml:space="preserve"><value>設定</value></data>
+  <data name="Config.Manage.Column.Current" xml:space="preserve"><value>今の値</value></data>
+  <data name="Config.Manage.Column.New" xml:space="preserve"><value>新しい値</value></data>
+  <data name="Hp.DevPremise" xml:space="preserve"><value>能力値の扱い: ゲームが現在示す能力値をそのまま使い、ActionLensはシンクやロールボーナスの補正を重ねない(武器の基本性能だけ、アイテムデータから読んでシンクの上限を当てはめる)。取得した能力値がレベルシンク(Lv76)・アイテムレベルシンク(IL700)・フェイスの編成によるロールボーナスを含むことは、ゲーム内の表示と照合して確認済み(各1条件)。プレイヤーのパーティでのロールボーナスは未確認</value></data>
+  <data name="Sim.Title" xml:space="preserve"><value>ActionLens — 回復量シミュレーション</value></data>
+  <data name="Sim.Notice" xml:space="preserve"><value>保存した能力値での推定です。現在の能力値・Tooltip とは別です</value></data>
+  <data name="Sim.CannotSave" xml:space="preserve"><value>プロファイルのファイルを読めないか、新しい版の形式です。内容を失わないよう、保存を止めています</value></data>
+  <data name="Sim.SaveFailed" xml:space="preserve"><value>保存できませんでした: {0}</value></data>
+  <data name="Sim.Select" xml:space="preserve"><value>プロファイルを選択</value></data>
+  <data name="Sim.Capture" xml:space="preserve"><value>能力値をキャプチャ</value></data>
+  <data name="Sim.CaptureHelp" xml:space="preserve"><value>今の能力値・武器・シンク・食事・状態・ロールボーナスの状況を、新しいプロファイルとして保存します。名前やIDなどの個人情報は保存しません</value></data>
+  <data name="Sim.CaptureFailed" xml:space="preserve"><value>能力値を取得できませんでした(戦闘職でないか、読み込み中です)</value></data>
+  <data name="Sim.Captured" xml:space="preserve"><value>「{0}」を保存しました</value></data>
+  <data name="Sim.DefaultName" xml:space="preserve"><value>プロファイル {0}</value></data>
+  <data name="Sim.Cancel" xml:space="preserve"><value>キャンセル</value></data>
+  <data name="Sim.NoProfiles" xml:space="preserve"><value>プロファイルがありません。「現在の能力値をキャプチャ」で保存できます</value></data>
+  <data name="Sim.NoSelection" xml:space="preserve"><value>プロファイルを選択してください</value></data>
+  <data name="Sim.JobLevel" xml:space="preserve"><value>{0} Lv{1}(実効レベル)</value></data>
+  <data name="Sim.NoSync" xml:space="preserve"><value>なし</value></data>
+  <data name="Sim.OutsideContent" xml:space="preserve"><value>コンテンツの外</value></data>
+  <data name="Sim.FoodYes" xml:space="preserve"><value>食事・薬の効果中</value></data>
+  <data name="Sim.FoodNo" xml:space="preserve"><value>なし</value></data>
+  <data name="Sim.StatusesWarning" xml:space="preserve"><value>食事・薬以外の状態が付いていました。能力値を変える状態なら、その分が原本に含まれます</value></data>
+  <data name="Sim.WeaponValue" xml:space="preserve"><value>魔法 {0} / 物理 {1}</value></data>
+  <data name="Sim.SourceValue" xml:space="preserve"><value>ゲームバージョン {0}、{1}</value></data>
+  <data name="Sim.Yes" xml:space="preserve"><value>あり</value></data>
+  <data name="Sim.No" xml:space="preserve"><value>なし</value></data>
+  <data name="Sim.EditCapturedBonus" xml:space="preserve"><value>キャプチャ時のロールボーナスを指定</value></data>
+  <data name="Sim.EditCapturedBonusHelp" xml:space="preserve"><value>フェイスやコンテンツサポートでは、キャプチャ時の編成を自動では判定できません。いたロールを選んで「指定する」と、ユーザー指定として記録します。能力値の原本は変わりません</value></data>
+  <data name="Sim.ApplyCapturedBonus" xml:space="preserve"><value>指定する</value></data>
+  <data name="Sim.MarkCapturedBonusUnknown" xml:space="preserve"><value>不明にする</value></data>
+  <data name="Sim.RoleBonus" xml:space="preserve"><value>ロールボーナス</value></data>
+  <data name="Sim.ApplyRoleBonus" xml:space="preserve"><value>ロールボーナスを適用</value></data>
+  <data name="Sim.ResetToCaptured" xml:space="preserve"><value>キャプチャ時に戻す</value></data>
+  <data name="Sim.RoleNote" xml:space="preserve"><value>率は「いるロールの数 × 1%」とみなします(プレイヤーのパーティでは未確認)。ロールは公式の5分類(タンク・ヒーラー・近接物理DPS・遠隔物理DPS・遠隔魔法DPS)で、忍者とヴァイパーは近接物理DPSです</value></data>
+  <data name="Sim.StatusProvisional" xml:space="preserve"><value>暫定値: ボーナスを変えた値は、未検証の規則による推定です</value></data>
+  <data name="Sim.StatusUnknown" xml:space="preserve"><value>キャプチャ時のロールボーナスが不明なため、変更を計算に反映できません</value></data>
+  <data name="Sim.StatusReverseFailed" xml:space="preserve"><value>キャプチャ時の率から逆算できないため、変更を計算に反映できません</value></data>
+  <data name="Sim.MaximumHpNotSimulated" xml:space="preserve"><value>最大HPに基づく効果は推定しません(ボーナスを変えたときの最大HPの換算が未確認)</value></data>
+  <data name="Sim.UnlockNote" xml:space="preserve"><value>Lv{0} 以下で覚えるアクション(ジョブクエストなどの習得条件は判定しません)</value></data>
+  <data name="Sim.NoActions" xml:space="preserve"><value>回復・バリアのあるアクションがありません</value></data>
+  <data name="Sim.JobUnsupported" xml:space="preserve"><value>このジョブの値をゲームデータから求められません</value></data>
+  <data name="Sim.CapturedBonusUnknown" xml:space="preserve"><value>不明({0}、{1})</value></data>
+  <data name="Sim.CapturedBonusValue" xml:space="preserve"><value>+{0}%({1}、{2}。{3})</value></data>
+  <data name="Sim.NoRoles" xml:space="preserve"><value>ロールなし</value></data>
+  <data name="Sim.ProfileLabel" xml:space="preserve"><value>{0}  [{1} Lv{2}]</value></data>
+  <data name="Sim.ListSeparator" xml:space="preserve"><value>、</value></data>
+  <data name="Sim.Field.Job" xml:space="preserve"><value>ジョブ</value></data>
+  <data name="Sim.Field.Sync" xml:space="preserve"><value>レベルシンク</value></data>
+  <data name="Sim.Field.Content" xml:space="preserve"><value>場所</value></data>
+  <data name="Sim.Field.Food" xml:space="preserve"><value>食事・薬</value></data>
+  <data name="Sim.Field.Statuses" xml:space="preserve"><value>ほかの状態</value></data>
+  <data name="Sim.Field.Weapon" xml:space="preserve"><value>武器の基本性能(上限の適用後)</value></data>
+  <data name="Sim.Field.CapturedBonus" xml:space="preserve"><value>ボーナス</value></data>
+  <data name="Sim.Field.Source" xml:space="preserve"><value>保存元</value></data>
+  <data name="Sim.Role.Tank" xml:space="preserve"><value>タンク</value></data>
+  <data name="Sim.Role.Healer" xml:space="preserve"><value>ヒーラー</value></data>
+  <data name="Sim.Role.Melee" xml:space="preserve"><value>近接DPS</value></data>
+  <data name="Sim.Role.PhysicalRanged" xml:space="preserve"><value>物理遠隔DPS</value></data>
+  <data name="Sim.Role.MagicalRanged" xml:space="preserve"><value>魔法遠隔DPS</value></data>
+  <data name="Sim.Certainty.Unknown" xml:space="preserve"><value>不明</value></data>
+  <data name="Sim.Certainty.Estimated" xml:space="preserve"><value>推定</value></data>
+  <data name="Sim.Certainty.UserSpecified" xml:space="preserve"><value>ユーザー指定</value></data>
+  <data name="Sim.Certainty.Confirmed" xml:space="preserve"><value>確認済み</value></data>
+  <data name="Sim.Basis.Solo" xml:space="preserve"><value>パーティなし</value></data>
+  <data name="Sim.Basis.PartyList" xml:space="preserve"><value>パーティリストから</value></data>
+  <data name="Sim.Basis.UserSelected" xml:space="preserve"><value>利用者が選択</value></data>
+  <data name="Sim.Basis.Undetermined" xml:space="preserve"><value>判定できない(フェイスなどの可能性)</value></data>
+  <data name="Config.OpenSimulation" xml:space="preserve"><value>回復量シミュレーションを開く</value></data>
+  <data name="Config.OpenSimulationShort" xml:space="preserve"><value>保存した能力値で、ジョブの回復量・バリア量を一覧で計算する画面を開きます(開いていれば前面に出します)。チャットの「/actionlens sim」でも開閉できます</value></data>
+  <data name="Config.Command.Sim" xml:space="preserve"><value>回復量シミュレーションを開く</value></data>
+  <data name="Hp.Unsupported.MaximumHpNotSimulated" xml:space="preserve"><value>最大HPに基づく効果。ロールボーナスを変えたときの最大HPの換算が未確認</value></data>
+  <data name="Sim.StatusUnknownUntouched" xml:space="preserve"><value>キャプチャ時のロールボーナスは不明です。変更しても計算には反映されません</value></data>
+  <data name="Sim.NotApplied" xml:space="preserve"><value>指定した +{0}% は反映されていません(結果はキャプチャした能力値によるもの)</value></data>
+  <data name="Sim.AppliedProvisional" xml:space="preserve"><value>計算に使った条件: ロールボーナス +{0}%(暫定値)</value></data>
+  <data name="Sim.AppliedOriginalNotRequested" xml:space="preserve"><value>計算に使った条件: キャプチャした能力値(原本)。指定した +{0}% は反映していません</value></data>
+  <data name="Sim.AppliedOriginal" xml:space="preserve"><value>計算に使った条件: キャプチャした能力値(原本。キャプチャ時のロールボーナス +{0}%)</value></data>
+  <data name="Sim.AppliedOriginalUnknown" xml:space="preserve"><value>計算に使った条件: キャプチャした能力値(原本。キャプチャ時のロールボーナスは不明)</value></data>
+  <data name="Sim.Manage" xml:space="preserve"><value>プロファイルを管理</value></data>
+  <data name="Sim.SummaryLevel" xml:space="preserve"><value>Lv{0}</value></data>
+  <data name="Sim.SummaryLevelSync" xml:space="preserve"><value>レベルシンク</value></data>
+  <data name="Sim.SummaryLevelSyncCap" xml:space="preserve"><value>レベルシンク・IL{0}</value></data>
+  <data name="Sim.SummaryItemLevelCap" xml:space="preserve"><value>IL上限 {0}</value></data>
+  <data name="Sim.SummaryNoSync" xml:space="preserve"><value>シンクなし</value></data>
+  <data name="Sim.SummaryFood" xml:space="preserve"><value>食事・薬あり</value></data>
+  <data name="Sim.SummaryNoFood" xml:space="preserve"><value>食事なし</value></data>
+  <data name="Sim.SummaryBonus" xml:space="preserve"><value>ボーナス {0}</value></data>
+  <data name="Sim.SummarySeparator" xml:space="preserve"><value>・</value></data>
+  <data name="Sim.SummaryStatuses" xml:space="preserve"><value>ほかの状態 {0}件</value></data>
+  <data name="Sim.ConditionDetails" xml:space="preserve"><value>キャプチャした能力値と条件の詳細</value></data>
+  <data name="Sim.CapturedAttributes" xml:space="preserve"><value>キャプチャした能力値(原本)</value></data>
+  <data name="Sim.ColumnCaptured" xml:space="preserve"><value>{0}(キャプチャ時)</value></data>
+  <data name="Sim.ColumnUsed" xml:space="preserve"><value>{0}(計算に使用)</value></data>
+  <data name="Sim.ColumnDifference" xml:space="preserve"><value>増加量</value></data>
+  <data name="Sim.ProvisionalValue" xml:space="preserve"><value>{0}(暫定)</value></data>
+  <data name="Sim.BaseValue" xml:space="preserve"><value>ボーナスなしの基準 {0}(暫定)</value></data>
+  <data name="Sim.BonusDetails" xml:space="preserve"><value>ロールボーナスの計算方法</value></data>
+  <data name="Sim.BonusRuleDetails" xml:space="preserve"><value>ボーナスを変えると、キャプチャ時の率で floor(基準 × (100+率) ÷ 100) を満たす基準を逆算し、選んだ率を掛け直します(5つの主能力値と VIT。副能力値は変えません)。この規則と丸めはプレイヤーのパーティでは未検証なので、結果は暫定値です。キャプチャ時の率が不明なときや逆算できないときは、キャプチャした能力値のまま計算します。キャプチャ時の編成は「キャプチャした能力値と条件の詳細」で指定できます。</value></data>
+  <data name="Sim.Results" xml:space="preserve"><value>シミュレーション結果</value></data>
+  <data name="Sim.BonusShortValue" xml:space="preserve"><value>+{0}%({1})</value></data>
+  <data name="Sim.MaximumOf" xml:space="preserve"><value>最大{0}</value></data>
+  <data name="Hp.SimHeadingHeal" xml:space="preserve"><value>推定回復量(保存した能力値から計算)</value></data>
+  <data name="Hp.SimHeadingBarrier" xml:space="preserve"><value>推定バリア量(保存した能力値から計算)</value></data>
+  <data name="Hp.SimHeadingBoth" xml:space="preserve"><value>推定回復量・バリア量(保存した能力値から計算)</value></data>
+  <data name="Hp.SimPremise" xml:space="preserve"><value>推定は保存した能力値・武器・シンクの条件によるもの。同じ条件なら、スキル間の回復量の比較に使える</value></data>
+  <data name="Hp.SimSharedUnverified" xml:space="preserve"><value>保存した条件による共通の未検証条件</value></data>
+  <data name="Hp.SimOwnUnverified" xml:space="preserve"><value>このアクション固有の未検証条件</value></data>
+  <data name="Sim.SharedProvisional" xml:space="preserve"><value>ロールボーナスを変えた値は、逆算・掛け直しの規則が未検証の暫定値です(すべての結果に共通)</value></data>
+  <data name="Sim.HiddenUpgrades" xml:space="preserve"><value>上位のアクションに置き換わったため非表示: {0}件</value></data>
+  <data name="Sim.HiddenUpgradesHelp" xml:space="preserve"><value>プロファイルの実効レベルで、特性によって恒常的に置き換わる旧アクション。特性の説明文から読み取れたものだけで、条件付き・派生の置換は含めません</value></data>
+  <data name="Sim.HiddenUpgradeRow" xml:space="preserve"><value>{0} → {1}(Lv{2})</value></data>
+  <data name="Hp.StackTriggeredShort" xml:space="preserve"><value>被弾時</value></data>
+  <data name="Hp.StackRemainingShort" xml:space="preserve"><value>終了時・再使用時</value></data>
+  <data name="Sim.ExpandAll" xml:space="preserve"><value>すべて開く</value></data>
+  <data name="Sim.CollapseAll" xml:space="preserve"><value>すべて閉じる</value></data>
+  <data name="Sim.ColumnAction" xml:space="preserve"><value>アクション</value></data>
+  <data name="Sim.ColumnHeal" xml:space="preserve"><value>回復量</value></data>
+  <data name="Sim.ColumnBarrier" xml:space="preserve"><value>バリア量</value></data>
+  <data name="Sim.UnverifiedMark" xml:space="preserve"><value> *</value></data>
+  <data name="Sim.RowOpen" xml:space="preserve"><value>クリックで詳細を開く</value></data>
+  <data name="Sim.RowClose" xml:space="preserve"><value>クリックで詳細を閉じる</value></data>
+  <data name="Sim.RowLegend" xml:space="preserve"><value>行をクリックすると、その下に詳細(通常・クリティカル、計算の条件)を開きます。「*」はアクション固有の未検証条件があることを示します。値の左の注記は、その値の条件(条件付き、発動のタイミング、自分が対象など)です</value></data>
+  <data name="Sim.Kind.SustainedPerTick" xml:space="preserve"><value>継続</value></data>
+  <data name="Sim.Kind.SustainedTotal" xml:space="preserve"><value>継続の合計</value></data>
+  <data name="Sim.Kind.DirectAndSustainedTotal" xml:space="preserve"><value>直接+継続の合計</value></data>
+  <data name="Sim.Kind.PlacementAndSustainedTotal" xml:space="preserve"><value>設置時+継続の合計</value></data>
+  <data name="Sync.Title" xml:space="preserve"><value>シンク条件の再現ガイド</value></data>
+  <data name="Sync.Open" xml:space="preserve"><value>シンク条件ガイド</value></data>
+  <data name="Sync.OpenHelp" xml:space="preserve"><value>攻略先(絶・異聞・異聞零式)と同じレベル・IL のシンクになりうるキャプチャの場所を調べます</value></data>
+  <data name="Sync.Intro" xml:space="preserve"><value>攻略先を選ぶと、実効レベル・IL の上限と、同じシンクになりうるキャプチャの場所の候補を表示します。候補はゲームデータから求めたもので、記録のある候補だけに確かめた内容を表示します。</value></data>
+  <data name="Sync.SelectTarget" xml:space="preserve"><value>攻略先を選んでください。</value></data>
+  <data name="Sync.SelectTargetShort" xml:space="preserve"><value>攻略先を選ぶ</value></data>
+  <data name="Sync.TargetLabel" xml:space="preserve"><value>{0}(Lv{1} / IL{2})</value></data>
+  <data name="Sync.UnnamedContent" xml:space="preserve"><value>名前のないコンテンツ({0})</value></data>
+  <data name="Sync.Kind" xml:space="preserve"><value>種類</value></data>
+  <data name="Sync.Level" xml:space="preserve"><value>実効レベル</value></data>
+  <data name="Sync.ItemLevelSync" xml:space="preserve"><value>IL の上限</value></data>
+  <data name="Sync.ItemLevelSyncMissingShort" xml:space="preserve"><value>データにない</value></data>
+  <data name="Sync.Missing" xml:space="preserve"><value>データにない</value></data>
+  <data name="Sync.Unknown" xml:space="preserve"><value>不明</value></data>
+  <data name="Sync.NoContent" xml:space="preserve"><value>コンテンツの外</value></data>
+  <data name="Sync.ProfileSource" xml:space="preserve"><value>選んでいるプロファイル「{0}」のキャプチャ元: {1}(Lv{2}、IL の上限 {3})</value></data>
+  <data name="Sync.Candidates" xml:space="preserve"><value>キャプチャの場所の候補({0}件)</value></data>
+  <data name="Sync.NoCandidates" xml:space="preserve"><value>この版のゲームデータには、同じシンクになる候補がありません。</value></data>
+  <data name="Sync.Match" xml:space="preserve"><value>一致の根拠</value></data>
+  <data name="Sync.CandidateSync" xml:space="preserve"><value>候補のシンク</value></data>
+  <data name="Sync.CandidateSyncValue" xml:space="preserve"><value>Lv{0} / IL の上限 {1} / 突入 IL {2}</value></data>
+  <data name="Sync.Entry" xml:space="preserve"><value>入場の設定</value></data>
+  <data name="Sync.Solo" xml:space="preserve"><value>ソロ</value></data>
+  <data name="Sync.SoloCandidate" xml:space="preserve"><value>少人数で突入できる(データの値。解放の状況は見ていません)</value></data>
+  <data name="Sync.SoloNo" xml:space="preserve"><value>規定の人数が要る</value></data>
+  <data name="Sync.SyncRecord" xml:space="preserve"><value>シンクの記録</value></data>
+  <data name="Sync.SyncNotObserved" xml:space="preserve"><value>記録なし(未確認)</value></data>
+  <data name="Sync.SyncObservedValue" xml:space="preserve"><value>Lv{0}・IL{1} を確認({2}、{3}、版 {4})</value></data>
+  <data name="Sync.OutdatedShort" xml:space="preserve"><value>(現在のデータと違う)</value></data>
+  <data name="Sync.HealingInputs" xml:space="preserve"><value>回復・攻撃の能力値</value></data>
+  <data name="Sync.MaxHpAndDefense" xml:space="preserve"><value>最大HP・防御性能</value></data>
+  <data name="Sync.ByAnalogy" xml:space="preserve"><value>(ほかのヴァリアントダンジョンの観測からの類推)</value></data>
+  <data name="Sync.VariantWarning" xml:space="preserve"><value>ヴァリアントダンジョンでは、最大HP・防御力に固有の補正が疑われます(シラディハ水道で、同じレベルのハーム島より大幅に高い値を観測)。最大HP・防御性能の再現には使わないでください。</value></data>
+  <data name="Sync.ObservationOutdated" xml:space="preserve"><value>記録したシンクと、現在のゲームデータが違います(版の更新など)。記録は参考にとどめてください。</value></data>
+  <data name="Sync.NoteSyncVsStats" xml:space="preserve"><value>シンクの条件の一致は、能力値の一致を意味しません。対象のコンテンツの中の能力値と照合するまで、未確認として扱います。</value></data>
+  <data name="Sync.NoteSettings" xml:space="preserve"><value>通常の IL シンク、下限アイテムレベルでの参加、レベルシンク状態での参加、制限解除は別の設定です。下限の設定の有無で IL の上限が変わります(同じコンテンツで 635 と 660 を実測)。制限解除でレベルシンクを外すと、能力値も最大HP も変わります(最大HP が4倍になった記録があります)。</value></data>
+  <data name="Sync.NoteEcho" xml:space="preserve"><value>超える力は、ゲームデータからは付くか分かりません。付くと能力値が変わることがあるため、キャプチャの前に状態の一覧で確かめてください。</value></data>
+  <data name="Sync.NoteSource" xml:space="preserve"><value>プロファイルにはキャプチャ元のコンテンツが記録されます。ここで選んだ攻略先は保存されません。</value></data>
+  <data name="Sync.NoteNoAutomation" xml:space="preserve"><value>このガイドは情報を表示するだけで、コンテンツファインダーの操作はしません。</value></data>
+  <data name="Sync.Status.SyncObserved" xml:space="preserve"><value>シンクを確認した場所</value></data>
+  <data name="Sync.Status.DataOnly" xml:space="preserve"><value>データ上の候補</value></data>
+  <data name="Sync.Kind.Ultimate" xml:space="preserve"><value>絶</value></data>
+  <data name="Sync.Kind.Criterion" xml:space="preserve"><value>異聞</value></data>
+  <data name="Sync.Kind.CriterionSavage" xml:space="preserve"><value>異聞零式</value></data>
+  <data name="Sync.Missing.ItemLevelSyncUnknown" xml:space="preserve"><value>このコンテンツの IL の上限はゲームデータにありません(0)。上限なしと決めつけず、候補を出しません。ゲーム内で確かめてください。</value></data>
+  <data name="Sync.Missing.LevelUnknown" xml:space="preserve"><value>このコンテンツのレベルシンクはゲームデータにありません。候補を出しません。</value></data>
+  <data name="Sync.Compare.SameContent" xml:space="preserve"><value>攻略先そのものでキャプチャしたプロファイルです。</value></data>
+  <data name="Sync.Compare.SyncMatches" xml:space="preserve"><value>レベルと IL の上限は攻略先と一致します(能力値の一致は未確認)。</value></data>
+  <data name="Sync.Compare.SyncDiffers" xml:space="preserve"><value>レベルか IL の上限が攻略先と違います(同じコンテンツでも、入場の設定でシンクが変わります)。</value></data>
+  <data name="Sync.Compare.Unknown" xml:space="preserve"><value>キャプチャの記録か攻略先のデータが足りないか、キャプチャ時の実効の IL の上限が未確認のため、比べられません。</value></data>
+  <data name="Sync.Match.SameItemLevelSync" xml:space="preserve"><value>レベルと IL の上限が同じ(通常の IL シンク)</value></data>
+  <data name="Sync.Match.MinimumItemLevel" xml:space="preserve"><value>突入 IL が攻略先の IL の上限と同じ(アイテムレベル下限の設定)</value></data>
+  <data name="Sync.Match.LevelSyncOnly" xml:space="preserve"><value>IL の上限がなく、レベルシンクの IL が同じ</value></data>
+  <data name="Sync.Entry.SameItemLevelSync" xml:space="preserve"><value>通常の入場(IL シンクがかかります)</value></data>
+  <data name="Sync.Entry.MinimumItemLevel" xml:space="preserve"><value>下限アイテムレベルでの参加で入場。下限の設定で、参加下限 IL が IL の上限になることを1つのコンテンツで実測しました(下の4つを ON にしてソロ。下限の設定なしではレベルシンクの上限)</value></data>
+  <data name="Sync.Entry.LevelSyncOnly" xml:space="preserve"><value>制限解除とレベルシンク状態での参加で入場(IL の上限はレベルシンクの値。Lv90 では 660 を実測)</value></data>
+  <data name="Sync.Status.Verified" xml:space="preserve"><value>確認済み</value></data>
+  <data name="Sync.Status.UserReported" xml:space="preserve"><value>報告</value></data>
+  <data name="Sync.Status.Candidate" xml:space="preserve"><value>未検証の候補</value></data>
+  <data name="Sync.Status.Rejected" xml:space="preserve"><value>不一致</value></data>
+  <data name="Sync.Repro.NotRecorded" xml:space="preserve"><value>記録なし(未確認)</value></data>
+  <data name="Sync.Repro.Unverified" xml:space="preserve"><value>未確認</value></data>
+  <data name="Sync.Repro.Matches" xml:space="preserve"><value>一致を確認</value></data>
+  <data name="Sync.Repro.SuspectedDifferent" xml:space="preserve"><value>異なる疑い</value></data>
+  <data name="Sync.Repro.Differs" xml:space="preserve"><value>異なる</value></data>
+  <data name="Sync.Party.solo" xml:space="preserve"><value>ソロ</value></data>
+  <data name="Sync.Note.VariantNotComparedWithTarget" xml:space="preserve"><value>シラディハ水道ではソロで Lv90・IL635 のシンクを確認しました。ただし、攻略先の中の能力値とは直接照合していません。</value></data>
+  <data name="Sync.EntrySettings" xml:space="preserve"><value>コンテンツファインダーの設定</value></data>
+  <data name="Sync.EntryRecorded" xml:space="preserve"><value>コンテンツファインダーの設定(実測の記録):</value></data>
+  <data name="Sync.EntryDefault" xml:space="preserve"><value>コンテンツファインダーの設定(目安。この場所では未確認):</value></data>
+  <data name="Sync.On" xml:space="preserve"><value>ON</value></data>
+  <data name="Sync.Off" xml:space="preserve"><value>OFF</value></data>
+  <data name="Sync.NotRecordedShort" xml:space="preserve"><value>未記録</value></data>
+  <data name="Sync.AfterEntry" xml:space="preserve"><value>入場後に確認</value></data>
+  <data name="Sync.AfterEntryValue" xml:space="preserve"><value>実効レベル {0}・IL の上限 {1}(キャプチャ後、プロファイルの要約で確かめられます)</value></data>
+  <data name="Sync.Note.MinimumItemLevelNotComparedWithTarget" xml:space="preserve"><value>この入場方法で Lv90・IL635 になることは確認済みです(武器の魔法基本性能 126)。攻略先の中の能力値との直接の照合はしていません。</value></data>
+  <data name="Sim.NameLevel" xml:space="preserve"><value>{0} Lv{1}</value></data>
+  <data name="Sim.NameItemLevel" xml:space="preserve"><value>IL{0}</value></data>
+  <data name="Sim.NameSeparator" xml:space="preserve"><value>・</value></data>
+  <data name="Sim.NameNumber" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="Sim.Field.Name" xml:space="preserve"><value>名前</value></data>
+  <data name="Sim.Field.CapSource" xml:space="preserve"><value>上限の根拠</value></data>
+  <data name="Sim.Field.DutyEntry" xml:space="preserve"><value>入場の設定</value></data>
+  <data name="Sim.DutyEntryNone" xml:space="preserve"><value>記録なし(読めなかったか、コンテンツの外)</value></data>
+  <data name="Sim.CapSource.None" xml:space="preserve"><value>IL の上限なし</value></data>
+  <data name="Sim.CapSource.LevelSync" xml:space="preserve"><value>レベルシンクの上限</value></data>
+  <data name="Sim.CapSource.ContentSync" xml:space="preserve"><value>コンテンツ固有の上限</value></data>
+  <data name="Sim.CapSource.MinimumItemLevel" xml:space="preserve"><value>下限アイテムレベルでの参加(参加下限 IL)</value></data>
+  <data name="Sim.CapSource.MinimumItemLevelUnknown" xml:space="preserve"><value>未確認(下限アイテムレベルの設定を読めなかった)</value></data>
+  <data name="Sim.CapSource.NotRecorded" xml:space="preserve"><value>記録なし(この項目を追加する前に保存)</value></data>
+  <data name="Sim.MinimumItemLevelNotChecked" xml:space="preserve"><value>このプロファイルは、下限アイテムレベルの設定を判定する前に保存しました。下限の設定で入っていた場合、武器の基本性能が実際より高く保存されています(保存した値は変えていません)。IL のシンクを未検証として計算します。必要なら、取り直してください。</value></data>
+  <data name="Sim.MinimumItemLevelUnknown" xml:space="preserve"><value>下限アイテムレベルの設定を読めず、実効の IL の上限を確定できませんでした。武器の基本性能は、下限の設定なしの場合の上限で計算しています(未確認)。</value></data>
+  <data name="Sim.CapSource.MinimumItemLevelWithContentSync" xml:space="preserve"><value>未確認(コンテンツ固有の上限と下限アイテムレベルの両方がある。参加下限 IL で計算)</value></data>
+  <data name="Sim.CapSource.MinimumItemLevelUnknownWithContentSync" xml:space="preserve"><value>未確認(コンテンツ固有の上限と下限アイテムレベルの両方があり、入場の設定を読めなかった。コンテンツの上限で計算)</value></data>
+  <data name="Sim.SummaryLevelSyncCapUnknown" xml:space="preserve"><value>レベルシンク・IL上限 未確定</value></data>
+  <data name="Sim.SummaryItemLevelCapUnknown" xml:space="preserve"><value>IL上限 未確定</value></data>
+  <data name="Sim.SummaryItemLevelCapNotRecorded" xml:space="preserve"><value>IL上限 記録なし</value></data>
+  <data name="Sim.SummaryUncertain" xml:space="preserve"><value>{0}(未確定)</value></data>
+  <data name="Sim.ItemLevelValue" xml:space="preserve"><value>IL{0}</value></data>
+  <data name="Sim.ItemLevelCapNotRecorded" xml:space="preserve"><value>記録なし(この版より前の保存では、武器が下がらないとき上限を保存していなかった)</value></data>
+  <data name="Sim.ItemLevelCapUnknown" xml:space="preserve"><value>未確定(上限が働くかどうかも確定できない)</value></data>
+  <data name="Sim.WeaponItemLevelValue" xml:space="preserve"><value>IL{0}(装備レベル {1})</value></data>
+  <data name="Sim.NoValue" xml:space="preserve"><value>—</value></data>
+  <data name="Sim.WeaponSyncValue" xml:space="preserve"><value>{0}({1})</value></data>
+  <data name="Sim.WeaponReduced" xml:space="preserve"><value>上限で下げた</value></data>
+  <data name="Sim.WeaponNotReduced" xml:space="preserve"><value>下げていない</value></data>
+  <data name="Sim.WeaponSyncUncertain" xml:space="preserve"><value>不確か</value></data>
+  <data name="Sim.WeaponSyncCertain" xml:space="preserve"><value>確定</value></data>
+  <data name="Sim.Field.ItemLevelCap" xml:space="preserve"><value>コンテンツの実効 IL 上限</value></data>
+  <data name="Sim.Field.CapCertainty" xml:space="preserve"><value>上限の確かさ</value></data>
+  <data name="Sim.Field.WeaponItemLevel" xml:space="preserve"><value>武器の IL</value></data>
+  <data name="Sim.Field.WeaponSync" xml:space="preserve"><value>基本性能の補正</value></data>
+  <data name="Sim.CapCertainty.Certain" xml:space="preserve"><value>確定</value></data>
+  <data name="Sim.CapCertainty.Uncertain" xml:space="preserve"><value>未確定</value></data>
+  <data name="Sim.CapCertainty.NotRecorded" xml:space="preserve"><value>未記録(この項目を追加する前に保存)</value></data>
+  <data name="Sim.CompareWith" xml:space="preserve"><value>比較する(B)</value></data>
+  <data name="Sim.CompareNone" xml:space="preserve"><value>比較しない</value></data>
+  <data name="Sim.CompareHelp" xml:space="preserve"><value>同じジョブ・同じ実効レベルのプロファイルを、選んでいるプロファイル(A)と並べて比べます。元のプロファイルは変えません。</value></data>
+  <data name="Sim.CompareConditionsSame" xml:space="preserve"><value>記録されている範囲では、装備以外の条件(食事、薬、シンク、IL の上限、場所、入場の設定、ロールボーナス、状態、種族、版)に違いはありません。記録していない条件は比べていません。差が装備だけによると確かめたわけではありません。</value></data>
+  <data name="Sim.CompareConditionsDiffer" xml:space="preserve"><value>A と B で条件が違います({0})。差は装備だけによるものとは限りません。</value></data>
+  <data name="Sim.CompareAttributes" xml:space="preserve"><value>能力値の比較(計算に使う値)</value></data>
+  <data name="Sim.CompareResults" xml:space="preserve"><value>回復量の比較</value></data>
+  <data name="Sim.CompareBasis" xml:space="preserve"><value>差は、通常時(クリティカルなし)の推定回復量・推定バリア量の中心値(最小と最大の中間)の B − A です。期待値や実測の平均ではありません。変化率は A を基準にし、A が 0 か計算できないときは出しません。</value></data>
+  <data name="Sim.CompareProvisional" xml:space="preserve"><value>{0} はロールボーナスを変えた暫定値で計算しています。</value></data>
+  <data name="Sim.CompareBonusNotApplied" xml:space="preserve"><value>{0} は選んだロールボーナスを反映できず、原本で計算しています。</value></data>
+  <data name="Sim.CompareLegend" xml:space="preserve"><value>行をクリックすると、A・B の範囲と、未検証の条件、推定できない理由を開きます。種類を書いていない値は直接回復です。「*」は未検証の条件あり。</value></data>
+  <data name="Sim.CompareBaseA" xml:space="preserve"><value>基準 A</value></data>
+  <data name="Sim.CompareTargetB" xml:space="preserve"><value>比較 B</value></data>
+  <data name="Sim.CompareAttribute" xml:space="preserve"><value>能力値</value></data>
+  <data name="Sim.CompareDifference" xml:space="preserve"><value>差</value></data>
+  <data name="Sim.CompareRatio" xml:space="preserve"><value>変化率</value></data>
+  <data name="Sim.CompareNoValue" xml:space="preserve"><value>なし</value></data>
+  <data name="Sim.CompareNotComputableShort" xml:space="preserve"><value>計算不能</value></data>
+  <data name="Sim.CompareKindWithNotes" xml:space="preserve"><value>{0}({1})</value></data>
+  <data name="Sim.CompareDetailLine" xml:space="preserve"><value>{0}: A {1} / B {2}</value></data>
+  <data name="Sim.CompareSide" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="Sim.CompareUnverified" xml:space="preserve"><value>未検証の条件: {0}</value></data>
+  <data name="Sim.CompareIncompatible.Comparable" xml:space="preserve"><value>比較できます</value></data>
+  <data name="Sim.CompareIncompatible.DifferentJob" xml:space="preserve"><value>ジョブが違うので比較できません(第一段階は同じジョブ・同じ実効レベルだけ)。</value></data>
+  <data name="Sim.CompareIncompatible.DifferentLevel" xml:space="preserve"><value>実効レベルが違うので比較できません(第一段階は同じジョブ・同じ実効レベルだけ)。</value></data>
+  <data name="Sim.CompareDiff.Food" xml:space="preserve"><value>食事の有無</value></data>
+  <data name="Sim.CompareDiff.LevelSync" xml:space="preserve"><value>レベルシンク</value></data>
+  <data name="Sim.CompareDiff.ItemLevelCap" xml:space="preserve"><value>IL の上限</value></data>
+  <data name="Sim.CompareDiff.ItemLevelCapBasis" xml:space="preserve"><value>IL の上限の根拠・確かさ</value></data>
+  <data name="Sim.CompareDiff.Content" xml:space="preserve"><value>場所</value></data>
+  <data name="Sim.CompareDiff.RoleBonus" xml:space="preserve"><value>ロールボーナス</value></data>
+  <data name="Sim.CompareDiff.Statuses" xml:space="preserve"><value>状態</value></data>
+  <data name="Sim.CompareDiff.Tribe" xml:space="preserve"><value>種族</value></data>
+  <data name="Sim.CompareDiff.GameVersion" xml:space="preserve"><value>ゲームの版</value></data>
+  <data name="Sim.CompareStatusShort.Computed" xml:space="preserve"><value>—</value></data>
+  <data name="Sim.CompareStatusShort.BaseZero" xml:space="preserve"><value>基準 0</value></data>
+  <data name="Sim.CompareStatusShort.NotComputable" xml:space="preserve"><value>計算不能</value></data>
+  <data name="Sim.CompareStatusShort.Unmatched" xml:space="preserve"><value>対応なし</value></data>
+  <data name="Sim.CompareStatus.Computed" xml:space="preserve"><value>差と変化率を計算しました。</value></data>
+  <data name="Sim.CompareStatus.BaseZero" xml:space="preserve"><value>A の中心値が 0 なので、変化率は出しません。</value></data>
+  <data name="Sim.CompareStatus.NotComputable" xml:space="preserve"><value>A か B の推定ができないので、差と変化率は出しません。</value></data>
+  <data name="Sim.CompareStatus.Unmatched" xml:space="preserve"><value>片方にしかない値なので、比べません。</value></data>
+  <data name="Sim.CompareKind.Direct" xml:space="preserve"><value>直接回復</value></data>
+  <data name="Sim.CompareKind.SustainedPerTick" xml:space="preserve"><value>継続回復(1回)</value></data>
+  <data name="Sim.CompareKind.SustainedTotal" xml:space="preserve"><value>継続回復(合計)</value></data>
+  <data name="Sim.CompareKind.DirectAndSustainedTotal" xml:space="preserve"><value>直接と継続の合計</value></data>
+  <data name="Sim.CompareKind.PlacementAndSustainedTotal" xml:space="preserve"><value>設置時と継続の合計</value></data>
+  <data name="Sim.CompareKind.StackTriggered" xml:space="preserve"><value>被弾時の回復(1回)</value></data>
+  <data name="Sim.CompareKind.StackRemaining" xml:space="preserve"><value>残りスタックの回復(1つ)</value></data>
+  <data name="Sim.CompareKind.Potency" xml:space="preserve"><value>回復力</value></data>
+  <data name="Sim.CompareKind.Barrier" xml:space="preserve"><value>バリア</value></data>
+  <data name="Sim.CompareSameProfile" xml:space="preserve"><value>{0}(A と同じ)</value></data>
+  <data name="Sim.CompareConditionsSameProfile" xml:space="preserve"><value>A と同じプロファイルです。差は、A・B で別に選んだロールボーナスなどの計算条件だけによります。</value></data>
+  <data name="Sim.CompareConditionsUnrecorded" xml:space="preserve"><value>記録がないため比べていない条件: {0}(一致したとは扱いません)。</value></data>
+  <data name="Sim.CompareNotEstimable" xml:space="preserve"><value>推定不能</value></data>
+  <data name="Sim.CompareDiff.Medicine" xml:space="preserve"><value>薬の有無</value></data>
+  <data name="Sim.CompareDiff.FoodOrMedicine" xml:space="preserve"><value>食事・薬の有無</value></data>
+  <data name="Sim.CompareDiff.DutyEntry" xml:space="preserve"><value>入場の設定</value></data>
+  <data name="Sim.CompareUnrecorded.FoodKind" xml:space="preserve"><value>食事の種類</value></data>
+  <data name="Sim.CompareUnrecorded.MedicineKind" xml:space="preserve"><value>薬の種類</value></data>
+  <data name="Sim.CompareUnrecorded.FoodOrMedicineSplit" xml:space="preserve"><value>食事と薬の区別</value></data>
+  <data name="Sim.CompareUnrecorded.ItemLevelCapBasis" xml:space="preserve"><value>IL の上限の根拠・確かさ</value></data>
+  <data name="Sim.CompareUnrecorded.DutyEntry" xml:space="preserve"><value>入場の設定</value></data>
+  <data name="Sim.CompareUnrecorded.RoleBonus" xml:space="preserve"><value>キャプチャ時のロールボーナス</value></data>
+  <data name="Sim.CompareMainDifference" xml:space="preserve"><value>(A との差 {0})</value></data>
+  <data name="Share.Title" xml:space="preserve"><value>能力値プロファイルの共有</value></data>
+  <data name="Share.OpenHelp" xml:space="preserve"><value>プロファイルをクリップボードの JSON で書き出す、または他の人の共有を取り込みます</value></data>
+  <data name="Share.Filter" xml:space="preserve"><value>名前・ジョブ・コンテンツで絞り込み</value></data>
+  <data name="Share.SelectAll" xml:space="preserve"><value>すべて選択</value></data>
+  <data name="Share.SelectNone" xml:space="preserve"><value>選択を解除</value></data>
+  <data name="Share.SelectShown" xml:space="preserve"><value>表示中を選択</value></data>
+  <data name="Share.Shown" xml:space="preserve"><value>{0} / {1} 件を選択</value></data>
+  <data name="Share.NoProfiles" xml:space="preserve"><value>保存したプロファイルがありません。共有された JSON は「クリップボードから取り込む」で取り込めます。</value></data>
+  <data name="Share.ExportSharedNote" xml:space="preserve"><value>コピーで共有されるもの: 一覧の名前とキャプチャ日時、能力値の原本、武器、ジョブ・実効レベル・種族、シンクと入場の設定、食事・薬・状態、ロールボーナスとその根拠、ゲームとプラグインの版。キャラクター名・ID・ローカルのパス・ログ・プラグインの設定、派生値やシミュレーションの値、取り込みの表示は含みません。</value></data>
+  <data name="Share.ExportExcluded" xml:space="preserve"><value>この版が知らない項目は共有しません: {0}</value></data>
+  <data name="Share.ExportRejected" xml:space="preserve"><value>共有の形式の制限に合わないため書き出しません: {0}</value></data>
+  <data name="Share.CopiedCount" xml:space="preserve"><value>{0} 件をクリップボードにコピーしました。</value></data>
+  <data name="Share.Cancel" xml:space="preserve"><value>キャンセル</value></data>
+  <data name="Share.PasteHelp" xml:space="preserve"><value>共有された JSON をクリップボードにコピーしてから読み込みます。読み込んだだけでは保存しません。内容を確かめ、選んだものだけを取り込みます。</value></data>
+  <data name="Share.Paste" xml:space="preserve"><value>クリップボードから取り込む</value></data>
+  <data name="Share.ImportFailed" xml:space="preserve"><value>読み込めませんでした: {0}</value></data>
+  <data name="Share.ImportFailedAt" xml:space="preserve"><value>読み込めませんでした: {0}({1})</value></data>
+  <data name="Share.ImportList" xml:space="preserve"><value>取り込みの確認: {0} 件。名前をクリックすると内容と状態の説明を表示します。</value></data>
+  <data name="Share.ImportNote" xml:space="preserve"><value>取り込んだプロファイルは「取り込み」として記録します。中身は共有元のキャプチャで、確かさや未検証の条件は共有元のまま。ゲーム内で確かめたことにはなりません。既存のプロファイルは変えません。</value></data>
+  <data name="Share.DuplicateOfExisting" xml:space="preserve"><value>内容の重複の候補(既存: {0})</value></data>
+  <data name="Share.DuplicateInShare" xml:space="preserve"><value>内容の重複の候補(この共有の {0} 件目と同じ)</value></data>
+  <data name="Share.NameTaken" xml:space="preserve"><value>同じ名前の既存プロファイルあり(名前は変えず、取り込み番号で区別)</value></data>
+  <data name="Share.VersionDiffers" xml:space="preserve"><value>ゲームの版が今と違う</value></data>
+  <data name="Share.StateNew" xml:space="preserve"><value>新規</value></data>
+  <data name="Share.ImportSelected" xml:space="preserve"><value>選んだ {0} 件を取り込む</value></data>
+  <data name="Share.Imported" xml:space="preserve"><value>{0} 件を取り込みました。</value></data>
+  <data name="Share.ImportSaveFailed" xml:space="preserve"><value>保存できなかったため、取り込んでいません: {0}</value></data>
+  <data name="Share.CannotSave" xml:space="preserve"><value>プロファイルのファイルを読み込めなかったため、上書きを防ぐ目的で取り込みを止めています。</value></data>
+  <data name="Share.Details" xml:space="preserve"><value>クリックで内容を表示</value></data>
+  <data name="Share.ImportedNote" xml:space="preserve"><value>共有から取り込んだプロファイルです(中身は共有元のキャプチャ。この環境では確かめていません)。</value></data>
+  <data name="Share.ColumnName" xml:space="preserve"><value>名前</value></data>
+  <data name="Share.ColumnJob" xml:space="preserve"><value>ジョブ</value></data>
+  <data name="Share.ColumnCaptured" xml:space="preserve"><value>キャプチャ日時</value></data>
+  <data name="Share.ColumnState" xml:space="preserve"><value>状態</value></data>
+  <data name="Share.Field.Name" xml:space="preserve"><value>名前</value></data>
+  <data name="Share.Field.Job" xml:space="preserve"><value>ジョブ</value></data>
+  <data name="Share.Field.ItemLevelCap" xml:space="preserve"><value>IL の上限</value></data>
+  <data name="Share.Field.Content" xml:space="preserve"><value>コンテンツ</value></data>
+  <data name="Share.Field.MainStat" xml:space="preserve"><value>主要な能力値</value></data>
+  <data name="Share.Field.Weapon" xml:space="preserve"><value>武器</value></data>
+  <data name="Share.Field.Conditions" xml:space="preserve"><value>取得の条件</value></data>
+  <data name="Share.Field.Captured" xml:space="preserve"><value>キャプチャ日時</value></data>
+  <data name="Share.Field.GameVersion" xml:space="preserve"><value>ゲームの版</value></data>
+  <data name="Share.Field.Bonus" xml:space="preserve"><value>ロールボーナス</value></data>
+  <data name="Share.Error.Empty" xml:space="preserve"><value>クリップボードが空です</value></data>
+  <data name="Share.Error.TooLarge" xml:space="preserve"><value>大きすぎます</value></data>
+  <data name="Share.Error.NotJson" xml:space="preserve"><value>JSON として読めません</value></data>
+  <data name="Share.Error.WrongFormat" xml:space="preserve"><value>能力値プロファイルの共有ではありません</value></data>
+  <data name="Share.Error.MissingSchemaVersion" xml:space="preserve"><value>schemaVersion がありません</value></data>
+  <data name="Share.Error.UnsupportedSchemaVersion" xml:space="preserve"><value>この版では読めない schemaVersion です(新しい版の共有の可能性があります)</value></data>
+  <data name="Share.Error.MissingProfiles" xml:space="preserve"><value>profiles がありません</value></data>
+  <data name="Share.Error.NoProfiles" xml:space="preserve"><value>プロファイルが1件もありません</value></data>
+  <data name="Share.Error.TooManyProfiles" xml:space="preserve"><value>プロファイルが多すぎます(上限 500 件)</value></data>
+  <data name="Share.Error.UnknownProperty" xml:space="preserve"><value>この版が知らない項目があります</value></data>
+  <data name="Share.Error.DuplicateProperty" xml:space="preserve"><value>同じ項目が2回あります</value></data>
+  <data name="Share.Error.MissingProperty" xml:space="preserve"><value>必須の項目がありません</value></data>
+  <data name="Share.Error.InvalidType" xml:space="preserve"><value>値の型が違います</value></data>
+  <data name="Share.Error.InvalidValue" xml:space="preserve"><value>値が範囲外か不正です</value></data>
+  <data name="Sim.Field.Origin" xml:space="preserve"><value>出どころ</value></data>
+  <data name="Sim.OriginImported" xml:space="preserve"><value>共有から取り込み({0}、ActionLens {1})。中身は共有元のキャプチャ</value></data>
+  <data name="Sim.OriginCaptured" xml:space="preserve"><value>この環境でキャプチャ</value></data>
+  <data name="Sim.ImportedMarker" xml:space="preserve"><value>(取り込み)</value></data>
+  <data name="Sim.ImportedMarkerNumber" xml:space="preserve"><value>(取り込み {0})</value></data>
+  <data name="Share.Open" xml:space="preserve"><value>共有</value></data>
+  <data name="Share.CopySelected" xml:space="preserve"><value>選んだ {0} 件をコピー</value></data>
+  <data name="Share.StateExcluded" xml:space="preserve"><value>項目を除外</value></data>
+  <data name="Share.StateRejected" xml:space="preserve"><value>コピー不可</value></data>
+  <data name="Share.ShortDuplicate" xml:space="preserve"><value>重複(既存)</value></data>
+  <data name="Share.ShortDuplicateInShare" xml:space="preserve"><value>重複(共有内)</value></data>
+  <data name="Share.ShortNameTaken" xml:space="preserve"><value>同名あり</value></data>
+  <data name="Share.ShortVersionDiffers" xml:space="preserve"><value>版違い</value></data>
+  <data name="Share.Field.State" xml:space="preserve"><value>状態</value></data>
+  <data name="Share.ColumnCheck" xml:space="preserve"><value>確認</value></data>
+  <data name="Share.Error.InvalidUnicode" xml:space="preserve"><value>不正な文字(対になっていないサロゲート)があります</value></data>
+  <data name="Share.ExportTooLarge" xml:space="preserve"><value>共有の上限(2 MiB)に収まらないため、一覧の後ろの {0} 件はコピーしていません。残りは分けてコピーしてください。</value></data>
+  <data name="Share.CopyFailed" xml:space="preserve"><value>共有の JSON が検査に合格しなかったため、コピーしていません: {0}</value></data>
+  <data name="Sim.MissingAttributes" xml:space="preserve"><value>推定に必要な能力値がプロファイルにないため、回復量を推定できません(不明な値を 0 とみなした結果は出しません): {0}</value></data>
+  <data name="Hp.Unsupported.MainStatTooLow" xml:space="preserve"><value>主能力値が低すぎて計算式の範囲外</value></data>
+  <data name="Manage.Title" xml:space="preserve"><value>能力値プロファイルの管理</value></data>
+  <data name="Manage.CannotSave" xml:space="preserve"><value>プロファイルのファイルを読み込めなかったため、上書きを防ぐ目的で名前の変更と削除を止めています。</value></data>
+  <data name="Manage.NoProfiles" xml:space="preserve"><value>保存したプロファイルがありません。</value></data>
+  <data name="Manage.Filter" xml:space="preserve"><value>名前・ジョブ・コンテンツで絞り込み</value></data>
+  <data name="Manage.SelectShown" xml:space="preserve"><value>表示中を選択</value></data>
+  <data name="Manage.SelectNone" xml:space="preserve"><value>選択を解除</value></data>
+  <data name="Manage.Selected" xml:space="preserve"><value>{0} 件を選択中</value></data>
+  <data name="Manage.SelectedHidden" xml:space="preserve"><value>{0} 件を選択中(うち {1} 件は検索で非表示)</value></data>
+  <data name="Manage.ColumnItemLevelCap" xml:space="preserve"><value>IL の上限</value></data>
+  <data name="Manage.ColumnContent" xml:space="preserve"><value>コンテンツ</value></data>
+  <data name="Manage.ColumnOrigin" xml:space="preserve"><value>出どころ</value></data>
+  <data name="Manage.NameChangedFrom" xml:space="preserve"><value>変更前: {0}</value></data>
+  <data name="Manage.NameError.Empty" xml:space="preserve"><value>名前が空です</value></data>
+  <data name="Manage.NameError.TooLong" xml:space="preserve"><value>名前が長すぎます(128 文字まで)</value></data>
+  <data name="Manage.NameError.InvalidCharacter" xml:space="preserve"><value>名前に使えない文字(改行などの制御文字、不正な文字)があります</value></data>
+  <data name="Manage.BulkTitle" xml:space="preserve"><value>選択した {0} 件の名前を一括変更</value></data>
+  <data name="Manage.BulkFind" xml:space="preserve"><value>置換する文字列</value></data>
+  <data name="Manage.BulkReplace" xml:space="preserve"><value>置換後の文字列</value></data>
+  <data name="Manage.BulkPrefix" xml:space="preserve"><value>接頭辞</value></data>
+  <data name="Manage.BulkSuffix" xml:space="preserve"><value>接尾辞</value></data>
+  <data name="Manage.BulkNoSelection" xml:space="preserve"><value>一覧で名前を変えるプロファイルを選んでください。</value></data>
+  <data name="Manage.BulkNoChange" xml:space="preserve"><value>この条件では、選んだプロファイルの名前は変わりません。</value></data>
+  <data name="Manage.BulkPreview" xml:space="preserve"><value>{0} 件の名前が次のように変わります(まだ保存しません):</value></data>
+  <data name="Manage.BulkApply" xml:space="preserve"><value>一覧に反映</value></data>
+  <data name="Manage.BulkApplied" xml:space="preserve"><value>{0} 件の変更を一覧に反映しました。「名前の変更を保存」で保存します。</value></data>
+  <data name="Manage.Before" xml:space="preserve"><value>変更前</value></data>
+  <data name="Manage.After" xml:space="preserve"><value>変更後</value></data>
+  <data name="Manage.SaveNames" xml:space="preserve"><value>名前の変更を保存({0} 件)…</value></data>
+  <data name="Manage.InvalidNames" xml:space="preserve"><value>使えない名前が {0} 件あります</value></data>
+  <data name="Manage.DiscardEdits" xml:space="preserve"><value>編集を破棄</value></data>
+  <data name="Manage.DeleteSelected" xml:space="preserve"><value>選択した {0} 件を削除…</value></data>
+  <data name="Manage.RenameConfirm" xml:space="preserve"><value>次の {0} 件の名前を変更して保存します。</value></data>
+  <data name="Manage.Save" xml:space="preserve"><value>保存</value></data>
+  <data name="Manage.Renamed" xml:space="preserve"><value>{0} 件の名前を保存しました。</value></data>
+  <data name="Manage.SaveFailed" xml:space="preserve"><value>保存できなかったため、変更していません: {0}</value></data>
+  <data name="Manage.DeleteConfirm" xml:space="preserve"><value>次の {0} 件のプロファイルを削除します。元に戻せません。</value></data>
+  <data name="Manage.HiddenByFilter" xml:space="preserve"><value>検索で非表示</value></data>
+  <data name="Manage.SelectedAsA" xml:space="preserve"><value>シミュレーターで A に選択中(選択を解除します)</value></data>
+  <data name="Manage.SelectedAsB" xml:space="preserve"><value>シミュレーターで B(比較)に選択中(選択を解除します)</value></data>
+  <data name="Manage.DeleteYes" xml:space="preserve"><value>削除する</value></data>
+  <data name="Manage.Deleted" xml:space="preserve"><value>{0} 件を削除しました。</value></data>
+  <data name="Perf.Note.ReassembleDirectOnly" xml:space="preserve"><value>整備は直接攻撃だけに効き、継続ダメージには効かない(推定)。ドリルに使うと、範囲が上回る対象数は増える</value></data>
+  <data name="Perf.Practical.Suffix.RecastReduction" xml:space="preserve"><value>(範囲はすべての敵に命中、リキャスト短縮分を活用時)</value></data>
+  <data name="Perf.Practical.Suffix.DamageOverTime" xml:space="preserve"><value>(範囲はすべての敵に命中、継続ダメージ{0}回がすべて入る場合〔回数は{1}〕)</value></data>
+  <data name="Perf.Practical.Scenario.RecastFullUse" xml:space="preserve"><value>短縮分をすべて活用し、追加の技も全対象に命中</value></data>
+  <data name="Perf.Practical.Scenario.RecastSingleHit" xml:space="preserve"><value>追加の技が1体だけに命中なら</value></data>
+  <data name="Perf.Practical.Scenario.RecastNoUse" xml:space="preserve"><value>短縮分を活用しないなら</value></data>
+  <data name="Perf.Practical.Scenario.FullDuration" xml:space="preserve"><value>継続ダメージがすべて入る</value></data>
+  <data name="Perf.Practical.Reason.DescriptionMismatch" xml:space="preserve"><value>説明文のリキャスト短縮の記載が、比べるアクションと合わない</value></data>
+  <data name="Perf.Practical.Reason.ReducedActionUnavailable" xml:space="preserve"><value>リキャストが短くなるアクションを、このレベルで使えないか、威力を決められない</value></data>
+  <data name="Perf.Practical.Reason.StateBonusNotFound" xml:space="preserve"><value>状態による威力の上昇を、説明文から読めない</value></data>
+  <data name="Perf.Practical.Reason.NoSustainedEffect" xml:space="preserve"><value>継続ダメージが見つからないか、1つに決まらない</value></data>
+  <data name="Perf.Practical.Reason.UnsupportedSustained" xml:space="preserve"><value>継続ダメージの発生回数が分からないか、ほかの効果で値が変わる</value></data>
+  <data name="Perf.Practical.Reason.BaselineHasDamageOverTime" xml:space="preserve"><value>単体の側にも継続ダメージがある</value></data>
+  <data name="Perf.Practical.Reason.SustainedUnavailable" xml:space="preserve"><value>継続効果の計算を使えない</value></data>
+  <data name="Perf.Practical.Ticks" xml:space="preserve"><value>継続ダメージが途中までの場合、上回るのに必要な回数:</value></data>
+  <data name="Perf.Practical.TickItem" xml:space="preserve"><value>{0}回以上</value></data>
+  <data name="Perf.Practical.TickNever" xml:space="preserve"><value>{0}回でも上回らない</value></data>
+  <data name="Perf.Practical.StateBonus" xml:space="preserve"><value>{0}の単体ウェポンスキル威力+{1}</value></data>
+  <data name="Perf.Practical.Reduction" xml:space="preserve"><value>{0}のリキャスト{1}秒短縮</value></data>
+  <data name="Perf.Practical.Targets.One" xml:space="preserve"><value>{0}体</value></data>
+  <data name="Perf.Practical.Targets.Span" xml:space="preserve"><value>{0}〜{1}体</value></data>
+  <data name="Perf.Practical.Targets.From" xml:space="preserve"><value>{0}体以上</value></data>
+  <data name="Perf.Practical.DevScenario" xml:space="preserve"><value>実戦向け({0}、{1}): 基準側 {2}、比べる側 {3}、差が0になる対象数 {4}</value></data>
+  <data name="Perf.Practical.DevUtilization" xml:space="preserve"><value>リキャスト短縮の活用率ごとの逆転: {0}</value></data>
+  <data name="Perf.Practical.DevRate" xml:space="preserve"><value>{0}% {1}</value></data>
+  <data name="Perf.Practical.DevReduced" xml:space="preserve"><value>短縮される技: {0} 威力{1}、リキャスト{2}秒、1回あたり{3}秒短縮 → 使用回数 +{4}回、1回の威力 {5}</value></data>
+  <data name="Perf.Practical.DevTicks" xml:space="preserve"><value>必要回数(対象数:回数、-は上回らない、=は同値になる回数): {0}。回数の出典: {1}</value></data>
+  <data name="Perf.Practical.DevDirectOnly" xml:space="preserve"><value>継続ダメージなしで上回る対象数: {0}</value></data>
+  <data name="Perf.Practical.ReductionEach" xml:space="preserve"><value>{0}のリキャスト各{1}秒短縮</value></data>
+  <data name="Perf.Practical.FirstTicks" xml:space="preserve"><value>{0}体では、継続ダメージが{1}回以上入れば逆転(対象が多いほど少ない回数で逆転)</value></data>
+  <data name="Perf.Practical.Wins" xml:space="preserve"><value>{0}が上回る</value></data>
+  <data name="Perf.Practical.WinsFrom" xml:space="preserve"><value>{0}で上回る</value></data>
+  <data name="Perf.Practical.Never" xml:space="preserve"><value>上回らない</value></data>
+  <data name="Perf.Practical.Premise" xml:space="preserve"><value>前提</value></data>
+  <data name="Perf.Practical.Premise.RecastReduction" xml:space="preserve"><value>追加の技({0})も全対象に命中し、リキャスト短縮分をすべて活用</value></data>
+  <data name="Perf.Practical.Premise.DamageOverTime" xml:space="preserve"><value>{0}の継続ダメージ(1回{1})が{2}回すべて入る〔回数は{3}〕</value></data>
+  <data name="Perf.Practical.Effects" xml:space="preserve"><value>含めた効果</value></data>
+  <data name="Perf.Practical.TickNone" xml:space="preserve"><value>不要(直接威力だけで上回る)</value></data>
+  <data name="Perf.Combo.Effect.requiescat" xml:space="preserve"><value>レクイエスカット</value></data>
+  <data name="Perf.Practical.Heading.RecastReduction" xml:space="preserve"><value>実戦向けの比較(範囲はすべての敵に命中)</value></data>
+  <data name="Perf.Practical.Heading.DamageOverTime" xml:space="preserve"><value>実戦向けの比較(範囲はすべての敵に命中)</value></data>
+  <data name="Perf.Practical.Heading.StateVariants" xml:space="preserve"><value>効果中の比較(範囲はすべての敵に命中)</value></data>
+  <data name="Perf.Practical.DirectHeading.RecastReduction" xml:space="preserve"><value>直接威力だけの比較(追加の効果を含まない。範囲技はN体すべて、単体技は1体に命中する場合)</value></data>
+  <data name="Perf.Practical.DirectHeading.DamageOverTime" xml:space="preserve"><value>直接威力だけの比較(追加の効果を含まない。範囲技はN体すべて、単体技は1体に命中する場合)</value></data>
+  <data name="Perf.Practical.DirectHeading.StateVariants" xml:space="preserve"><value>効果なしの比較(範囲技はN体すべて、単体技は1体に命中する場合)</value></data>
+  <data name="Perf.Practical.DirectReverses.RecastReduction" xml:space="preserve"><value>直接威力で逆転する対象数</value></data>
+  <data name="Perf.Practical.DirectReverses.DamageOverTime" xml:space="preserve"><value>直接威力で逆転する対象数</value></data>
+  <data name="Perf.Practical.DirectReverses.StateVariants" xml:space="preserve"><value>効果なしで逆転する対象数</value></data>
+  <data name="Perf.Practical.StatePrefix" xml:space="preserve"><value>{0}の効果中</value></data>
+  <data name="Perf.Practical.StateRow" xml:space="preserve"><value>{0}({1} {2}、{3} {4})</value></data>
+  <data name="Perf.Practical.EqualAt" xml:space="preserve"><value>{0}体で同威力</value></data>
+  <data name="Perf.Practical.AreaWinsFrom" xml:space="preserve"><value>{0}で{1}が上回る</value></data>
+  <data name="Perf.Practical.AreaNever" xml:space="preserve"><value>{0}は上回らない</value></data>
+  <data name="Perf.Practical.DirectOnly" xml:space="preserve"><value>(直接威力のみ)</value></data>
+  <data name="Perf.Practical.Scenario.StateActive" xml:space="preserve"><value>効果中</value></data>
+  <data name="Perf.Practical.Reason.StateNotFound" xml:space="preserve"><value>効果中の威力が、このレベルの説明文にない</value></data>
+  <data name="Perf.Combo.SummaryGauge" xml:space="preserve"><value>{0}：{1}（{3}{4}を消費技で使う場合の平均威力/GCD{2}）</value></data>
+  <data name="Perf.Combo.DirectOnly" xml:space="preserve"><value>、直接威力のみ</value></data>
+  <data name="Perf.Combo.GaugeHeading" xml:space="preserve"><value>{0}（{1}を消費技で使う場合）：{2}</value></data>
+  <data name="Perf.Combo.GaugePremiseLabel" xml:space="preserve"><value>前提</value></data>
+  <data name="Perf.Combo.GaugePremise" xml:space="preserve"><value>コンボで得た{0}を{1}で使い切る（消費技のGCDも数える）</value></data>
+  <data name="Perf.Combo.GaugeCycle" xml:space="preserve"><value>コンボ{0}回＋消費技{1}回＝{2}GCD</value></data>
+  <data name="Perf.Combo.GaugeCycleNone" xml:space="preserve"><value>コンボのみ{0}GCD（ゲージを得ない）</value></data>
+  <data name="Perf.Combo.GaugeSpenderLabel" xml:space="preserve"><value>消費技</value></data>
+  <data name="Perf.Combo.GaugeSpenderRange" xml:space="preserve"><value>{0} {1}</value></data>
+  <data name="Perf.Combo.GaugeFollowUpLabel" xml:space="preserve"><value>派生</value></data>
+  <data name="Perf.Combo.GaugeFollowUp" xml:space="preserve"><value>{0}の後に{1}</value></data>
+  <data name="Perf.Combo.GaugeNote" xml:space="preserve"><value>ゲージをすべて消費技で使う場合の条件付きの比較で、最適なスキル回しではない。</value></data>
+  <data name="Perf.Combo.DirectHeading" xml:space="preserve"><value>{0}（ゲージの消費を含まない直接威力）：{1}</value></data>
+  <data name="Perf.Combo.GaugeUnavailable" xml:space="preserve"><value>ゲージを含めた比較は計算できない（{0}）</value></data>
+  <data name="Perf.Combo.GaugeDev" xml:space="preserve"><value>ゲージ込み（{0}）: 獲得 単体{1}/範囲{2}、消費{3}、1周 単体はコンボ{4}回＋消費技{5}回、範囲はコンボ{6}回＋消費技{7}回</value></data>
+  <data name="Perf.Combo.GaugeDevSpender" xml:space="preserve"><value>{0} {1}（消費{2}）</value></data>
+  <data name="Perf.Combo.GaugeDevFollowUp" xml:space="preserve"><value>＋{0} {1}</value></data>
+  <data name="Perf.Combo.GaugeDevRows" xml:space="preserve"><value>ゲージ込みの平均威力/GCD（範囲対単体）: {0} → {1}</value></data>
+  <data name="Perf.Combo.GaugeDevExcluded" xml:space="preserve"><value>ゲージ込みの計算に含めない技: {0}</value></data>
+  <data name="Perf.Combo.GaugeDevExcludedItem" xml:space="preserve"><value>{0}（{1}）</value></data>
+  <data name="Perf.Combo.GaugeReason.NoGain" xml:space="preserve"><value>このレベルではコンボでゲージを得ない</value></data>
+  <data name="Perf.Combo.GaugeReason.GainUnknown" xml:space="preserve"><value>得られる量が説明文にない</value></data>
+  <data name="Perf.Combo.GaugeReason.NoSpender" xml:space="preserve"><value>使える消費技がない</value></data>
+  <data name="Perf.Combo.GaugeReason.CostsDiffer" xml:space="preserve"><value>消費技どうしの消費量が違う</value></data>
+  <data name="Perf.Combo.GaugeReason.ResourceUnknown" xml:space="preserve"><value>リソースのデータがない</value></data>
+  <data name="Perf.Combo.GaugeReason.PaceDiffers" xml:space="preserve"><value>単体と範囲でGCDの間隔が違う</value></data>
+  <data name="Perf.Combo.GaugeExclusion.OwnRecast" xml:space="preserve"><value>固有のリキャストがある</value></data>
+  <data name="Perf.Combo.GaugeExclusion.NotGlobalCooldown" xml:space="preserve"><value>GCDを消費しない</value></data>
+  <data name="Perf.Combo.GaugeExclusion.Unresolved" xml:space="preserve"><value>威力か消費量を説明文から決められない</value></data>
+  <data name="Perf.Combo.GaugeExclusion.FollowUpRecast" xml:space="preserve"><value>リキャストがGCDより長いか、GCDを消費する</value></data>
+  <data name="Perf.Combo.GaugeExclusion.DifferentGcd" xml:space="preserve"><value>GCDの間隔がコンボと違う</value></data>
+  <data name="Perf.Practical.StateOr" xml:space="preserve"><value>または</value></data>
+  <data name="Perf.Combo.TargetsFrom" xml:space="preserve"><value>{0}体以上</value></data>
+  <data name="Perf.Combo.TargetsOne" xml:space="preserve"><value>{0}体</value></data>
+  <data name="Perf.Combo.TargetsSpan" xml:space="preserve"><value>{0}〜{1}体</value></data>
+  <data name="Perf.Practical.Reason.StateIncomplete" xml:space="preserve"><value>効果中の威力が片側の説明文にしかない</value></data>
+  <data name="Perf.Practical.Reason.NotApplicableAtLevel" xml:space="preserve"><value>このレベルでは前提の効果がない</value></data>
+  <data name="Perf.Combo.GaugeReason.Unresolved" xml:space="preserve"><value>消費技か派生の一部をデータから解析できない</value></data>
+  <data name="Perf.Note.SuitonShadowWalker" xml:space="preserve"><value>単体の側は、ほかのアビリティの使用条件になる効果も付与する。威力だけの比較は、最適な使い方を示さない</value></data>
+  <data name="Perf.Practical.Suffix.FollowUpGcd" xml:space="preserve"><value>(範囲はすべての敵に命中、{0}を含めて同じGCD数で比較)</value></data>
+  <data name="Perf.Practical.Suffix.DamageOverTimeEstimated" xml:space="preserve"><value>(範囲はすべての敵に命中、継続ダメージ{0}回がすべて入る場合〔回数は資料と推定で{0}〜{1}回、少ないほう〕)</value></data>
+  <data name="Perf.Practical.Heading.FollowUpGcd" xml:space="preserve"><value>実戦向けの比較(範囲はすべての敵に命中、同じGCD数)</value></data>
+  <data name="Perf.Practical.DirectHeading.FollowUpGcd" xml:space="preserve"><value>直接威力だけの比較(派生技を含まない。範囲技はN体すべて、単体技は1体に命中する場合)</value></data>
+  <data name="Perf.Practical.DirectReverses.FollowUpGcd" xml:space="preserve"><value>直接威力で逆転する対象数</value></data>
+  <data name="Perf.Practical.Scenario.FollowUpUsed" xml:space="preserve"><value>派生技を1回使い、もう一方はそのGCDで基本コンボ</value></data>
+  <data name="Perf.Practical.Scenario.FollowUpWithExtra" xml:space="preserve"><value>{1}の効果中で{0}も発生し、全対象に命中するなら</value></data>
+  <data name="Perf.Practical.Reason.FollowUpUnavailable" xml:space="preserve"><value>派生技をこのレベルで使えないか、威力・GCD・付与する側を決められない</value></data>
+  <data name="Perf.Practical.Reason.FillerUnavailable" xml:space="preserve"><value>代わりに使う基本コンボを計算できない</value></data>
+  <data name="Perf.Practical.Reason.FillerChangesConclusion" xml:space="preserve"><value>対象数によって代わりの攻撃が変わり、結論を1つに決められない</value></data>
+  <data name="Perf.Practical.Reason.ExtraUnresolved" xml:space="preserve"><value>条件付きの追加攻撃の威力か、発生する技を説明文から決められない</value></data>
+  <data name="Perf.Practical.Premise.FollowUpGcd" xml:space="preserve"><value>{0}の側は{1}(威力{2})を1回使い、{3}の側はそのGCDで基本コンボ(1GCDあたり平均{4})を使う</value></data>
+  <data name="Perf.Practical.FollowUpNote" xml:space="preserve"><value>派生技は1回だけ数える(同じ状態で使える技は合わせて1回)。忍気などのゲージ、バフ、ほかの状態は含めない</value></data>
+  <data name="Perf.Practical.Premise.DamageOverTimeEstimated" xml:space="preserve"><value>{0}の継続ダメージ(1回{1})が{2}回すべて入る(資料では{3}回、継続時間からの推定では{4}回。どちらも未実測なので少ないほう)</value></data>
+  <data name="Perf.Practical.UpperTicks" xml:space="preserve"><value>{0}回すべて入るなら</value></data>
+  <data name="Perf.Practical.ExtraEnabled" xml:space="preserve"><value>{0}の効果中にほかの技で発生すると、1回ごとに範囲の側に{1}を加える(回数は固定しないので結論には含めない)</value></data>
+  <data name="Perf.Practical.DevFollowUp" xml:space="preserve"><value>派生技: {0} 威力{1}、代わりの攻撃({2}): 単体 {3}/GCD、範囲 {4}/GCD</value></data>
+  <data name="Perf.Practical.DevExtra" xml:space="preserve"><value>条件付きの追加攻撃: {0} {1}({2}の効果中、発生: {3})</value></data>
+  <data name="Perf.Practical.TickUpper" xml:space="preserve"><value>{0}回以上(少ないほうの{1}回では上回らない)</value></data>
+  <data name="Perf.Practical.Targets.Single" xml:space="preserve"><value>1体</value></data>
+  <data name="Perf.Combo.GaugePremiseAbility" xml:space="preserve"><value>コンボで得た{0}を{1}で使い切る（消費技はアビリティなので、GCDの合間に使いGCDは増やさない）</value></data>
+  <data name="Perf.Combo.GaugeCycleAbility" xml:space="preserve"><value>コンボ{0}回＝{2}GCD（合間に消費技{1}回）</value></data>
+  <data name="Perf.Combo.GaugeExclusion.GlobalCooldown" xml:space="preserve"><value>GCDを消費する（アビリティの消費技ではない）</value></data>
+  <data name="Perf.NearTie" xml:space="preserve"><value>（{0}では僅差）</value></data>
+  <data name="Perf.NearTie.Targets" xml:space="preserve"><value>{0}体</value></data>
+  <data name="Perf.NearTie.Target" xml:space="preserve"><value>1体</value></data>
+  <data name="Perf.NearTie.List" xml:space="preserve"><value>・</value></data>
+  <data name="Perf.Combo.SummaryGaugeConditions" xml:space="preserve"><value>{0}（{1}{2}を消費技で使う場合の平均威力/GCD）：</value></data>
+  <data name="Perf.Combo.ExtraActive" xml:space="preserve"><value>{0}の効果中</value></data>
+  <data name="Perf.Combo.ExtraInactive" xml:space="preserve"><value>{0}の効果なし</value></data>
+  <data name="Perf.Combo.ExtraSame" xml:space="preserve"><value>・{0}の効果中も同じ</value></data>
+  <data name="Perf.Combo.ExtraUnavailableShort" xml:space="preserve"><value>・{0}の効果中は計算できない</value></data>
+  <data name="Perf.Combo.GaugeExtraConclusion" xml:space="preserve"><value>{0}の効果中は{1}</value></data>
+  <data name="Perf.Combo.GaugeExtraPremise" xml:space="preserve"><value>{0}（威力{1}）が範囲コンボ1回に{2}回、単体コンボ1回に{3}回発生し、範囲内のすべての敵に命中する場合</value></data>
+  <data name="Perf.Combo.GaugeExtraNote" xml:space="preserve"><value>{0}自体の継続ダメージは、どちらのコンボを選んでも同じなので含めない。敵が{0}の範囲から離れると、「{0}の効果なし」の結果になる。</value></data>
+  <data name="Perf.Combo.GaugeExtraUnavailable" xml:space="preserve"><value>{0}の効果中の比較は計算できない（追加攻撃の威力か範囲を読めない）</value></data>
+  <data name="Perf.Combo.GaugeDevExtra" xml:space="preserve"><value>追加攻撃 {0} {1}（前提 {2}）: 発生 単体{3}回/範囲{4}回（コンボ1回あたり）、{5} → {6}</value></data>
+  <data name="Perf.Combo.GaugeDevNearTie" xml:space="preserve"><value>僅差（大きいほうの{0}%以下）: {1}</value></data>
+  <data name="Perf.Practical.DevNearTie" xml:space="preserve"><value>実戦向けの僅差（大きいほうの{0}%以下）: {1}</value></data>
+  <data name="Perf.Combo.GaugeExtraPremiseAreaOnly" xml:space="preserve"><value>{0}（威力{1}）が範囲コンボ1回に{2}回発生し（単体コンボでは発生しない）、範囲内のすべての敵に命中する場合</value></data>
+  <data name="Perf.Practical.SummaryCondition" xml:space="preserve"><value>{1}で{0}が上回る</value></data>
+  <data name="Perf.Practical.ConditionsHeading" xml:space="preserve"><value>{0}との比較</value></data>
+  <data name="Perf.Practical.ConditionsColon" xml:space="preserve"><value>：</value></data>
+  <data name="Perf.Practical.Condition.WithExtra" xml:space="preserve"><value>{0}の効果中（{1}も全対象に命中）</value></data>
+  <data name="Perf.Practical.Condition.Without" xml:space="preserve"><value>{0}の効果なし</value></data>
+  <data name="Perf.Combo.ExtraActiveAllHit" xml:space="preserve"><value>{0}の効果中（{1}も全対象に命中）</value></data>
+  <data name="Perf.Practical.Condition.Active" xml:space="preserve"><value>{0}の効果中</value></data>
+  <data name="Perf.Practical.Condition.AllHit" xml:space="preserve"><value>（{0}も全対象に命中）</value></data>
+  <data name="Perf.Hits.Line" xml:space="preserve"><value>{0}：{1}</value></data>
+  <data name="Perf.Hits.Label.Damage" xml:space="preserve"><value>合計威力</value></data>
+  <data name="Perf.Hits.Label.Heal" xml:space="preserve"><value>合計回復力</value></data>
+  <data name="Perf.Hits.GrantedLabel" xml:space="preserve"><value>{0}の効果中の{1}</value></data>
+  <data name="Perf.Hits.ConditionalLabel" xml:space="preserve"><value>{1}[{0}]</value></data>
+  <data name="Perf.Hits.Value" xml:space="preserve"><value>{0}（{1}×{2}回）</value></data>
+  <data name="Perf.Hits.ListedValue" xml:space="preserve"><value>{0}（説明文の値を{1}回の攻撃の合計とみなす）</value></data>
+  <data name="Perf.Hits.FalloffValue" xml:space="preserve"><value>主対象{0}（{1}×{2}回）、2体目以降は1体あたり{3}（{4}×{2}回）</value></data>
+  <data name="Perf.Hits.GrantedSource" xml:space="preserve"><value>回数は{0}の説明文による({1}回)。1回あたりの威力は{2}の説明文の威力{3}</value></data>
+  <data name="Perf.Hits.PerHitSource" xml:space="preserve"><value>説明文の威力{0}は1回あたりの値で、{1}回攻撃する</value></data>
+  <data name="Perf.DevGrantedBy" xml:space="preserve"><value>({0}の効果中)</value></data>
+  <data name="Perf.Combo.Effect.barrage" xml:space="preserve"><value>乱れ撃ち</value></data>
+  <data name="Perf.Practical.StatePotencies" xml:space="preserve"><value>{0} {1}、{2} {3}</value></data>
+  <data name="Perf.Relative.Label.SameGcd" xml:space="preserve"><value>{0}比</value></data>
+  <data name="Perf.Relative.Label.GcdIntervalCorrected" xml:space="preserve"><value>{0}比（同じ時間あたり）</value></data>
+  <data name="Perf.Relative.Label.Channel" xml:space="preserve"><value>{0}比（{1}秒あたり）</value></data>
+  <data name="Perf.Relative.Label.OffGcd" xml:space="preserve"><value>{0}1回分との比</value></data>
+  <data name="Perf.Relative.Label.PerUseOnly" xml:space="preserve"><value>{0}比（1回あたり、GCD間隔は未確定）</value></data>
+  <data name="Perf.Relative.Line" xml:space="preserve"><value>{0}：{1}</value></data>
+  <data name="Perf.Relative.Heading" xml:space="preserve"><value>{0}：</value></data>
+  <data name="Perf.Relative.Ratio" xml:space="preserve"><value>{0}倍</value></data>
+  <data name="Perf.Relative.At" xml:space="preserve"><value>{0}体 {1}</value></data>
+  <data name="Perf.Relative.AtList" xml:space="preserve"><value>、</value></data>
+  <data name="Perf.Relative.Constant" xml:space="preserve"><value>{0}（対象数によらない）</value></data>
+  <data name="Perf.Relative.Indeterminate" xml:space="preserve"><value>算出できない</value></data>
+  <data name="Perf.Relative.DetailHeading" xml:space="preserve"><value>{0}を1.00とした相対威力（同じ対象数、範囲はすべての敵に命中）</value></data>
+  <data name="Perf.Relative.Values" xml:space="preserve"><value>倍率</value></data>
+  <data name="Perf.Relative.Formula" xml:space="preserve"><value>式</value></data>
+  <data name="Perf.Relative.FormulaLabel" xml:space="preserve"><value>{0}の式</value></data>
+  <data name="Perf.Relative.MethodLabel" xml:space="preserve"><value>比べ方</value></data>
+  <data name="Perf.Relative.Method.SameGcd" xml:space="preserve"><value>1GCDずつ（同じ行動時間）</value></data>
+  <data name="Perf.Relative.Method.GcdIntervalCorrected" xml:space="preserve"><value>同じ時間あたり（GCDの間隔の違いを補正）</value></data>
+  <data name="Perf.Relative.Method.Channel" xml:space="preserve"><value>同じ時間あたり（構え続ける時間に{0}を使える回数と比べる）</value></data>
+  <data name="Perf.Relative.Method.OffGcd" xml:space="preserve"><value>GCD外のアビリティを{0}1回（1GCD）分の威力に換算。時間あたりやGCDの置き換えの比較ではない</value></data>
+  <data name="Perf.Relative.Method.PerUseOnly" xml:space="preserve"><value>1回あたり</value></data>
+  <data name="Perf.Relative.TimeLabel" xml:space="preserve"><value>時間</value></data>
+  <data name="Perf.Relative.Time.Channel" xml:space="preserve"><value>{0} {1}秒（説明文の継続時間）、{2} {3}秒（{5}）→ {4}回分</value></data>
+  <data name="Perf.Relative.Time.Gcd" xml:space="preserve"><value>GCD {0}秒（{1}）</value></data>
+  <data name="Perf.Relative.Time.Corrected" xml:space="preserve"><value>{0} {1}秒、{2} {3}秒（{4}）</value></data>
+  <data name="Perf.Relative.Time.Assumed" xml:space="preserve"><value>固有のリキャスト{0}秒、GCDを1回消費</value></data>
+  <data name="Perf.Relative.Time.OffGcd" xml:space="preserve"><value>固有のリキャスト{0}秒</value></data>
+  <data name="Perf.Relative.Time.OffGcdCharges" xml:space="preserve"><value>固有のリキャスト{0}秒、最大チャージ{1}</value></data>
+  <data name="Perf.Relative.Source.Sheet" xml:space="preserve"><value>シートの値</value></data>
+  <data name="Perf.Relative.Source.Game" xml:space="preserve"><value>ゲームから読んだ現在の値、スキルスピードなどを含む</value></data>
+  <data name="Perf.Relative.Source.SameGroupAssumed" xml:space="preserve"><value>推定</value></data>
+  <data name="Perf.Relative.Source.None" xml:space="preserve"><value>時間を使わない</value></data>
+  <data name="Perf.Relative.Asymptote" xml:space="preserve"><value>対象が多いほど{0}倍に近づく</value></data>
+  <data name="Perf.Relative.AsymptoteLabel" xml:space="preserve"><value>多数の対象</value></data>
+  <data name="Perf.Relative.AsymptoteLabelOf" xml:space="preserve"><value>{0}（多数の対象）</value></data>
+  <data name="Perf.Relative.PremiseLabel" xml:space="preserve"><value>前提</value></data>
+  <data name="Perf.Relative.Premise" xml:space="preserve"><value>バフ、ゲージの獲得、リキャストごとの使用頻度、リソースの制限を含めない。最適なスキル回しの判定ではない</value></data>
+  <data name="Perf.Relative.Constraint.GcdAssumedSame" xml:space="preserve"><value>シートに列がないので、基準と同じとみなす（推定）</value></data>
+  <data name="Perf.Relative.Constraint.GcdIntervalUnknown" xml:space="preserve"><value>時間あたりの倍率は示さない。説明文は固有のリキャストタイマーを他のウェポンスキルにも適用すると書くが秒数は書かず、シートの値がその時間とは限らない</value></data>
+  <data name="Perf.Relative.Constraint.CurrentRecast" xml:space="preserve"><value>リキャストはゲームから読んだ現在の値（スキルスピードなどを含む）</value></data>
+  <data name="Perf.Relative.Constraint.TicksPublicSource" xml:space="preserve"><value>公開資料の値（ゲーム内では未検証）</value></data>
+  <data name="Perf.Relative.Constraint.TicksAssumed" xml:space="preserve"><value>継続時間÷間隔の仮定（間隔は説明文にない）</value></data>
+  <data name="Perf.Relative.Constraint.TickRange" xml:space="preserve"><value>幅があり、少ないほうで計算</value></data>
+  <data name="Perf.Relative.Constraint.TicksUnknown" xml:space="preserve"><value>継続ダメージの回数が分からないので、完走時は計算しない</value></data>
+  <data name="Perf.Relative.Constraint.DamageOverTimeNotActionTime" xml:space="preserve"><value>継続ダメージの継続時間は、行動を拘束する時間に含めない</value></data>
+  <data name="Perf.Relative.Constraint.ChannelInterruptible" xml:space="preserve"><value>最後まで続けた場合の値（途中で終わると下がる）</value></data>
+  <data name="Perf.Relative.Constraint.ChannelBlocksAbilities" xml:space="preserve"><value>構えている間はアビリティも使えない（その分は含めない）</value></data>
+  <data name="Perf.Relative.Constraint.ConditionalIgnored" xml:space="preserve"><value>条件付きの威力は含めない（条件のない威力で計算）</value></data>
+  <data name="Perf.Relative.ReasonLabel" xml:space="preserve"><value>理由</value></data>
+  <data name="Perf.Relative.Reason.NotArea" xml:space="preserve"><value>範囲攻撃ではない</value></data>
+  <data name="Perf.Relative.Reason.BaselineUnavailable" xml:space="preserve"><value>基準の技を解析できない</value></data>
+  <data name="Perf.Relative.Reason.BaselineNotGcd" xml:space="preserve"><value>基準の技がGCDのウェポンスキルではない</value></data>
+  <data name="Perf.Relative.Reason.Unsupported" xml:space="preserve"><value>説明文の一部を解析できない</value></data>
+  <data name="Perf.Relative.Reason.NoPotency" xml:space="preserve"><value>条件のない威力が1つに決まらない</value></data>
+  <data name="Perf.Relative.Reason.UnknownArea" xml:space="preserve"><value>範囲の形が分からない</value></data>
+  <data name="Perf.Relative.Reason.ChannelUnknown" xml:space="preserve"><value>構え続ける時間か回数が分からない</value></data>
+  <data name="Perf.Relative.Reason.UnsupportedSustained" xml:space="preserve"><value>継続効果の形が、この比較で扱えない</value></data>
+  <data name="Perf.Relative.Scenario.Direct" xml:space="preserve"><value>倍率</value></data>
+  <data name="Perf.Relative.Scenario.ImpactOnly" xml:space="preserve"><value>着弾のみ</value></data>
+  <data name="Perf.Relative.Scenario.FullDuration" xml:space="preserve"><value>継続ダメージ完走時</value></data>
+  <data name="Perf.Relative.Scenario.ChannelFull" xml:space="preserve"><value>最後まで続けた場合</value></data>
+  <data name="Perf.Relative.Uses" xml:space="preserve"><value>{0}回分</value></data>
+  <data name="Perf.Relative.Ticks" xml:space="preserve"><value>{0}回</value></data>
+  <data name="Perf.Relative.DevRows" xml:space="preserve"><value>相対威力 {0}: {1}</value></data>
+  <data name="Perf.Relative.DevLinear" xml:space="preserve"><value>相対威力: ルール {0}、基準の回数 {1}、時間 {2}、{3}</value></data>
+  <data name="Perf.Relative.AtOne" xml:space="preserve"><value>{0}体 {1}</value></data>
+  <data name="Perf.Relative.Constraint.TicksUnmeasured" xml:space="preserve"><value>ゲーム内で未実測</value></data>
+  <data name="Perf.Relative.Label.ChannelUnmeasured" xml:space="preserve"><value>{0}比（{1}秒あたり、回数は未実測）</value></data>
+  <data name="Perf.Relative.Channel.Description" xml:space="preserve"><value>{0}回（説明文）</value></data>
+  <data name="Perf.Relative.Channel.Measured" xml:space="preserve"><value>{0}回（実測）</value></data>
+  <data name="Perf.Relative.Channel.PublicSource" xml:space="preserve"><value>{0}回（公開資料）</value></data>
+  <data name="Perf.Relative.Channel.Assumed" xml:space="preserve"><value>{0}回（時間から推定）</value></data>
+  <data name="Perf.Relative.PremiseShort" xml:space="preserve"><value>リキャストごとの使用頻度を含めない（ほかは上の比較条件と同じ）</value></data>
+  <data name="Perf.Relative.DevConstraints" xml:space="preserve"><value>相対威力の制約: {0}</value></data>
+  <data name="Perf.Relative.Reason.UnparsedFalloff" xml:space="preserve"><value>威力減衰の記述を解析できない（均一威力とはみなさない）</value></data>
+  <data name="Perf.Unsupported.UnparsedFalloff" xml:space="preserve"><value>威力減衰を読み取れない</value></data>
+  <data name="Perf.Relative.Baseline.Basic" xml:space="preserve"><value>基本範囲コンボ</value></data>
+  <data name="Perf.Relative.Baseline.Dualcast" xml:space="preserve"><value>連続魔の範囲魔法</value></data>
+  <data name="Perf.Relative.Baseline.AverageGcd" xml:space="preserve"><value>{0}の平均GCD</value></data>
+  <data name="Perf.Relative.BaselineNote.SummonerIdle" xml:space="preserve"><value>トランスや召喚獣の効果がない状態で使う（効果中は別の技に変わるか、別の技を使う）</value></data>
+  <data name="Perf.Relative.BaselineLabel" xml:space="preserve"><value>基準</value></data>
+  <data name="Perf.Relative.BaselineSteps" xml:space="preserve"><value>{0}（{1}GCD）</value></data>
+  <data name="Perf.Relative.AverageLabel" xml:space="preserve"><value>基準の平均威力</value></data>
+  <data name="Perf.Relative.Average" xml:space="preserve"><value>({0}) ÷ {1}GCD = {2}</value></data>
+  <data name="Perf.Relative.BaselineNoteLabel" xml:space="preserve"><value>基準の前提</value></data>
+  <data name="Perf.Relative.Qualified" xml:space="preserve"><value>{0}（{1}）</value></data>
+  <data name="Perf.Relative.QualifierList" xml:space="preserve"><value>、</value></data>
+  <data name="Perf.Relative.After" xml:space="preserve"><value>{0}の後</value></data>
+  <data name="Perf.Relative.Or" xml:space="preserve"><value>・</value></data>
+  <data name="Perf.Relative.Arrow" xml:space="preserve"><value> → </value></data>
+  <data name="Perf.Relative.Unconditional" xml:space="preserve"><value>条件なし</value></data>
+  <data name="Perf.Relative.Minimum" xml:space="preserve"><value>消費が最小</value></data>
+  <data name="Perf.Relative.UseLabel" xml:space="preserve"><value>使える場面</value></data>
+  <data name="Perf.Relative.DevBaseline" xml:space="preserve"><value>相対威力の基準: コンボ {0}、技 {1}、{2}GCD、1周 {3}</value></data>
+  <data name="Perf.Relative.Label.OffGcdCombo" xml:space="preserve"><value>{0}1GCD分との比</value></data>
+  <data name="Perf.Relative.Label.PerUsePreparation" xml:space="preserve"><value>{0}比（1回あたり、準備の時間は含まない）</value></data>
+  <data name="Perf.Relative.Method.SameGcdCombo" xml:space="preserve"><value>1GCDと、{0}の1GCDの平均（同じ行動時間）</value></data>
+  <data name="Perf.Relative.Method.OffGcdCombo" xml:space="preserve"><value>GCD外のアビリティを、{0}の1GCDの平均威力に換算。時間あたりやGCDの置き換えの比較ではない</value></data>
+  <data name="Perf.Relative.Method.PerUseOnlyCombo" xml:space="preserve"><value>1回あたり（基準は1GCDの平均）</value></data>
+  <data name="Perf.Relative.Scenario.Conditional" xml:space="preserve"><value>条件付き</value></data>
+  <data name="Perf.Relative.Constraint.CastLongerThanGcd" xml:space="preserve"><value>詠唱がGCDより長いので、詠唱時間を行動時間とする（どちらの技もシートの値）</value></data>
+  <data name="Perf.Relative.Constraint.GuaranteedCritical" xml:space="preserve"><value>必ずクリティカルヒット（やダイレクトヒット）する分は含めない</value></data>
+  <data name="Perf.Relative.Constraint.BaselineGuaranteedCritical" xml:space="preserve"><value>基準のコンボに、必ずクリティカルヒットする技がある（その分は含めない）</value></data>
+  <data name="Perf.Relative.Constraint.GroundEffect" xml:space="preserve"><value>継続ダメージは、敵が範囲の中にとどまった場合の値</value></data>
+  <data name="Perf.Relative.Constraint.PreparationNotIncluded" xml:space="preserve"><value>使うまでの準備（印、ステップ、エウクラシアなど）の時間を含めないので、時間あたりの倍率は示さない</value></data>
+  <data name="Perf.Relative.Constraint.GcdIntervalUnverified" xml:space="preserve"><value>時間あたりの倍率は示さない。この技が使うGCDの間隔はシートに列がなく、続きの技は2.5秒ではないので、2.5秒とみなせない</value></data>
+  <data name="Perf.Relative.Constraint.AvatarAttack" xml:space="preserve"><value>アヴァターが攻撃する技。自身の攻撃と同じ扱いとみなす（ゲーム内では未検証）</value></data>
+  <data name="Perf.Relative.Constraint.ShortenedByState" xml:space="preserve"><value>詠唱とリキャストが短くなる効果のない場合の値</value></data>
+  <data name="Perf.Relative.Condition.divineMight" xml:space="preserve"><value>神聖魔法効果アップ</value></data>
+  <data name="Perf.Relative.Condition.requiescat" xml:space="preserve"><value>レクイエスカット</value></data>
+  <data name="Perf.Relative.Condition.barrage" xml:space="preserve"><value>乱れ撃ち</value></data>
+  <data name="Perf.Relative.Condition.repertoire" xml:space="preserve"><value>詩心{1}つ</value></data>
+  <data name="Perf.Relative.Condition.coda" xml:space="preserve"><value>コーダシンボル{1}つ</value></data>
+  <data name="Perf.Relative.Condition.steps" xml:space="preserve"><value>ステップ成功{1}回</value></data>
+  <data name="Perf.Relative.Condition.soulVoice" xml:space="preserve"><value>ソウルボイスの消費が最大</value></data>
+  <data name="Perf.Relative.Condition.immortalSacrifice" xml:space="preserve"><value>死の供物の消費が最大</value></data>
+  <data name="Perf.Relative.Condition.fellhuntersVenom" xml:space="preserve"><value>双鋭牙【連閃】</value></data>
+  <data name="Perf.Relative.Condition.fellskinsVenom" xml:space="preserve"><value>双鋭牙【乱閃】</value></data>
+  <data name="Perf.Relative.Condition.poisedForTwinfang" xml:space="preserve"><value>飛鋭尾【連尾】</value></data>
+  <data name="Perf.Relative.Condition.poisedForTwinblood" xml:space="preserve"><value>飛鋭尾【乱尾】</value></data>
+  <data name="Perf.Relative.Condition.after" xml:space="preserve"><value>{0}の後</value></data>
+  <data name="Perf.Relative.Condition.active" xml:space="preserve"><value>{0}の効果中</value></data>
+  <data name="Perf.Relative.BaselineAverage.Dualcast" xml:space="preserve"><value>連続魔の範囲魔法の1GCD平均</value></data>
+  <data name="Perf.Relative.Label.OffGcdAverage" xml:space="preserve"><value>{0}比（GCD外の換算）</value></data>
+  <data name="Perf.Relative.StateList" xml:space="preserve"><value>・</value></data>
+  <data name="Perf.Relative.NotAfter" xml:space="preserve"><value>{0}の後以外</value></data>
+  <data name="Perf.Relative.OmittedLabel" xml:space="preserve"><value>含めない効果</value></data>
+  <data name="Perf.Relative.Omitted" xml:space="preserve"><value>{1}の効果中に発生する{0}（この技と基準のコンボのどちらで発生する分も）</value></data>
+  <data name="Perf.Relative.OmittedDiffers" xml:space="preserve"><value>。{0}を含む上の「{1}の効果中」の比較とは、計算範囲が違う</value></data>
+  <data name="Perf.Relative.State.astralFire" xml:space="preserve"><value>アストラルファイア</value></data>
+  <data name="Perf.Relative.State.umbralIce" xml:space="preserve"><value>アンブラルブリザード</value></data>
+  <data name="Perf.Relative.Trait.296" xml:space="preserve"><value>極性マスタリー</value></data>
+  <data name="Perf.Relative.Trait.458" xml:space="preserve"><value>極性マスタリーII</value></data>
+  <data name="Perf.Relative.Trait.459" xml:space="preserve"><value>極性マスタリーIII</value></data>
+  <data name="Perf.Relative.Trait.460" xml:space="preserve"><value>エノキアン</value></data>
+  <data name="Perf.Relative.Aspect.Fire" xml:space="preserve"><value>火属性</value></data>
+  <data name="Perf.Relative.Aspect.Ice" xml:space="preserve"><value>氷属性</value></data>
+  <data name="Perf.Relative.Aspect.Lightning" xml:space="preserve"><value>雷属性</value></data>
+  <data name="Perf.Relative.Aspect.Unaspected" xml:space="preserve"><value>無属性</value></data>
+  <data name="Perf.Relative.StateBaseline" xml:space="preserve"><value>{0}の効果中の{1}</value></data>
+  <data name="Perf.Relative.FactorLabel" xml:space="preserve"><value>威力補正</value></data>
+  <data name="Perf.Relative.Factor" xml:space="preserve"><value>{0}（{1}）×{2}、{3}（{4}）×{5}</value></data>
+  <data name="Perf.Relative.FactorSame" xml:space="preserve"><value>どちらも{0}なので、どのスタック数でも相殺される</value></data>
+  <data name="Perf.Relative.FactorNone" xml:space="preserve"><value>どちらにも掛からない</value></data>
+  <data name="Perf.Relative.FactorSourceLabel" xml:space="preserve"><value>補正の根拠</value></data>
+  <data name="Perf.Relative.FactorSource" xml:space="preserve"><value>特性{0}の説明文（書かれていない属性は×1）</value></data>
+  <data name="Perf.Relative.FactorShared" xml:space="preserve"><value>。「{0}」のダメージ上昇は、どちらにも掛かるので相殺される</value></data>
+  <data name="Perf.Relative.CastSeconds" xml:space="preserve"><value>詠唱{0}秒</value></data>
+  <data name="Perf.Relative.CastHalved" xml:space="preserve"><value>詠唱{0}秒、反対の属性なので半分</value></data>
+  <data name="Perf.Relative.CastInstant" xml:space="preserve"><value>詠唱なし</value></data>
+  <data name="Perf.Relative.PremiseState" xml:space="preserve"><value>属性状態の補正だけを含める。ほかのバフ、使用頻度、リソースの制限は含めない。最適なスキル回しの判定ではない</value></data>
+  <data name="Perf.Relative.BaselineNote.ComparisonOnly" xml:space="preserve"><value>比較用の基準。攻略手順では省くレベルがあり、推奨スキル回しの基本技とは限らない</value></data>
+  <data name="Perf.Relative.Constraint.ChangesState" xml:space="preserve"><value>この技で属性状態が変わる。補正は変わる前の状態で掛かるとみなす（外部資料による。ゲーム内では未検証）</value></data>
+  <data name="Perf.Relative.Constraint.StackDependent" xml:space="preserve"><value>スタックが最大でないとき（トランスの直後など）は、倍率が変わる</value></data>
+  <data name="Perf.Relative.Constraint.ResourceNotIncluded" xml:space="preserve"><value>使える回数（MP、アンブラルハート、ポリグロット、アストラルソウル、サンダー系魔法実行可）は含めない</value></data>
+  <data name="Perf.Relative.Reason.AspectUnknown" xml:space="preserve"><value>属性を説明文から読めない</value></data>
+  <data name="Perf.Relative.StateQualifier" xml:space="preserve"><value>{0}の効果中</value></data>
+  <data name="Perf.Relative.StateQualifierMaximum" xml:space="preserve"><value>{0}最大{1}スタック時</value></data>
+  <data name="Perf.Relative.SharedHeading" xml:space="preserve"><value>相対威力の共通事項</value></data>
+  <data name="Perf.Relative.Method.State" xml:space="preserve"><value>同じ時間あたり。GCDの間隔と詠唱の長いほうを行動時間とする</value></data>
+  <data name="Perf.Relative.StacksOne" xml:space="preserve"><value>1スタック</value></data>
+  <data name="Perf.Relative.Stacks" xml:space="preserve"><value>{0}スタック</value></data>
+  <data name="Perf.Relative.StacksRange" xml:space="preserve"><value>{0}〜{1}</value></data>
+  <data name="Perf.Relative.StacksMaximum" xml:space="preserve"><value>{0}（最大）</value></data>
+  <data name="Perf.Relative.AtStacks" xml:space="preserve"><value>{0}（{1}）</value></data>
+  <data name="Perf.Relative.StackFactor" xml:space="preserve"><value>補正 ×{0} 対 ×{1}</value></data>
+  <data name="Perf.Relative.StackTime" xml:space="preserve"><value>行動時間 {0}秒 対 {1}秒</value></data>
+  <data name="Perf.Relative.NamedValue" xml:space="preserve"><value>{0} {1}</value></data>
+  <data name="Perf.Relative.AnyTargets" xml:space="preserve"><value>対象数によらない</value></data>
+  <data name="Perf.Relative.TraitName" xml:space="preserve"><value>「{0}」</value></data>
+  <data name="Perf.Relative.ActionTimeLabel" xml:space="preserve"><value>行動時間</value></data>
+  <data name="Perf.Relative.ActionTime" xml:space="preserve"><value>{0} {1}秒（{2}）、{3} {4}秒（{5}）。{6}</value></data>
+  <data name="Perf.Relative.Scenario.FullSequence" xml:space="preserve"><value>全攻撃の命中時</value></data>
+  <data name="Perf.Relative.PetQualifier.Pet" xml:space="preserve"><value>説明文の威力、ペット補正未反映</value></data>
+  <data name="Perf.Relative.PetQualifier.Placed" xml:space="preserve"><value>説明文の威力、設置物の補正未反映</value></data>
+  <data name="Perf.Relative.Constraint.PetModifierNotApplied" xml:space="preserve"><value>自身ではなくペットや分身の攻撃で、能力値の計算が自身と違う。倍率は説明文の威力の比で、その違いを反映していない</value></data>
+  <data name="Perf.Relative.Constraint.PlacedModifierNotApplied" xml:space="preserve"><value>設置物の攻撃で、能力値の計算が自身と同じか確認できていない。倍率は説明文の威力の比</value></data>
+  <data name="Perf.Relative.Constraint.PetEstimateNotAdopted" xml:space="preserve"><value>補正の推定は公開資料の概算で、確定値ではない。装備や条件で変わり、ゲーム内では未検証</value></data>
+  <data name="Perf.Relative.Constraint.OrderedAttack" xml:space="preserve"><value>この技の指示で実行される攻撃の威力。指示と攻撃を別々に数えない</value></data>
+  <data name="Perf.Relative.Constraint.SequencePublicSource" xml:space="preserve"><value>攻撃の順番と回数は公開資料の値で、すべて実行されて命中した場合（ゲーム内では未実測）</value></data>
+  <data name="Perf.Relative.Constraint.PetDurationNotActionTime" xml:space="preserve"><value>自動で攻撃する活動時間は、行動を拘束する時間に含めない</value></data>
+  <data name="Perf.Relative.Constraint.WaitNotActionTime" xml:space="preserve"><value>設置してから爆発するまでの時間は、行動を拘束する時間に含めない</value></data>
+  <data name="Perf.Relative.Constraint.DetonatedOnce" xml:space="preserve"><value>1回の設置で爆発は1回。設置と起爆、2つの段階を合計しない</value></data>
+  <data name="Perf.Relative.Constraint.DamageBonusNotShared" xml:space="preserve"><value>説明文の威力による倍率は、自身に暗黒がない場合の比。暗黒のダメージ上昇は、英雄の影身には乗らないとされる（公開資料）</value></data>
+  <data name="Perf.Relative.Constraint.GrantedAttackNotIncluded" xml:space="preserve"><value>この技の効果で使えるようになる自身のディセスティームは含めない</value></data>
+  <data name="Perf.Relative.Condition.starEarly" xml:space="preserve"><value>設置から10秒未満で起爆（{0}）</value></data>
+  <data name="Perf.Relative.Condition.starGrown" xml:space="preserve"><value>10秒経過後に爆発（{0}）</value></data>
+  <data name="Perf.Relative.PetSource.balanceShadow" xml:space="preserve"><value>The Balance（パッチ7.4）の「約7%減」</value></data>
+  <data name="Perf.Relative.PetSource.wikiShadow" xml:space="preserve"><value>Consolegameswiki（2026-10-14編集）の「約90%」</value></data>
+  <data name="Perf.Relative.PetSource.balanceEsteem" xml:space="preserve"><value>The Balance（パッチ7.05の装備1例。装備により変わる）</value></data>
+  <data name="Perf.Relative.PetSource.wikiEsteem" xml:space="preserve"><value>Consolegameswiki（2026-12-11編集）の「約90%」。暗黒の有無の記載なし</value></data>
+  <data name="Perf.Relative.PetEstimateLabel" xml:space="preserve"><value>補正込みの推定</value></data>
+  <data name="Perf.Relative.PetEstimate.Unstated" xml:space="preserve"><value>{0}（×{1}。{2}）</value></data>
+  <data name="Perf.Relative.PetEstimate.PlayerUnderDarkside" xml:space="preserve"><value>暗黒中の自身を1.00として、{0}（×{1}。{2}）</value></data>
+  <data name="Perf.Relative.ConditionShort.starEarly" xml:space="preserve"><value>10秒未満</value></data>
+  <data name="Perf.Relative.ConditionShort.starGrown" xml:space="preserve"><value>10秒経過後</value></data>
+  <data name="Perf.Relative.ShortQualifier" xml:space="preserve"><value>{0} {1}</value></data>
+  <data name="Perf.Relative.Constraint.PetEstimateUnderDarkside" xml:space="preserve"><value>「暗黒中の自身を1.00として」の推定は、自身だけに暗黒がある条件の値。暗黒のダメージ上昇は補正に反映済みなので、重ねて掛けない。説明文の威力による倍率や、条件の違う推定とは、そのまま比べられない</value></data>
+  <data name="Perf.Relative.PetUnknownLabel" xml:space="preserve"><value>補正</value></data>
+  <data name="Perf.Relative.PetUnknown" xml:space="preserve"><value>不明。このレベルと現在のパッチに使える値が、公開資料にない</value></data>
+  <data name="Perf.Relative.HitsLabel" xml:space="preserve"><value>攻撃の内訳</value></data>
+  <data name="Perf.Relative.OrderLabel" xml:space="preserve"><value>実行される攻撃</value></data>
+  <data name="Perf.Relative.DevPet" xml:space="preserve"><value>相対威力の攻撃者: {0}({1})、概算 [{2}]、根拠: {3}</value></data>
+  <data name="Perf.Relative.Topic.Ticks" xml:space="preserve"><value>回数</value></data>
+  <data name="Perf.Relative.Topic.GcdInterval" xml:space="preserve"><value>GCDの間隔</value></data>
+  <data name="Perf.Relative.Topic.ActionTime" xml:space="preserve"><value>行動時間</value></data>
+  <data name="Perf.Relative.Topic.Holds" xml:space="preserve"><value>成立条件</value></data>
+  <data name="Perf.Relative.Topic.Scope" xml:space="preserve"><value>計算範囲</value></data>
+  <data name="Perf.Relative.Topic.Counting" xml:space="preserve"><value>数え方</value></data>
+  <data name="Perf.Relative.Topic.Attacker" xml:space="preserve"><value>攻撃の主体</value></data>
+  <data name="Perf.Relative.Topic.Estimate" xml:space="preserve"><value>推定の注意</value></data>
+  <data name="Perf.Relative.ConstraintBrief.TicksAssumed" xml:space="preserve"><value>仮定の値</value></data>
+  <data name="Perf.Relative.ConstraintBrief.GcdAssumedSame" xml:space="preserve"><value>基準と同じとみなす（推定）</value></data>
+  <data name="Perf.Relative.ConstraintBrief.GcdIntervalUnknown" xml:space="preserve"><value>未確認のため、時間あたりの倍率は示さない</value></data>
+  <data name="Perf.Relative.ConstraintBrief.GcdIntervalUnverified" xml:space="preserve"><value>未確認のため、時間あたりの倍率は示さない</value></data>
+  <data name="Perf.Relative.ConstraintBrief.PreparationNotIncluded" xml:space="preserve"><value>準備の時間を含めない（時間あたりの倍率は示さない）</value></data>
+  <data name="Perf.Relative.ConstraintBrief.CastLongerThanGcd" xml:space="preserve"><value>GCDより長い詠唱時間で計算</value></data>
+  <data name="Perf.Relative.ConstraintBrief.ChangesState" xml:space="preserve"><value>この技で変わる前の属性状態での値（未検証）</value></data>
+  <data name="Perf.Relative.ConstraintBrief.SequencePublicSource" xml:space="preserve"><value>すべての攻撃が命中した場合（順番と回数は公開資料の値）</value></data>
+  <data name="Perf.Relative.ConstraintBrief.DamageBonusNotShared" xml:space="preserve"><value>自身に暗黒がない場合の比</value></data>
+  <data name="Perf.Relative.ConstraintBrief.ResourceNotIncluded" xml:space="preserve"><value>使える回数（MPなど）は含めない</value></data>
+  <data name="Perf.Relative.ConstraintBrief.OrderedAttack" xml:space="preserve"><value>この技の指示で実行される攻撃の威力</value></data>
+  <data name="Perf.Relative.ConstraintBrief.DetonatedOnce" xml:space="preserve"><value>1回の設置で爆発は1回（合計しない）</value></data>
+  <data name="Perf.Relative.ConstraintBrief.AvatarAttack" xml:space="preserve"><value>アヴァター。自身の攻撃と同じ扱いとみなす（未検証）</value></data>
+  <data name="Perf.Relative.ConstraintBrief.PetModifierNotApplied" xml:space="preserve"><value>ペットや分身。能力値の違いは倍率に未反映</value></data>
+  <data name="Perf.Relative.ConstraintBrief.PlacedModifierNotApplied" xml:space="preserve"><value>設置物。能力値の計算が自身と同じかは未確認</value></data>
+  <data name="Perf.Relative.MethodBrief.SameGcd" xml:space="preserve"><value>1GCDずつ</value></data>
+  <data name="Perf.Relative.MethodBrief.GcdIntervalCorrected" xml:space="preserve"><value>同じ時間あたり</value></data>
+  <data name="Perf.Relative.MethodBrief.Channel" xml:space="preserve"><value>同じ時間あたり</value></data>
+  <data name="Perf.Relative.MethodBrief.OffGcd" xml:space="preserve"><value>GCD外のアビリティの換算（時間あたりの比較ではない）</value></data>
+  <data name="Perf.Relative.MethodBrief.PerUseOnly" xml:space="preserve"><value>1回あたり</value></data>
+  <data name="Perf.Relative.MethodBrief.SameGcdCombo" xml:space="preserve"><value>1GCDずつ（基準は1GCDの平均）</value></data>
+  <data name="Perf.Relative.MethodBrief.OffGcdCombo" xml:space="preserve"><value>GCD外のアビリティの換算（基準は1GCDの平均、時間あたりの比較ではない）</value></data>
+  <data name="Perf.Relative.MethodBrief.PerUseOnlyCombo" xml:space="preserve"><value>1回あたり（基準は1GCDの平均）</value></data>
+  <data name="Perf.Relative.MethodBrief.State" xml:space="preserve"><value>同じ時間あたり</value></data>
+  <data name="Perf.Relative.PremiseBrief" xml:space="preserve"><value>説明文の威力だけの理論値</value></data>
+  <data name="Perf.Relative.PremiseStateBrief" xml:space="preserve"><value>説明文の威力と属性状態の補正だけの理論値</value></data>
+  <data name="Perf.FalloffRowLabel" xml:space="preserve"><value>主対象{0}</value></data>
+  <data name="Perf.FalloffRow" xml:space="preserve"><value>2体目以降{0}、合計は2体で{1}・3体で{2}</value></data>
+  <data name="Perf.Combo.GaugeExtraNoteBrief" xml:space="preserve"><value>敵が{0}の範囲にとどまる場合の比較（{0}自体の継続ダメージは含めない）</value></data>
+  <data name="Perf.Relative.AtRow" xml:space="preserve"><value>{0}体 {1}</value></data>
+  <data name="Preview.Title" xml:space="preserve"><value>範囲プレビュー</value></data>
+  <data name="Preview.Meters" xml:space="preserve"><value>{0}m</value></data>
+  <data name="Preview.RangeLabel" xml:space="preserve"><value>射程{0}m</value></data>
+  <data name="Preview.Range" xml:space="preserve"><value>射程: {0}m（対象や位置を選べる距離。点線の円。効果範囲ではない）</value></data>
+  <data name="Preview.RangeWeapon" xml:space="preserve"><value>射程: {0}m（主武器の標準の値。点線の円。効果範囲ではない）</value></data>
+  <data name="Preview.RangeNone" xml:space="preserve"><value>射程: なし（離れた対象や位置を選ばない）</value></data>
+  <data name="Preview.RangeUnknown" xml:space="preserve"><value>射程: 不明</value></data>
+  <data name="Preview.Distance" xml:space="preserve"><value>仮の対象・位置まで: {0}m（中心どうし）</value></data>
+  <data name="Preview.OutOfRange" xml:space="preserve"><value>。射程の外</value></data>
+  <data name="Preview.RegionShort" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="Preview.RegionNumber" xml:space="preserve"><value>範囲{0}: {1}</value></data>
+  <data name="Preview.Conditional" xml:space="preserve"><value>・条件付きか後で発生</value></data>
+  <data name="Preview.Recipient.Unspecified" xml:space="preserve"><value>(相手の記載なし)</value></data>
+  <data name="Preview.Recipient.Self" xml:space="preserve"><value>(自分)</value></data>
+  <data name="Preview.Recipient.Ally" xml:space="preserve"><value>(味方)</value></data>
+  <data name="Preview.Recipient.SpecificAlly" xml:space="preserve"><value>(特定の味方)</value></data>
+  <data name="Preview.Recipient.Enemy" xml:space="preserve"><value>(敵)</value></data>
+  <data name="Preview.Accuracy.ToScale" xml:space="preserve"><value>実寸の縮尺</value></data>
+  <data name="Preview.Accuracy.Unverified" xml:space="preserve"><value>縮尺どおりだが、未検証の値を含む: {0}（破線の部分）</value></data>
+  <data name="Preview.Accuracy.Partial" xml:space="preserve"><value>一部は仮の形で、実際の判定範囲ではない。不明: {0}（斜線と破線の部分）</value></data>
+  <data name="Preview.Accuracy.SingleTarget" xml:space="preserve"><value>単体なので寸法はない（円は縮尺と無関係の印）</value></data>
+  <data name="Preview.Accuracy.NotDrawn" xml:space="preserve"><value>効果範囲を持たないか、形状・発生位置を決められないので描かない</value></data>
+  <data name="Preview.NoArea" xml:space="preserve"><value>この技に、描ける効果範囲はない。</value></data>
+  <data name="Preview.Movement" xml:space="preserve"><value>移動先を指定する技で、効果範囲はない。移動の距離や経路は描かない。</value></data>
+  <data name="Preview.FollowUp" xml:space="preserve"><value>効果は別のアクションを通じて出る。その範囲はここに含まない。</value></data>
+  <data name="Preview.Note.Hitbox" xml:space="preserve"><value>距離と範囲は中心からの値。対象や自分の大きさ（ヒットボックス）が判定に加わるかは未検証で、図に含めていない。</value></data>
+  <data name="Preview.Note.Object" xml:space="preserve"><value>ペット・設置物は仮の位置。実際の位置は参照しない。</value></data>
+  <data name="Preview.Note.LinkedAlly" xml:space="preserve"><value>特定の味方は仮の位置。実際の位置は参照しない。</value></data>
+  <data name="Preview.Note.Heading" xml:space="preserve"><value>ペットの範囲の向きは確認できていない。仮の対象に向けて描いている。</value></data>
+  <data name="Preview.Note.Facing" xml:space="preserve"><value>向きは自分の正面（図の上）が基準。</value></data>
+  <data name="Preview.Note.Radius" xml:space="preserve"><value>一部の効果は、図の半径と同じ範囲に及ぶかを確認できていない。</value></data>
+  <data name="Preview.Job" xml:space="preserve"><value>ジョブ</value></data>
+  <data name="Preview.Level" xml:space="preserve"><value>有効レベル</value></data>
+  <data name="Preview.Search" xml:space="preserve"><value>アクション名で絞り込み</value></data>
+  <data name="Preview.Scale" xml:space="preserve"><value>図の縦の長さ</value></data>
+  <data name="Preview.ScaleAuto" xml:space="preserve"><value>自動（{0}m）</value></data>
+  <data name="Preview.ShowRange" xml:space="preserve"><value>射程の円を表示</value></data>
+  <data name="Preview.Follow" xml:space="preserve"><value>Tooltipのアクションに合わせる</value></data>
+  <data name="Preview.FollowHelp" xml:space="preserve"><value>ホットバーなどでアクションにカーソルを合わせると、そのアクションに切り替えます。有効レベルはこの画面の値を使います。</value></data>
+  <data name="Preview.Reset" xml:space="preserve"><value>位置を戻す</value></data>
+  <data name="Preview.DragHint" xml:space="preserve"><value>図の中の対象・位置・設置物の印は、ドラッグで動かせます。動かしている間は縮尺を変えず、離した後に範囲が図からはみ出すときだけ、自動の縮尺を決め直します。</value></data>
+  <data name="Preview.Select" xml:space="preserve"><value>左の一覧からアクションを選んでください。</value></data>
+  <data name="Preview.NoMatch" xml:space="preserve"><value>当てはまるアクションがありません。</value></data>
+  <data name="Preview.Failed" xml:space="preserve"><value>このアクションの範囲を解析できませんでした。</value></data>
+  <data name="Preview.Regions" xml:space="preserve"><value>効果範囲</value></data>
+  <data name="Preview.Notes" xml:space="preserve"><value>図の読み方</value></data>
+  <data name="Preview.Sources" xml:space="preserve"><value>値の出典: {0}</value></data>
+  <data name="Config.OpenPreview" xml:space="preserve"><value>範囲プレビューを開く</value></data>
+  <data name="Config.OpenPreviewShort" xml:space="preserve"><value>アクションの効果範囲と射程を、メートルの目盛りの付いた図で確認する画面を開きます(開いていれば前面に出します)。「/actionlens preview」でも開けます。</value></data>
+  <data name="Config.Command.Preview" xml:space="preserve"><value>範囲プレビューを開く</value></data>
+  <data name="Preview.Category.Attack" xml:space="preserve"><value>攻撃</value></data>
+  <data name="Preview.Category.AttackSupport" xml:space="preserve"><value>攻撃支援</value></data>
+  <data name="Preview.Category.Recovery" xml:space="preserve"><value>回復・維持支援</value></data>
+  <data name="Preview.Category.Mitigation" xml:space="preserve"><value>防御・軽減</value></data>
+  <data name="Preview.Category.Disruption" xml:space="preserve"><value>妨害・弱体</value></data>
+  <data name="Preview.Category.Unknown" xml:space="preserve"><value>未分類・不明</value></data>
+  <data name="Preview.Legend" xml:space="preserve"><value>上が自分の正面。緑の丸は自分、赤いひし形は敵、黄緑の四角は味方、白い十字は地面の位置、白い三角はペット・設置物。塗りつぶしと太い輪郭は効果範囲、細かい点線の円は射程、斜線は寸法が不明な仮の形。</value></data>
+  <data name="Config.Legend.SelfShield" xml:space="preserve"><value>自分の印を囲む水色の盾</value></data>
+  <data name="Config.Legend.SelfShieldHelp" xml:space="preserve"><value>範囲とは別の、自分だけへのバリア</value></data>
+  <data name="Preview.ScaleHelp" xml:space="preserve"><value>図の縦に入る長さ（縮尺）です。小さいほど拡大します。横には、図の横幅に応じて、縦と同じ縮尺でより長い距離が入ります。固定すると、技を切り替えても同じ縮尺で比べられます。</value></data>
+  <data name="Preview.Extent" xml:space="preserve"><value>表示中: 横 約{0}m × 縦 {1}m。目盛りは{2}mごと（縦横同じ縮尺）</value></data>
+  <data name="Preview.Selected" xml:space="preserve"><value>選択中</value></data>
+  <data name="Preview.SelectedNotListed" xml:space="preserve"><value>ジョブか有効レベルの条件に合わないか、上位の技に置き換わっているので、下の一覧にはありません。</value></data>
+  <data name="Preview.SelectedFiltered" xml:space="preserve"><value>絞り込みの文字に合わないので、下の一覧には出ていません。</value></data>
+  <data name="Preview.World.Missing" xml:space="preserve"><value>（不明: {0}）</value></data>
+  <data name="Preview.World.Unverified" xml:space="preserve"><value>（未検証: {0}）</value></data>
+  <data name="Preview.World.Heading" xml:space="preserve"><value>（向きは仮）</value></data>
+  <data name="Preview.World.Anchor.Target" xml:space="preserve"><value>仮の対象</value></data>
+  <data name="Preview.World.Anchor.Ground" xml:space="preserve"><value>仮の位置</value></data>
+  <data name="Preview.World.Anchor.Object" xml:space="preserve"><value>仮の設置物・ペット</value></data>
+  <data name="Preview.World.Anchor.LinkedAlly" xml:space="preserve"><value>仮の味方</value></data>
+  <data name="Preview.World.Show" xml:space="preserve"><value>ワールドに表示</value></data>
+  <data name="Preview.World.ShowHelp" xml:space="preserve"><value>自分の位置と向きを基準に、この範囲をゲーム画面に重ねて描きます。技の範囲を学ぶためのもので、非戦闘状態かつコンテンツ外でだけ使えます。「/actionlens world」でも切り替えられます。戦闘、コンテンツ、エリア移動などで消え、自動では再開しません。この画面を閉じても消えます。</value></data>
+  <data name="Preview.World.Pin" xml:space="preserve"><value>仮の対象・位置を固定</value></data>
+  <data name="Preview.World.PinHelp" xml:space="preserve"><value>有効にすると、仮の対象や位置をその場所に残します。自分が動くと、距離や方向が変わります。無効なら、自分の動きと向きに付いてきます。</value></data>
+  <data name="Preview.World.Limits" xml:space="preserve"><value>足元と同じ高さの平らな面に描きます。地形の高低差には沿わず、壁やキャラクター、ゲームのUIの手前に重なります。実際の当たり判定を示すものではありません。</value></data>
+  <data name="Preview.World.Partial" xml:space="preserve"><value>不明な寸法は仮の形でも描かず、分かっている長さの線と文字だけを出します。</value></data>
+  <data name="Preview.World.Cost" xml:space="preserve"><value>描画の時間: {0}ms、メモリ確保: {1}バイト（直前のフレーム）</value></data>
+  <data name="Preview.World.Blocked" xml:space="preserve"><value>今は表示できません: {0}</value></data>
+  <data name="Preview.World.Stopped" xml:space="preserve"><value>表示を消しました: {0}</value></data>
+  <data name="Preview.World.Stop.NoCharacter" xml:space="preserve"><value>キャラクターの情報がない</value></data>
+  <data name="Preview.World.Stop.AreaChange" xml:space="preserve"><value>エリア移動</value></data>
+  <data name="Preview.World.Stop.Combat" xml:space="preserve"><value>戦闘中</value></data>
+  <data name="Preview.World.Stop.Duty" xml:space="preserve"><value>コンテンツ中</value></data>
+  <data name="Preview.World.Stop.Pvp" xml:space="preserve"><value>PvP</value></data>
+  <data name="Preview.World.Stop.Cutscene" xml:space="preserve"><value>カットシーン</value></data>
+  <data name="Preview.World.Stop.GroupPose" xml:space="preserve"><value>グループポーズ中</value></data>
+  <data name="Preview.World.Stop.Unconscious" xml:space="preserve"><value>戦闘不能</value></data>
+  <data name="Preview.World.Stop.Place" xml:space="preserve"><value>対象外の場所（街、フィールド、宿屋、ハウジング、兵舎だけに対応）</value></data>
+  <data name="Preview.World.Stop.Projection" xml:space="preserve"><value>画面の座標を正しく求められない</value></data>
+  <data name="Preview.World.Stop.Error" xml:space="preserve"><value>描画のエラー（ログを参照）</value></data>
+  <data name="Config.Command.World" xml:space="preserve"><value>範囲プレビューのワールド表示を切り替える（非戦闘状態かつコンテンツ外のみ）</value></data>
+  <data name="Config.Command.Copy" xml:space="preserve"><value>クリックしてコピー</value></data>
+  <data name="Config.Command.Copied" xml:space="preserve"><value>コピーしました</value></data>
+  <data name="Config.Command.CopyFailed" xml:space="preserve"><value>コピーできませんでした</value></data>
+  <data name="Preview.World.Surface" xml:space="preserve"><value>地形に沿って描く（実験的）</value></data>
+  <data name="Preview.World.SurfaceHelp" xml:space="preserve"><value>見えている地面に沿って描き、壁やキャラクター、ゲームのUIの後ろに隠します。ゲームの描画結果を読み取るため、環境やゲームの更新によっては使えません。使えないときは表示を消して理由を出します。この設定は保存しません。</value></data>
+  <data name="Preview.World.SurfaceLimits" xml:space="preserve"><value>見えている地面に、真上から写すように描きます。急な面と、足元から大きく上下に離れた面には描きません。印と文字は、壁やゲームのUIの手前に出ます。実際の当たり判定を示すものではありません。</value></data>
+  <data name="Preview.World.Visibility.Unknown" xml:space="preserve"><value>実験的な方式: 確認中</value></data>
+  <data name="Preview.World.Visibility.Visible" xml:space="preserve"><value>実験的な方式: 描画中</value></data>
+  <data name="Preview.World.Visibility.NoSurface" xml:space="preserve"><value>実験的な方式: 描ける地面が画面にありません</value></data>
+  <data name="Preview.World.Visibility.Masked" xml:space="preserve"><value>実験的な方式: すべてゲームのUIに隠れていると判定しました。UIがないのに出ないなら、この環境では使えません</value></data>
+  <data name="Preview.World.Stop.Renderer" xml:space="preserve"><value>実験的な描画方式を使えない</value></data>
+  <data name="Preview.World.Failure.Device" xml:space="preserve"><value>（描画デバイス。詳細はログを参照）</value></data>
+  <data name="Preview.World.Failure.Shader" xml:space="preserve"><value>（シェーダー。詳細はログを参照）</value></data>
+  <data name="Preview.World.Failure.Depth" xml:space="preserve"><value>（ゲームの深度情報。詳細はログを参照）</value></data>
+  <data name="Preview.World.Failure.GameImage" xml:space="preserve"><value>（ゲーム画面の情報。詳細はログを参照）</value></data>
+  <data name="Preview.World.Failure.Resource" xml:space="preserve"><value>（描画用のメモリ。詳細はログを参照）</value></data>
+</root>

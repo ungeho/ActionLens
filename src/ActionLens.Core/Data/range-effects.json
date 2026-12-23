@@ -1,0 +1,939 @@
+{
+  "schemaVersion": 2,
+  "actions": [
+    {
+      "actionId": 3585,
+      "nameJa": "展開戦術",
+      "nameEn": "Deployment Tactics",
+      "ranges": [
+        {
+          "key": "primary",
+          "kinds": ["barrier"]
+        }
+      ],
+      "relatedActionId": 185,
+      "reason": "説明文は「Extends Galvanize effect」だけ。Galvanize がバリアであることは、鼓舞激励の策(185)の説明文「Grants Galvanize to target, nullifying damage」による",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 3613,
+      "nameJa": "運命の輪",
+      "nameEn": "Collective Unconscious",
+      "ranges": [
+        {
+          "key": "primary",
+          "kinds": ["damageTakenDown"]
+        },
+        {
+          "key": "wheel",
+          "kinds": ["healOverTime"]
+        }
+      ],
+      "reason": "説明文は、軽減を自分と周囲30mの味方、「Wheel of Fortune」を周囲8mとし、その効果を「Wheel of Fortune Effect: Regen」とする",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 16004,
+      "nameJa": "テクニカルフィニッシュ",
+      "nameEn": "Technical Finish",
+      "ranges": [
+        {
+          "key": "primary",
+          "kinds": ["damage"]
+        },
+        {
+          "key": "party-buff",
+          "kinds": ["damageUp"]
+        }
+      ],
+      "reason": "説明文は、攻撃を周囲15mの敵、「Technical Finish」の付与を自分と周囲30mの味方とし、その効果を「Damage bonus of Technical Finish」とする",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 16015,
+      "nameJa": "癒やしのワルツ",
+      "nameEn": "Curing Waltz",
+      "ranges": [
+        {
+          "key": "primary",
+          "kinds": ["heal"]
+        },
+        {
+          "key": "partner",
+          "kinds": ["heal"]
+        }
+      ],
+      "reason": "説明文は、自分と周囲の味方の回復と、「Dance Partner」による本人と周囲の味方の回復を分けて書く",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 16193,
+      "nameJa": "シングル・テクニカルフィニッシュ",
+      "nameEn": "Single Technical Finish",
+      "ranges": [
+        {
+          "key": "primary",
+          "kinds": ["damage"]
+        },
+        {
+          "key": "party-buff",
+          "kinds": ["damageUp"]
+        }
+      ],
+      "reason": "説明文は、攻撃を周囲15mの敵、「Technical Finish」の付与を自分と周囲30mの味方とし、その効果を「Damage bonus of Technical Finish」とする",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 16194,
+      "nameJa": "ダブル・テクニカルフィニッシュ",
+      "nameEn": "Double Technical Finish",
+      "ranges": [
+        {
+          "key": "primary",
+          "kinds": ["damage"]
+        },
+        {
+          "key": "party-buff",
+          "kinds": ["damageUp"]
+        }
+      ],
+      "reason": "説明文は、攻撃を周囲15mの敵、「Technical Finish」の付与を自分と周囲30mの味方とし、その効果を「Damage bonus of Technical Finish」とする",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 16195,
+      "nameJa": "トリプル・テクニカルフィニッシュ",
+      "nameEn": "Triple Technical Finish",
+      "ranges": [
+        {
+          "key": "primary",
+          "kinds": ["damage"]
+        },
+        {
+          "key": "party-buff",
+          "kinds": ["damageUp"]
+        }
+      ],
+      "reason": "説明文は、攻撃を周囲15mの敵、「Technical Finish」の付与を自分と周囲30mの味方とし、その効果を「Damage bonus of Technical Finish」とする",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 16196,
+      "nameJa": "クワッド・テクニカルフィニッシュ",
+      "nameEn": "Quadruple Technical Finish",
+      "ranges": [
+        {
+          "key": "primary",
+          "kinds": ["damage"]
+        },
+        {
+          "key": "party-buff",
+          "kinds": ["damageUp"]
+        }
+      ],
+      "reason": "説明文は、攻撃を周囲15mの敵、「Technical Finish」の付与を自分と周囲30mの味方とし、その効果を「Damage bonus of Technical Finish」とする",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 16536,
+      "nameJa": "テンパランス",
+      "nameEn": "Temperance",
+      "ranges": [
+        {
+          "key": "primary",
+          "kinds": ["healingPotencyUp"]
+        },
+        {
+          "key": "mitigation",
+          "kinds": ["damageTakenDown"]
+        }
+      ],
+      "reason": "説明文は、回復魔法の効果量の増加(20%)を自分、被ダメージの軽減を自分と周囲50mの味方とする",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 23273,
+      "nameJa": "玄結界",
+      "nameEn": "Chelonian Gate",
+      "ranges": [
+        {
+          "key": "primary",
+          "kinds": ["damageTakenDown"]
+        }
+      ],
+      "reason": "攻撃の記述は、変化先のアクション「Divine Cataract」のもの",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 24285,
+      "nameJa": "カルディア",
+      "nameEn": "Kardia",
+      "ranges": [
+        {
+          "key": "primary",
+          "kinds": ["heal"]
+        }
+      ],
+      "reason": "説明文は、選んだ味方か自分に「Kardion」を付けるとする。対象に選んだ相手が、後の攻撃魔法のたびに回復する",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 24294,
+      "nameJa": "ソーテリア",
+      "nameEn": "Soteria",
+      "ranges": [
+        {
+          "key": "primary",
+          "kinds": ["healingPotencyUp"]
+        }
+      ],
+      "reason": "説明文は、「Soteria」を4つ付け、1つごとに「Kardion」の回復力が上がるとする。自分に付き、自分の回復効果を高める",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 24318,
+      "nameJa": "プネウマ",
+      "nameEn": "Pneuma",
+      "ranges": [
+        {
+          "key": "primary",
+          "kinds": ["damage"]
+        },
+        {
+          "key": "heal",
+          "kinds": ["heal"]
+        }
+      ],
+      "reason": "説明文は、攻撃を直線上の敵、回復を自分と周囲20mの味方とする",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 24404,
+      "nameJa": "アルケインクレスト",
+      "nameEn": "Arcane Crest",
+      "ranges": [
+        {
+          "key": "primary",
+          "kinds": ["barrier"]
+        },
+        {
+          "key": "crest-of-time-returned",
+          "kinds": ["healOverTime"]
+        }
+      ],
+      "reason": "説明文は、バリアの「Crest of Time Borrowed」を自分、継続回復の「Crest of Time Returned」を周囲15mとする",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 25874,
+      "nameJa": "マクロコスモス",
+      "nameEn": "Macrocosmos",
+      "ranges": [
+        {
+          "key": "primary",
+          "kinds": ["damage"]
+        }
+      ],
+      "reason": "回復は、追加効果 Macrocosmos の終了時に発生する",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 34681,
+      "nameJa": "スタープリズム",
+      "nameEn": "Star Prism",
+      "ranges": [
+        {
+          "key": "primary",
+          "kinds": ["damage"]
+        },
+        {
+          "key": "heal",
+          "kinds": ["heal"]
+        }
+      ],
+      "reason": "説明文は、攻撃と、対象の周囲30mの味方の回復を分けて書く",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 36988,
+      "nameJa": "魔紋再設置",
+      "nameEn": "Retrace",
+      "ranges": [
+        {
+          "key": "primary",
+          "kinds": ["speedUp"]
+        }
+      ],
+      "relatedActionId": 3573,
+      "reason": "黒魔紋(3573)を別の場所に置き直すアクション。効果は黒魔紋の説明文「reduces spell cast time and recast time」による",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 32065,
+      "nameJa": "アイアンウィル解除",
+      "nameEn": "Release Iron Will",
+      "ranges": [
+        {
+          "key": "primary",
+          "kinds": ["enmityGenerationRelease"]
+        }
+      ],
+      "relatedActionId": 28,
+      "reason": "「Cancels the effect of Iron Will」。その効果が敵視の獲得量の増加であることは、アイアンウィル(28)の説明文「Significantly increases enmity generation」による",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 32066,
+      "nameJa": "ディフェンダー解除",
+      "nameEn": "Release Defiance",
+      "ranges": [
+        {
+          "key": "primary",
+          "kinds": ["enmityGenerationRelease"]
+        }
+      ],
+      "relatedActionId": 48,
+      "reason": "「Cancels the effect of Defiance」。その効果が敵視の獲得量の増加であることは、ディフェンダー(48)の説明文「Significantly increases enmity generation」による",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 32067,
+      "nameJa": "グリットスタンス解除",
+      "nameEn": "Release Grit",
+      "ranges": [
+        {
+          "key": "primary",
+          "kinds": ["enmityGenerationRelease"]
+        }
+      ],
+      "relatedActionId": 3629,
+      "reason": "「Cancels the effect of Grit」。その効果が敵視の獲得量の増加であることは、グリットスタンス(3629)の説明文「Significantly increases enmity generation」による",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 32068,
+      "nameJa": "ロイヤルガード解除",
+      "nameEn": "Release Royal Guard",
+      "ranges": [
+        {
+          "key": "primary",
+          "kinds": ["enmityGenerationRelease"]
+        }
+      ],
+      "relatedActionId": 16142,
+      "reason": "「Cancels the effect of Royal Guard」。その効果が敵視の獲得量の増加であることは、ロイヤルガード(16142)の説明文「Significantly increases enmity generation」による",
+      "gameVersion": "2026.11.25.0000.0000"
+    }
+  ],
+  "followUps": [
+    {
+      "actionId": 52,
+      "nameJa": "ウォークライ",
+      "nameEn": "Infuriate",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 16463, "evidence": "Chaotic Cyclone" },
+        { "actionId": 16465, "evidence": "Inner Chaos" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 3581,
+      "nameJa": "トランス・バハムート",
+      "nameEn": "Dreadwyrm Trance",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 25820, "evidence": "Astral Impulse" },
+        { "actionId": 25821, "evidence": "Astral Flare" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 7390,
+      "nameJa": "ブラッドデリリアム",
+      "nameEn": "Delirium",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 36928, "evidence": "Scarlet Delirium" },
+        { "actionId": 36931, "evidence": "Impalement" },
+        { "actionId": 7391, "evidence": "Quietus or Bloodspiller" },
+        { "actionId": 7392, "evidence": "Quietus or Bloodspiller" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 7403,
+      "nameJa": "天地人",
+      "nameEn": "Ten Chi Jin",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 36961, "evidence": "Tenri Jindo Ready" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 7414,
+      "nameJa": "バレルヒーター",
+      "nameEn": "Barrel Stabilizer",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 36982, "evidence": "Full Metal Machinist" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 7427,
+      "nameJa": "サモン・バハムート",
+      "nameEn": "Summon Bahamut",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 25820, "evidence": "Astral Impulse" },
+        { "actionId": 25821, "evidence": "Astral Flare" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 7499,
+      "nameJa": "明鏡止水",
+      "nameEn": "Meikyo Shisui",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 36965, "evidence": "Tendo" },
+        { "actionId": 36966, "evidence": "Tendo" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 7521,
+      "nameJa": "マナフィケーション",
+      "nameEn": "Manafication",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 7527, "evidence": "Enchanted Riposte" },
+        { "actionId": 7528, "evidence": "Enchanted Zwerchhau" },
+        { "actionId": 7529, "evidence": "Enchanted Redoublement" },
+        { "actionId": 7530, "evidence": "Enchanted Moulinet" },
+        { "actionId": 37002, "evidence": "Enchanted Moulinet Deux" },
+        { "actionId": 37003, "evidence": "Enchanted Moulinet Trois" },
+        { "actionId": 37007, "evidence": "Prefulgence Ready" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 7867,
+      "nameJa": "居合術",
+      "nameEn": "Iaijutsu",
+      "relation": "becomes",
+      "targets": [
+        { "actionId": 7489, "evidence": "Higanbana" },
+        { "actionId": 7488, "evidence": "Tenka Goken" },
+        { "actionId": 7487, "evidence": "Midare Setsugekka" },
+        { "actionId": 36965, "evidence": "Tendo Goken" },
+        { "actionId": 36966, "evidence": "Tendo Setsugekka" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 15997,
+      "nameJa": "スタンダードステップ",
+      "nameEn": "Standard Step",
+      "relation": "becomes",
+      "targets": [
+        { "actionId": 16003, "evidence": "Standard Finish" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 15998,
+      "nameJa": "テクニカルステップ",
+      "nameEn": "Technical Step",
+      "relation": "becomes",
+      "targets": [
+        { "actionId": 16004, "evidence": "Technical Finish" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 16013,
+      "nameJa": "フラリッシュ",
+      "nameEn": "Flourish",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 15991, "evidence": "Flourishing Symmetry" },
+        { "actionId": 15995, "evidence": "Flourishing Symmetry" },
+        { "actionId": 15992, "evidence": "Flourishing Flow" },
+        { "actionId": 15996, "evidence": "Flourishing Flow" },
+        { "actionId": 16009, "evidence": "Threefold Fan Dance" },
+        { "actionId": 25791, "evidence": "Fourfold Fan Dance" },
+        { "actionId": 36984, "evidence": "Finishing Move Ready" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 16155,
+      "nameJa": "コンティニュエーション",
+      "nameEn": "Continuation",
+      "relation": "becomes",
+      "targets": [
+        { "actionId": 16156, "evidence": "Jugular Rip" },
+        { "actionId": 16157, "evidence": "Abdomen Tear" },
+        { "actionId": 16158, "evidence": "Eye Gouge" },
+        { "actionId": 25759, "evidence": "Hypervelocity" },
+        { "actionId": 36936, "evidence": "Fated Brand" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 16164,
+      "nameJa": "ブラッドソイル",
+      "nameEn": "Bloodfest",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 36937, "evidence": "Ready to Reign" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 16482,
+      "nameJa": "意気衝天",
+      "nameEn": "Ikishoten",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 25781, "evidence": "Ogi Namikiri Ready" },
+        { "actionId": 36964, "evidence": "Zanshin Ready" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 16545,
+      "nameJa": "サモン・セラフィム",
+      "nameEn": "Summon Seraph",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 16548, "evidence": "Seraphic Veil" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 17215,
+      "nameJa": "サモン・エオス",
+      "nameEn": "Summon Eos",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 802, "evidence": "Embrace" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 24290,
+      "nameJa": "エウクラシア",
+      "nameEn": "Eukrasia",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 24293, "evidence": "Eukrasian Dosis" },
+        { "actionId": 24308, "evidence": "Eukrasian Dosis II" },
+        { "actionId": 24314, "evidence": "Eukrasian Dosis III" },
+        { "actionId": 37032, "evidence": "Eukrasian Dyskrasia" },
+        { "actionId": 24291, "evidence": "Eukrasian Diagnosis" },
+        { "actionId": 24292, "evidence": "Eukrasian Prognosis" },
+        { "actionId": 37034, "evidence": "Eukrasian Prognosis II" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 24387,
+      "nameJa": "ソウルソウ",
+      "nameEn": "Soulsow",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 24388, "evidence": "Harvest Moon" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 24394,
+      "nameJa": "レムールシュラウド",
+      "nameEn": "Enshroud",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 24395, "evidence": "Lemure Shroud" },
+        { "actionId": 24396, "evidence": "Lemure Shroud" },
+        { "actionId": 24397, "evidence": "Lemure Shroud" },
+        { "actionId": 24398, "evidence": "Lemure Shroud" },
+        { "actionId": 36969, "evidence": "Oblatio" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 25764,
+      "nameJa": "必殺技",
+      "nameEn": "Masterful Blitz",
+      "relation": "becomes",
+      "targets": [
+        { "actionId": 3545, "evidence": "Elixir Field" },
+        { "actionId": 36948, "evidence": "Elixir Burst" },
+        { "actionId": 25765, "evidence": "Celestial Revolution" },
+        { "actionId": 25882, "evidence": "Flint Strike" },
+        { "actionId": 25768, "evidence": "Rising Phoenix" },
+        { "actionId": 3543, "evidence": "Tornado Kick" },
+        { "actionId": 25769, "evidence": "Phantom Rush" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 25822,
+      "nameJa": "アストラルフロウ",
+      "nameEn": "Astral Flow",
+      "relation": "becomes",
+      "targets": [
+        { "actionId": 3582, "evidence": "Deathflare" },
+        { "actionId": 36996, "evidence": "Sunflare" },
+        { "actionId": 25830, "evidence": "Rekindle" },
+        { "actionId": 25835, "evidence": "Crimson Cyclone" },
+        { "actionId": 25836, "evidence": "Mountain Buster" },
+        { "actionId": 25837, "evidence": "Slipstream" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 25831,
+      "nameJa": "サモン・フェニックス",
+      "nameEn": "Summon Phoenix",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 16514, "evidence": "Fountain of Fire" },
+        { "actionId": 16515, "evidence": "Brand of Purgatory" },
+        { "actionId": 16517, "evidence": "Everlasting Flight" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 34647,
+      "nameJa": "蛇の霊気",
+      "nameEn": "Serpent's Ire",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 34626, "evidence": "Ready to Reawaken" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 34674,
+      "nameJa": "イマジンハンマー",
+      "nameEn": "Striking Muse",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 34678, "evidence": "Hammer Time" },
+        { "actionId": 34679, "evidence": "Hammer Time" },
+        { "actionId": 34680, "evidence": "Hammer Time" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 34683,
+      "nameJa": "サブトラクティブパレット",
+      "nameEn": "Subtractive Palette",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 34653, "evidence": "Subtractive Palette" },
+        { "actionId": 34659, "evidence": "Subtractive Palette" },
+        { "actionId": 34663, "evidence": "Monochrome Tones" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 35347,
+      "nameJa": "イマジンアニマル",
+      "nameEn": "Living Muse",
+      "relation": "becomes",
+      "targets": [
+        { "actionId": 34670, "evidence": "Pom Muse" },
+        { "actionId": 34671, "evidence": "Winged Muse" },
+        { "actionId": 34672, "evidence": "Clawed Muse" },
+        { "actionId": 34673, "evidence": "Fanged Muse" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 35348,
+      "nameJa": "イマジンウェポン",
+      "nameEn": "Steel Muse",
+      "relation": "becomes",
+      "targets": [
+        { "actionId": 34674, "evidence": "Striking Muse" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 35349,
+      "nameJa": "イマジンスケープ",
+      "nameEn": "Scenic Muse",
+      "relation": "becomes",
+      "targets": [
+        { "actionId": 34675, "evidence": "Starry Muse" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 35920,
+      "nameJa": "蛇尾術",
+      "nameEn": "Serpent's Tail",
+      "relation": "becomes",
+      "targets": [
+        { "actionId": 34634, "evidence": "Death Rattle" },
+        { "actionId": 34635, "evidence": "Last Lash" },
+        { "actionId": 34640, "evidence": "First Legacy" },
+        { "actionId": 34641, "evidence": "Second Legacy" },
+        { "actionId": 34642, "evidence": "Third Legacy" },
+        { "actionId": 34643, "evidence": "Fourth Legacy" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 35921,
+      "nameJa": "双牙連術",
+      "nameEn": "Twinfang",
+      "relation": "becomes",
+      "targets": [
+        { "actionId": 34636, "evidence": "Twinfang Bite" },
+        { "actionId": 34638, "evidence": "Twinfang Thresh" },
+        { "actionId": 34644, "evidence": "Uncoiled Twinfang" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 35922,
+      "nameJa": "双牙乱術",
+      "nameEn": "Twinblood",
+      "relation": "becomes",
+      "targets": [
+        { "actionId": 34637, "evidence": "Twinblood Bite" },
+        { "actionId": 34639, "evidence": "Twinblood Thresh" },
+        { "actionId": 34645, "evidence": "Uncoiled Twinblood" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 36992,
+      "nameJa": "サモン・ソルバハムート",
+      "nameEn": "Summon Solar Bahamut",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 36994, "evidence": "Umbral Impulse" },
+        { "actionId": 36995, "evidence": "Umbral Flare" },
+        { "actionId": 36997, "evidence": "Refulgent Lux" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 37019,
+      "nameJa": "プレイI",
+      "nameEn": "Play I",
+      "relation": "becomes",
+      "targets": [
+        { "actionId": 37023, "evidence": "The Balance" },
+        { "actionId": 37026, "evidence": "The Spear" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 37020,
+      "nameJa": "プレイII",
+      "nameEn": "Play II",
+      "relation": "becomes",
+      "targets": [
+        { "actionId": 37024, "evidence": "The Arrow" },
+        { "actionId": 37027, "evidence": "The Bole" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 37021,
+      "nameJa": "プレイIII",
+      "nameEn": "Play III",
+      "relation": "becomes",
+      "targets": [
+        { "actionId": 37025, "evidence": "The Spire" },
+        { "actionId": 37028, "evidence": "The Ewer" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 37022,
+      "nameJa": "マイナーアルカナ",
+      "nameEn": "Minor Arcana",
+      "relation": "becomes",
+      "targets": [
+        { "actionId": 7444, "evidence": "Lord of Crowns" },
+        { "actionId": 7445, "evidence": "Lady of Crowns" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 44886,
+      "nameJa": "魔獣技",
+      "nameEn": "Beast Mode",
+      "relation": "becomes",
+      "targets": [
+        { "actionId": 44896, "evidence": "Beast Kinship Effect" },
+        { "actionId": 44897, "evidence": "Vile Kinship Effect" },
+        { "actionId": 44898, "evidence": "Cloud Kinship Effect" },
+        { "actionId": 44899, "evidence": "Seed Kinship Effect" },
+        { "actionId": 44900, "evidence": "Wave Kinship Effect" },
+        { "actionId": 44901, "evidence": "Scale Kinship Effect" },
+        { "actionId": 44902, "evidence": "Soul Kinship Effect" },
+        { "actionId": 44903, "evidence": "Ash Kinship Effect" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 44895,
+      "nameJa": "かりる",
+      "nameEn": "Borrow",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 44896, "evidence": "Beast Kinship" },
+        { "actionId": 44897, "evidence": "Vile Kinship" },
+        { "actionId": 44898, "evidence": "Cloud Kinship" },
+        { "actionId": 44899, "evidence": "Seed Kinship" },
+        { "actionId": 44900, "evidence": "Wave Kinship" },
+        { "actionId": 44901, "evidence": "Scale Kinship" },
+        { "actionId": 44902, "evidence": "Soul Kinship" },
+        { "actionId": 44903, "evidence": "Ash Kinship" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 47238,
+      "nameJa": "かりる",
+      "nameEn": "Borrow",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 44896, "evidence": "Beastskin" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 47239,
+      "nameJa": "かりる",
+      "nameEn": "Borrow",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 44897, "evidence": "Vileskin" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 47240,
+      "nameJa": "かりる",
+      "nameEn": "Borrow",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 44898, "evidence": "Cloud Skim" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 47241,
+      "nameJa": "かりる",
+      "nameEn": "Borrow",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 44899, "evidence": "Seedsower" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 47242,
+      "nameJa": "かりる",
+      "nameEn": "Borrow",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 44900, "evidence": "Quelling Wave" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 47243,
+      "nameJa": "かりる",
+      "nameEn": "Borrow",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 44901, "evidence": "Scaleskin" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 47244,
+      "nameJa": "かりる",
+      "nameEn": "Borrow",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 44902, "evidence": "Soul Crush" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 47245,
+      "nameJa": "かりる",
+      "nameEn": "Borrow",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 44903, "evidence": "Scouring Ash" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 7389,
+      "nameJa": "原初の解放",
+      "nameEn": "Inner Release",
+      "relation": "enables",
+      "targets": [
+        { "actionId": 3549, "evidence": "Fell Cleave" },
+        { "actionId": 3550, "evidence": "Decimate" },
+        { "actionId": 25753, "evidence": "Primal Rend" },
+        { "actionId": 36924, "evidence": "Primal Wrath" }
+      ],
+      "gameVersion": "2026.11.25.0000.0000"
+    }
+  ],
+  "intentionallyPlain": [
+    {
+      "actionId": 15999,
+      "nameJa": "薔薇のアンボワテ",
+      "nameEn": "Emboite",
+      "reason": "踊りの途中で使うステップ。スタンダードフィニッシュとテクニカルフィニッシュの威力を上げるが、専用の表示は付けない",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 16000,
+      "nameJa": "小鳥のアントルシャ",
+      "nameEn": "Entrechat",
+      "reason": "踊りの途中で使うステップ。スタンダードフィニッシュとテクニカルフィニッシュの威力を上げるが、専用の表示は付けない",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 16001,
+      "nameJa": "緑葉のジュテ",
+      "nameEn": "Jete",
+      "reason": "踊りの途中で使うステップ。スタンダードフィニッシュとテクニカルフィニッシュの威力を上げるが、専用の表示は付けない",
+      "gameVersion": "2026.11.25.0000.0000"
+    },
+    {
+      "actionId": 16002,
+      "nameJa": "金冠のピルエッテ",
+      "nameEn": "Pirouette",
+      "reason": "踊りの途中で使うステップ。スタンダードフィニッシュとテクニカルフィニッシュの威力を上げるが、専用の表示は付けない",
+      "gameVersion": "2026.11.25.0000.0000"
+    }
+  ],
+  "petMovements": [
+    {
+      "actionId": 17206,
+      "nameJa": "クイーン・ローラーダッシュ",
+      "nameEn": "Roller Dash",
+      "reason": "「Rushes target」の主語はオートマトン・クイーン。自分は動かない",
+      "gameVersion": "2026.11.25.0000.0000"
+    }
+  ]
+}

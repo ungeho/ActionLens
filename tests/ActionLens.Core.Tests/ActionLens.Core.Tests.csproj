@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <!-- 設定の保存・読み込みを、Dalamud と同じ Json.NET で確かめる(テスト専用)。 -->
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+    <ProjectReference Include="..\..\src\ActionLens.Core\ActionLens.Core.csproj" />
+    <!-- 自作の文型。公開用のテストデータを作るツールと共通。 -->
+    <Compile Include="..\..\tools\Shared\TestDescriptions.cs" LinkBase="Shared" />
+    <Compile Include="..\..\tools\Shared\TestDescriptionTemplates.cs" LinkBase="Shared" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "2026.11.25.0000.0000",
+  "levels": [
+    {
+      "level": 70,
+      "main": 292,
+      "sub": 364,
+      "divisor": 900,
+      "coefficient": 120,
+      "basis": "publicSource",
+      "source": "Character Panel Refined(0e4b68c)は Lv70〜79 を 120 で一定とする。測定したのは Lv76 だけ"
+    },
+    {
+      "level": 71,
+      "main": 296,
+      "sub": 365,
+      "divisor": 940,
+      "coefficient": 120,
+      "basis": "publicSource",
+      "source": "Character Panel Refined(0e4b68c)は Lv70〜79 を 120 で一定とする。測定したのは Lv76 だけ"
+    },
+    {
+      "level": 72,
+      "main": 300,
+      "sub": 366,
+      "divisor": 980,
+      "coefficient": 120,
+      "basis": "publicSource",
+      "source": "Character Panel Refined(0e4b68c)は Lv70〜79 を 120 で一定とする。測定したのは Lv76 だけ"
+    },
+    {
+      "level": 73,
+      "main": 305,
+      "sub": 367,
+      "divisor": 1020,
+      "coefficient": 120,
+      "basis": "publicSource",
+      "source": "Character Panel Refined(0e4b68c)は Lv70〜79 を 120 で一定とする。測定したのは Lv76 だけ"
+    },
+    {
+      "level": 74,
+      "main": 310,
+      "sub": 368,
+      "divisor": 1060,
+      "coefficient": 120,
+      "basis": "publicSource",
+      "source": "Character Panel Refined(0e4b68c)は Lv70〜79 を 120 で一定とする。測定したのは Lv76 だけ"
+    },
+    {
+      "level": 75,
+      "main": 315,
+      "sub": 370,
+      "divisor": 1100,
+      "coefficient": 120,
+      "basis": "publicSource",
+      "source": "Character Panel Refined(0e4b68c)は Lv70〜79 を 120 で一定とする。測定したのは Lv76 だけ"
+    },
+    {
+      "level": 76,
+      "main": 320,
+      "sub": 372,
+      "divisor": 1140,
+      "coefficient": 120,
+      "basis": "measured",
+      "source": "docs/継続効果の検証記録.md 第14章。公開資料の 120 のままで、白魔道士の20件と矛盾しない(許される範囲は 119.2〜120.3)"
+    },
+    {
+      "level": 77,
+      "main": 325,
+      "sub": 374,
+      "divisor": 1180,
+      "coefficient": 120,
+      "basis": "publicSource",
+      "source": "Character Panel Refined(0e4b68c)は Lv70〜79 を 120 で一定とする。測定したのは Lv76 だけ"
+    },
+    {
+      "level": 78,
+      "main": 330,
+      "sub": 376,
+      "divisor": 1220,
+      "coefficient": 120,
+      "basis": "publicSource",
+      "source": "Character Panel Refined(0e4b68c)は Lv70〜79 を 120 で一定とする。測定したのは Lv76 だけ"
+    },
+    {
+      "level": 79,
+      "main": 335,
+      "sub": 378,
+      "divisor": 1260,
+      "coefficient": 120,
+      "basis": "publicSource",
+      "source": "Character Panel Refined(0e4b68c)は Lv70〜79 を 120 で一定とする。測定したのは Lv76 だけ"
+    },
+    {
+      "level": 90,
+      "main": 390,
+      "sub": 400,
+      "divisor": 1900,
+      "coefficient": 146.4,
+      "basis": "measured",
+      "source": "docs/HP換算の推定.md 13.8〜13.10。白魔道士のケアル41件(シラディハ水道とハーム島、MND 809〜3372)と矛盾しない暫定値(主能力値の基準 390 で、どの計算の仕方でも入る範囲は 146.14〜146.6)。主能力値の基準 390 は公開資料の値で未検証。副能力値の基準と除数はゲームデータ"
+    },
+    {
+      "level": 100,
+      "main": 440,
+      "sub": 420,
+      "divisor": 2780,
+      "coefficient": 179.25,
+      "basis": "measured",
+      "source": "docs/継続効果の検証記録.md 第12〜17章。7ジョブの実測と矛盾しない暫定値(直接回復から許される範囲は約179.0〜179.5)。公開資料の 170.8 は実測と合わない"
+    }
+  ],
+  "verified": [
+    {
+      "classJobId": 40,
+      "level": 100,
+      "actor": "player",
+      "kinds": [
+        "directHeal",
+        "attachedHeal"
+      ],
+      "observations": 109,
+      "source": "docs/継続効果の検証記録.md 第10・12章(ドルオコレ、ケーラコレ、ピュシスII。3つの装備条件)"
+    },
+    {
+      "classJobId": 24,
+      "level": 100,
+      "actor": "player",
+      "kinds": [
+        "directHeal",
+        "attachedHeal",
+        "groundHeal"
+      ],
+      "observations": 135,
+      "source": "docs/継続効果の検証記録.md 第13・14章(ケアル、リジェネ、アサイラム)"
+    },
+    {
+      "classJobId": 24,
+      "level": 76,
+      "actor": "player",
+      "kinds": [
+        "directHeal",
+        "attachedHeal",
+        "groundHeal"
+      ],
+      "observations": 20,
+      "source": "docs/継続効果の検証記録.md 第14章(レベルシンク。ケアル、リジェネ、アサイラム)"
+    },
+    {
+      "classJobId": 24,
+      "level": 90,
+      "actor": "player",
+      "kinds": [
+        "directHeal"
+      ],
+      "observations": 41,
+      "source": "docs/HP換算の推定.md 13.8〜13.10(レベルシンク。ケアルだけ。MND 809〜3372。継続回復・設置型・バリアは測っていない)"
+    },
+    {
+      "classJobId": 28,
+      "level": 100,
+      "actor": "player",
+      "kinds": [
+        "directHeal",
+        "groundHeal"
+      ],
+      "observations": 41,
+      "source": "docs/継続効果の検証記録.md 第15・16章(生命活性法、野戦治療の陣)"
+    },
+    {
+      "classJobId": 28,
+      "level": 100,
+      "actor": "faerie",
+      "kinds": [
+        "directHeal",
+        "attachedHeal"
+      ],
+      "observations": 43,
+      "source": "docs/継続効果の検証記録.md 第15・16章(フェイブレッシング、光の囁き。2つの装備条件、ソロ)"
+    },
+    {
+      "classJobId": 19,
+      "level": 100,
+      "actor": "player",
+      "kinds": [
+        "directHeal"
+      ],
+      "observations": 11,
+      "source": "docs/継続効果の検証記録.md 第17章(クレメンシー)"
+    },
+    {
+      "classJobId": 20,
+      "level": 100,
+      "actor": "player",
+      "kinds": [
+        "directHeal"
+      ],
+      "observations": 2,
+      "source": "docs/継続効果の検証記録.md 第17章(内丹)"
+    },
+    {
+      "classJobId": 23,
+      "level": 100,
+      "actor": "player",
+      "kinds": [
+        "directHeal"
+      ],
+      "observations": 1,
+      "source": "docs/継続効果の検証記録.md 第17章(内丹。クリティカル1件だけ)"
+    },
+    {
+      "classJobId": 35,
+      "level": 100,
+      "actor": "player",
+      "kinds": [
+        "directHeal"
+      ],
+      "observations": 10,
+      "source": "docs/継続効果の検証記録.md 第17章(ヴァルケアル)"
+    }
+  ],
+  "actors": [
+    {
+      "actionId": 802,
+      "nameJa": "光の癒し",
+      "nameEn": "Embrace",
+      "actor": "faerie",
+      "basis": "assumed",
+      "source": "ペット専用のアクション(ホットバーに登録できない)"
+    },
+    {
+      "actionId": 16544,
+      "nameJa": "フェイブレッシング",
+      "nameEn": "Fey Blessing",
+      "actor": "faerie",
+      "basis": "measured",
+      "source": "docs/継続効果の検証記録.md 第15・16章"
+    },
+    {
+      "actionId": 16547,
+      "nameJa": "コンソレイション",
+      "nameEn": "Consolation",
+      "actor": "seraph",
+      "basis": "assumed",
+      "source": "ペット専用のアクション(ホットバーに登録できない)"
+    },
+    {
+      "actionId": 16548,
+      "nameJa": "セラフィックヴェール",
+      "nameEn": "Seraphic Veil",
+      "actor": "seraph",
+      "basis": "assumed",
+      "source": "ペット専用のアクション(ホットバーに登録できない)"
+    },
+    {
+      "actionId": 7439,
+      "nameJa": "アーサリースター",
+      "nameEn": "Earthly Star",
+      "actor": "unknown",
+      "basis": "assumed",
+      "source": "設置物や召喚獣が実行するとみられるが、誰の能力値で計算されるか未検証"
+    },
+    {
+      "actionId": 8324,
+      "nameJa": "ステラデトネーション",
+      "nameEn": "Stellar Detonation",
+      "actor": "unknown",
+      "basis": "assumed",
+      "source": "設置物や召喚獣が実行するとみられるが、誰の能力値で計算されるか未検証"
+    },
+    {
+      "actionId": 25862,
+      "nameJa": "リタージー・オブ・ベル",
+      "nameEn": "Liturgy of the Bell",
+      "actor": "player",
+      "basis": "measured",
+      "source": "ACT ログ(2026-12-14、オカルトクレセント、ほかの白魔道士4人)で、被弾時の回復が同じ所有者の本人の回復の 0.963〜1.021 倍(11回)、終了時が 0.965〜1.036 倍(8回)。所有者ごとの能力値の差に付いてくるので、所有者本人の能力値と特性で計算する。設置物固有の補正は未確定。docs/HP換算の推定.md 第10章"
+    },
+    {
+      "actionId": 28509,
+      "nameJa": "リタージー・オブ・ベル",
+      "nameEn": "Liturgy of the Bell",
+      "actor": "player",
+      "basis": "measured",
+      "source": "ACT ログ(2026-12-14、オカルトクレセント、ほかの白魔道士4人)で、被弾時の回復が同じ所有者の本人の回復の 0.963〜1.021 倍(11回)、終了時が 0.965〜1.036 倍(8回)。所有者ごとの能力値の差に付いてくるので、所有者本人の能力値と特性で計算する。設置物固有の補正は未確定。docs/HP換算の推定.md 第10章"
+    },
+    {
+      "actionId": 25830,
+      "nameJa": "再生の炎",
+      "nameEn": "Rekindle",
+      "actor": "unknown",
+      "basis": "assumed",
+      "source": "設置物や召喚獣が実行するとみられるが、誰の能力値で計算されるか未検証"
+    }
+  ],
+  "stackedHeals": [
+    {
+      "actionId": 25862,
+      "nameJa": "リタージー・オブ・ベル",
+      "triggeredPotency": 400,
+      "stacks": 5,
+      "potencyPerRemainingStack": 200,
+      "observedRatioMinimum": 0.963,
+      "observedRatioMaximum": 1.036,
+      "basis": "measured",
+      "source": "回復力と回数は説明文。比は ACT ログ(2026-12-14)の本人の回復に対する実測範囲で、将来の回復量を保証する範囲ではない。docs/HP換算の推定.md 第10章"
+    },
+    {
+      "actionId": 28509,
+      "nameJa": "リタージー・オブ・ベル",
+      "triggeredPotency": 400,
+      "stacks": 5,
+      "potencyPerRemainingStack": 200,
+      "observedRatioMinimum": 0.963,
+      "observedRatioMaximum": 1.036,
+      "basis": "measured",
+      "source": "回復力と回数は説明文。比は ACT ログ(2026-12-14)の本人の回復に対する実測範囲で、将来の回復量を保証する範囲ではない。docs/HP換算の推定.md 第10章"
+    }
+  ]
+}

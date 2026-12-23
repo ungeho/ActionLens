@@ -1,0 +1,12 @@
+# 改行は LF に統一する(Windows の core.autocrlf の設定によらない)。
+* text=auto eol=lf
+
+# NuGet が Windows で CRLF で書き出すロックファイルは、書き直しのたびに差分が出ないよう CRLF のままにする。
+packages.lock.json text eol=crlf
+
+# バイナリ(今は含まない。将来の追加に備える)
+*.png binary
+*.jpg binary
+*.ico binary
+*.dll binary
+*.zip binary

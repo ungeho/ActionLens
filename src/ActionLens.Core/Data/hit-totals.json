@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "actions": [
+    {
+      "actionId": 3643,
+      "hits": 3,
+      "expectedLines": [
+        "Delivers a threefold attack with a potency of 510.",
+        "Delivers a threefold attack with a potency of 540."
+      ],
+      "evidence": "外部資料が、アビサルドレイン(威力240)は3体でこの技の威力を上回るとする。合計なら 480 < 510・540 < 720 で一致し、1回分なら7体以上が必要で一致しない。1回分の威力を書くほかの多段攻撃と違い、英語の説明文に each hit がなく、日本語の説明文に回数の記載がない。さらに、既存のACTログ(Lv100、5回使用)では、1回の使用が1件のダメージとして記録され、クリティカルなどを除いた4回の平均は威力1あたり約55で、ブラッドスピラー、レッドデリリアム、漆黒の剣の約53〜54に近い。バフの違いは補正していない。",
+      "sources": [
+        "https://www.thebalanceffxiv.com/jobs/tanks/dark-knight/leveling-guide/ (Patch 7.5, 2026-08-14 更新。2026-12-20 に確認)",
+        "ActionTransient 3643 (2026.11.25.0000.0000、日英)",
+        "ローカルのACTログの集計(1人分。リポジトリには含めない)"
+      ]
+    }
+  ],
+  "grants": [
+    {
+      "sourceActionId": 107,
+      "hits": 3,
+      "actionIds": [98, 7409],
+      "evidence": "乱れ撃ちの英語の説明文が、効果中に実行したストレートショット(Lv70からリフルジェントアロー)は「will strike the selected target three times」とし、日本語の説明文も「3回分のダメージを与える」とする。1回あたりの威力は、その技の説明文の威力(どちらの言語にも、効果中の威力の記載はない)。乱れ撃ちを習得するレベルで、その説明文が技の英語名と回数を書く場合だけに使う。ゲーム内のダメージの記録とは照合していない。",
+      "sources": [
+        "ActionTransient 107, 98, 7409 (2026.11.25.0000.0000、日英、Lv38〜100)"
+      ]
+    }
+  ]
+}

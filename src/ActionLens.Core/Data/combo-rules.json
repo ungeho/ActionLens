@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "resources": [
+    {"id": "mp", "patterns": ["Restores MP"]},
+    {"id": "beast", "patterns": ["Increases Beast Gauge by {n}"]},
+    {"id": "ninki", "patterns": ["Increases Ninki Gauge by {n}"]},
+    {"id": "heat", "patterns": ["Increases Heat Gauge by {n}"]},
+    {"id": "battery", "patterns": ["Increases Battery Gauge by {n}"]},
+    {"id": "blood", "patterns": ["Increases Blood Gauge by {n}"]},
+    {"id": "kenki", "patterns": ["Increases Kenki Gauge by {n}"]},
+    {"id": "soul", "patterns": ["Increases Soul Gauge by {n}"]},
+    {"id": "serpent", "patterns": ["Increases Serpent Offerings Gauge by {n}"]},
+    {"id": "palette", "patterns": ["Increases Palette Gauge by {n}"]},
+    {"id": "blackMana", "patterns": ["Increases Black Mana by {n}", "Increases both Black Mana and White Mana by {n}"]},
+    {"id": "whiteMana", "patterns": ["Increases White Mana by {n}", "Increases both Black Mana and White Mana by {n}"]},
+    {"id": "firstminds", "patterns": ["Sharpens the Firstminds' Focus by {n}"]},
+    {"id": "cartridge", "patterns": ["Adds a Cartridge to your Powder Gauge"], "amount": 1},
+    {"id": "getsu", "patterns": ["Grants Getsu"], "amount": 1},
+    {"id": "ka", "patterns": ["Grants Ka"], "amount": 1},
+    {"id": "setsu", "patterns": ["Grants Setsu"], "amount": 1},
+    {"id": "manaStack", "patterns": ["Grants a Mana Stack"], "amount": 1},
+    {"id": "meditation", "patterns": ["Grants a stack of Meditation, up to a maximum of 3"], "amount": 1},
+    {"id": "whitePaint", "patterns": ["Grants White Paint"], "amount": 1},
+    {
+      "id": "rattlingCoil",
+      "patterns": ["Grants a Rattling Coil, up to a maximum of 3", "Grants a Rattling Coil, up to a maximum of 2"],
+      "amount": 1
+    }
+  ],
+  "effects": [
+    {"id": "surgingTempest", "statusId": 2677, "name": "Surging Tempest", "kind": "buff"},
+    {"id": "powerSurge", "statusId": 2720, "name": "Power Surge", "kind": "buff"},
+    {"id": "fugetsu", "statusId": 1298, "name": "Fugetsu", "kind": "buff"},
+    {"id": "fuka", "statusId": 1299, "name": "Fuka", "kind": "buff"},
+    {"id": "huntersInstinct", "statusId": 3668, "name": "Hunter's Instinct", "kind": "buff"},
+    {"id": "swiftscaled", "statusId": 3669, "name": "Swiftscaled", "kind": "buff"},
+    {"id": "divineMight", "statusId": 2673, "name": "Divine Might", "kind": "enabler"},
+    {"id": "requiescat", "statusId": 1368, "name": "Requiescat", "kind": "enabler"},
+    {"id": "barrage", "statusId": 128, "name": "Barrage", "kind": "enabler"},
+    {"id": "atonementReady", "statusId": 1902, "name": "Atonement Ready", "kind": "enabler"},
+    {"id": "draconianFire", "statusId": 1863, "name": "Draconian Fire", "kind": "enabler"},
+    {"id": "silkenSymmetry", "statusId": 2693, "name": "Silken Symmetry", "kind": "proc"},
+    {"id": "silkenFlow", "statusId": 2694, "name": "Silken Flow", "kind": "proc"},
+    {"id": "verfireReady", "statusId": 1234, "name": "Verfire Ready", "kind": "proc"},
+    {"id": "verstoneReady", "statusId": 1235, "name": "Verstone Ready", "kind": "proc"}
+  ],
+  "rules": [
+    {
+      "id": "pld-basic",
+      "job": 19,
+      "kind": "basic",
+      "minLevel": 6,
+      "single": [{"segments": [{"steps": [{"series": [9]}, {"series": [15]}, {"series": [21, 3539]}]}]}],
+      "area": [{"segments": [{"steps": [{"series": [7381]}, {"series": [16457]}]}]}],
+      "evidence": "コンボ元の列と「Combo Action」の行"
+    },
+    {
+      "id": "pld-granted",
+      "job": 19,
+      "kind": "extended",
+      "minLevel": 72,
+      "single": [
+        {
+          "segments": [
+            {"steps": [{"series": [9]}, {"series": [15]}, {"series": [21, 3539]}]},
+            {"minLevel": 76, "steps": [{"series": [16460]}, {"series": [36918]}, {"series": [36919]}]},
+            {"steps": [{"series": [7384], "state": "Divine Might"}]}
+          ]
+        }
+      ],
+      "area": [
+        {
+          "segments": [{"steps": [{"series": [7381]}, {"series": [16457]}]}, {"steps": [{"series": [16458], "state": "Divine Might"}]}]
+        }
+      ],
+      "assumptions": ["grantedIncluded"],
+      "evidence": "コンボの完走が、ロイエ実行可と神聖魔法効果アップを付与する(Combo Bonus の行)。1回の完走で使える分だけを加えた"
+    },
+    {
+      "id": "mnk-forms",
+      "job": 20,
+      "kind": "basic",
+      "minLevel": 45,
+      "single": [
+        {
+          "maxLevel": 49,
+          "segments": [
+            {"steps": [{"series": [53]}, {"series": [61]}, {"series": [66]}]},
+            {
+              "steps": [
+                {"series": [53]},
+                {"series": [54, 36946], "state": "Raptor's Fury"},
+                {"series": [56, 36947], "state": "Coeurl's Fury"}
+              ]
+            },
+            {"steps": [{"series": [53]}, {"series": [61]}, {"series": [56, 36947], "state": "Coeurl's Fury"}]},
+            {"steps": [{"series": [53]}, {"series": [54, 36946], "state": "Raptor's Fury"}, {"series": [66]}]},
+            {"steps": [{"series": [53]}, {"series": [61]}, {"series": [56, 36947], "state": "Coeurl's Fury"}]},
+            {
+              "steps": [
+                {"series": [53]},
+                {"series": [54, 36946], "state": "Raptor's Fury"},
+                {"series": [56, 36947], "state": "Coeurl's Fury"}
+              ]
+            }
+          ]
+        },
+        {
+          "minLevel": 50,
+          "segments": [
+            {"steps": [{"series": [74]}, {"series": [61]}, {"series": [66]}]},
+            {
+              "steps": [
+                {"series": [53, 36945], "state": "Opo-opo's Fury"},
+                {"series": [54, 36946], "state": "Raptor's Fury"},
+                {"series": [56, 36947], "state": "Coeurl's Fury"}
+              ]
+            },
+            {"steps": [{"series": [74]}, {"series": [61]}, {"series": [56, 36947], "state": "Coeurl's Fury"}]},
+            {
+              "steps": [
+                {"series": [53, 36945], "state": "Opo-opo's Fury"},
+                {"series": [54, 36946], "state": "Raptor's Fury"},
+                {"series": [66]}
+              ]
+            },
+            {"steps": [{"series": [74]}, {"series": [61]}, {"series": [56, 36947], "state": "Coeurl's Fury"}]},
+            {
+              "steps": [
+                {"series": [53, 36945], "state": "Opo-opo's Fury"},
+                {"series": [54, 36946], "state": "Raptor's Fury"},
+                {"series": [56, 36947], "state": "Coeurl's Fury"}
+              ]
+            }
+          ]
+        }
+      ],
+      "area": [{"segments": [{"steps": [{"series": [62, 25767], "state": "Opo-opo Form"}, {"series": [16473]}, {"series": [70]}]}]}],
+      "assumptions": ["steadyCycle"],
+      "evidence": "型の順番(壱→弐→参)は、説明文の使用条件と型の変化の行。功力は付与した数だけ使うので、壱・弐の型は2手、参の型は3手で元に戻り、6周で全体がそろう"
+    },
+    {
+      "id": "war-basic",
+      "job": 21,
+      "kind": "basic",
+      "minLevel": 10,
+      "single": [
+        {"segments": [{"steps": [{"series": [31]}, {"series": [37]}, {"series": [42]}]}]},
+        {"minLevel": 50, "segments": [{"steps": [{"series": [31]}, {"series": [37]}, {"series": [45]}]}]}
+      ],
+      "area": [{"segments": [{"steps": [{"series": [41]}, {"series": [16462]}]}]}],
+      "evidence": "コンボ元の列と「Combo Action」の行。3段目は2通りに分かれる"
+    },
+    {
+      "id": "drg-basic",
+      "job": 22,
+      "kind": "basic",
+      "minLevel": 40,
+      "single": [
+        {
+          "segments": [
+            {
+              "steps": [{"series": [75, 16479]}, {"series": [78, 36954]}, {"series": [84, 25771]}, {"series": [3554]}, {"series": [36952]}]
+            }
+          ]
+        },
+        {
+          "segments": [
+            {
+              "steps": [{"series": [75, 16479]}, {"series": [87, 36955]}, {"series": [88, 25772]}, {"series": [3556]}, {"series": [36952]}]
+            }
+          ]
+        }
+      ],
+      "area": [{"segments": [{"steps": [{"series": [86, 25770]}, {"series": [7397]}, {"series": [16477]}]}]}],
+      "assumptions": ["previousCombo"],
+      "alsoShowOn": [75, 86],
+      "evidence": "コンボ元の列と「Combo Action」の行。2段目で2通りに分かれる。竜眼雷電と竜眼蒼穹は、直前のコンボの完走で付く竜眼の効果中に使う"
+    },
+    {
+      "id": "nin-basic",
+      "job": 30,
+      "kind": "basic",
+      "minLevel": 38,
+      "single": [
+        {"maxLevel": 53, "segments": [{"steps": [{"series": [2240]}, {"series": [2242]}, {"series": [2255]}]}]},
+        {
+          "minLevel": 54,
+          "segments": [
+            {"steps": [{"series": [2240]}, {"series": [2242]}, {"series": [3563]}]},
+            {"count": 2, "steps": [{"series": [2240]}, {"series": [2242]}, {"series": [2255], "bonus": "Kazematoi"}]}
+          ]
+        }
+      ],
+      "area": [{"segments": [{"steps": [{"series": [2254]}, {"series": [16488]}]}]}],
+      "assumptions": ["steadyCycle"],
+      "evidence": "コンボ元の列と「Combo Action」の行。強甲破点突が付与する風纏は2スタックなので、旋風刃2回で使い切る",
+      "gauge": {"resource": "ninki", "costPattern": "Ninki Gauge Cost: {n}", "spenderKind": "ability", "spenders": [{"series": [7402]}, {"series": [7401]}]},
+      "extras": [{"series": [25776], "requires": 2270}],
+      "nearTie": true
+    },
+    {
+      "id": "mch-basic",
+      "job": 31,
+      "kind": "basic",
+      "minLevel": 18,
+      "single": [{"segments": [{"steps": [{"series": [2866, 7411]}, {"series": [2868, 7412]}, {"series": [2873, 7413]}]}]}],
+      "area": [{"segments": [{"steps": [{"series": [2870, 25786]}]}]}],
+      "evidence": "コンボ元の列と「Combo Action」の行。範囲は1手で、コンボがない"
+    },
+    {
+      "id": "drk-basic",
+      "job": 32,
+      "kind": "basic",
+      "minLevel": 6,
+      "single": [{"segments": [{"steps": [{"series": [3617]}, {"series": [3623]}, {"series": [3632]}]}]}],
+      "area": [{"segments": [{"steps": [{"series": [3621]}, {"series": [16468]}]}]}],
+      "evidence": "コンボ元の列と「Combo Action」の行",
+      "gauge": {"resource": "blood", "costPattern": "Blood Gauge Cost: {n}", "spenders": [{"series": [7392]}, {"series": [7391]}]}
+    },
+    {
+      "id": "drk-delirium-chain",
+      "job": 32,
+      "kind": "chain",
+      "minLevel": 96,
+      "single": [{"segments": [{"steps": [{"series": [36928]}, {"series": [36929]}, {"series": [36930]}]}]}],
+      "area": [{"segments": [{"count": 3, "steps": [{"series": [36931]}]}]}],
+      "assumptions": ["stateRequired"],
+      "evidence": "同じブラッドデリリアムのスタックを、1手で1つ使う。単体は3手で威力が変わり、範囲は同じ技を3回使う"
+    },
+    {
+      "id": "sam-basic",
+      "job": 34,
+      "kind": "basic",
+      "minLevel": 26,
+      "single": [
+        {
+          "segments": [
+            {"steps": [{"series": [7477, 36963]}, {"series": [7478]}, {"series": [7481]}]},
+            {"minLevel": 18, "steps": [{"series": [7477, 36963]}, {"series": [7479]}, {"series": [7482]}]},
+            {"minLevel": 50, "steps": [{"series": [7477, 36963]}, {"series": [7480]}]}
+          ]
+        }
+      ],
+      "area": [
+        {
+          "segments": [
+            {"steps": [{"series": [7483, 25780]}, {"series": [7484]}]},
+            {"minLevel": 45, "steps": [{"series": [7483, 25780]}, {"series": [7485]}]}
+          ]
+        }
+      ],
+      "evidence": "コンボ元の列と「Combo Action」の行。閃を1つずつそろえる1周"
+    },
+    {
+      "id": "sam-sen",
+      "job": 34,
+      "kind": "extended",
+      "minLevel": 50,
+      "single": [
+        {
+          "segments": [
+            {"steps": [{"series": [7477, 36963]}, {"series": [7478]}, {"series": [7481]}]},
+            {"minLevel": 18, "steps": [{"series": [7477, 36963]}, {"series": [7479]}, {"series": [7482]}]},
+            {"minLevel": 50, "steps": [{"series": [7477, 36963]}, {"series": [7480]}]},
+            {"steps": [{"series": [7487]}, {"series": [16486]}]}
+          ]
+        }
+      ],
+      "area": [
+        {
+          "segments": [
+            {"steps": [{"series": [7483, 25780]}, {"series": [7484]}]},
+            {"minLevel": 45, "steps": [{"series": [7483, 25780]}, {"series": [7485]}]},
+            {"steps": [{"series": [7488]}, {"series": [16485]}]}
+          ]
+        }
+      ],
+      "assumptions": ["grantedIncluded"],
+      "evidence": "居合術に必要な閃の数(3つと2つ)は説明文の使用条件。返し技は、直前の居合術が付与する効果で1回使える"
+    },
+    {
+      "id": "rdm-dualcast",
+      "job": 35,
+      "kind": "chain",
+      "minLevel": 18,
+      "single": [
+        {
+          "segments": [
+            {"steps": [{"series": [7503, 7524, 37004]}, {"series": [7505, 25855]}]},
+            {"steps": [{"series": [7503, 7524, 37004]}, {"series": [7507, 25856]}]}
+          ]
+        }
+      ],
+      "area": [
+        {
+          "segments": [
+            {"steps": [{"series": [16524]}, {"series": [7509, 16526]}]},
+            {"steps": [{"series": [16524, 16525]}, {"series": [7509, 16526]}]}
+          ]
+        }
+      ],
+      "assumptions": ["dualcast"],
+      "evidence": "短い詠唱の次の1手を、連続魔で詠唱なしにする2手。黒と白を1回ずつ使う"
+    },
+    {
+      "id": "rdm-sword",
+      "job": 35,
+      "kind": "chain",
+      "minLevel": 52,
+      "single": [{"segments": [{"steps": [{"series": [7527]}, {"series": [7528]}, {"series": [7529]}]}]}],
+      "area": [{"segments": [{"steps": [{"series": [7530]}, {"series": [37002]}, {"series": [37003]}]}]}],
+      "assumptions": ["sameFinisher"],
+      "alsoShowOn": [7504, 7512, 7516, 7513, 45960, 45961, 45962],
+      "evidence": "どちらも両方のマナを50ずつ使い、マナスタックを3つ得る。コンボ元の列と「Combo Action」の行"
+    },
+    {
+      "id": "gnb-basic",
+      "job": 37,
+      "kind": "basic",
+      "minLevel": 10,
+      "single": [{"segments": [{"steps": [{"series": [16137]}, {"series": [16139]}, {"series": [16145]}]}]}],
+      "area": [{"segments": [{"steps": [{"series": [16141]}, {"series": [16149]}]}]}],
+      "evidence": "コンボ元の列と「Combo Action」の行",
+      "gauge": {
+        "resource": "cartridge", "costPattern": "Cartridge Cost: {n}", "spenders": [{"series": [16162]}, {"series": [16163]}],
+        "followUps": [{"series": [25759]}, {"series": [36936]}]
+      }
+    },
+    {
+      "id": "dnc-basic",
+      "job": 38,
+      "kind": "basic",
+      "minLevel": 15,
+      "single": [{"segments": [{"steps": [{"series": [15989]}, {"series": [15990]}]}]}],
+      "area": [{"segments": [{"steps": [{"series": [15993]}, {"series": [15994]}]}]}],
+      "evidence": "コンボ元の列と「Combo Action」の行"
+    },
+    {
+      "id": "rpr-basic",
+      "job": 39,
+      "kind": "basic",
+      "minLevel": 25,
+      "single": [{"segments": [{"steps": [{"series": [24373]}, {"series": [24374]}, {"series": [24375]}]}]}],
+      "area": [{"segments": [{"steps": [{"series": [24376]}, {"series": [24377]}]}]}],
+      "evidence": "コンボ元の列と「Combo Action」の行"
+    },
+    {
+      "id": "vpr-basic",
+      "job": 41,
+      "kind": "basic",
+      "minLevel": 25,
+      "single": [
+        {
+          "segments": [
+            {
+              "steps": [{"series": [34606], "state": "Honed Steel"}, {"series": [34608]}, {"series": [34610], "bonus": "Flankstung Venom"}]
+            },
+            {
+              "steps": [
+                {"series": [34607], "state": "Honed Reavers"},
+                {"series": [34608, 34609]},
+                {"series": [34612], "bonus": "Hindstung Venom"}
+              ]
+            },
+            {
+              "steps": [{"series": [34606], "state": "Honed Steel"}, {"series": [34608]}, {"series": [34611], "bonus": "Flanksbane Venom"}]
+            },
+            {
+              "steps": [
+                {"series": [34607], "state": "Honed Reavers"},
+                {"series": [34608, 34609]},
+                {"series": [34613], "bonus": "Hindsbane Venom"}
+              ]
+            }
+          ]
+        }
+      ],
+      "area": [
+        {"maxLevel": 34, "segments": [{"steps": [{"series": [34614]}]}]},
+        {
+          "minLevel": 35,
+          "segments": [
+            {
+              "steps": [
+                {"series": [34614], "state": "Honed Steel"},
+                {"series": [34616]},
+                {"series": [34618], "bonus": "Grimhunter's Venom"}
+              ]
+            },
+            {
+              "steps": [
+                {"series": [34615], "state": "Honed Reavers"},
+                {"series": [34616, 34617]},
+                {"series": [34619], "bonus": "Grimskin's Venom"}
+              ]
+            }
+          ]
+        }
+      ],
+      "assumptions": ["steadyCycle"],
+      "evidence": "次に強化される技は、説明文の付与の行。それに従うと、単体は4回、範囲は2回のコンボで元に戻る"
+    },
+    {
+      "id": "vpr-vicewinder-chain",
+      "job": 41,
+      "kind": "chain",
+      "minLevel": 70,
+      "single": [{"segments": [{"steps": [{"series": [34620]}, {"series": [34621]}, {"series": [34622]}]}]}],
+      "area": [{"segments": [{"steps": [{"series": [34623]}, {"series": [34624]}, {"series": [34625]}]}]}],
+      "assumptions": ["followUpAbilities"],
+      "evidence": "1段目はリキャストを共有する。2・3段目は「Can only be executed after」の行"
+    },
+    {
+      "id": "pct-triad",
+      "job": 42,
+      "kind": "chain",
+      "minLevel": 25,
+      "single": [{"segments": [{"steps": [{"series": [34650]}, {"series": [34651]}, {"series": [34652]}]}]}],
+      "area": [{"segments": [{"steps": [{"series": [34656]}, {"series": [34657]}, {"series": [34658]}]}]}],
+      "evidence": "色魔法の順番は、説明文の使用条件"
+    },
+    {
+      "id": "pct-subtractive",
+      "job": 42,
+      "kind": "chain",
+      "minLevel": 60,
+      "single": [{"segments": [{"steps": [{"series": [34653]}, {"series": [34654]}, {"series": [34655]}]}]}],
+      "area": [{"segments": [{"steps": [{"series": [34659]}, {"series": [34660]}, {"series": [34661]}]}]}],
+      "assumptions": ["stateRequired"],
+      "evidence": "色魔法の順番は、説明文の使用条件"
+    }
+  ]
+}

@@ -1,0 +1,2058 @@
+{
+  "schemaVersion": 1,
+  "actions": [
+    {
+      "actionId": 114,
+      "nameJa": "賢人のバラード",
+      "nameEn": "Mage's Ballad",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "CastType 1 だが、説明文は「自身と周囲50m以内」のパーティメンバーへの効果",
+              "verification": "gameDescription",
+              "source": "ActionTransient 114 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "self",
+              "reason": "説明文の「自身と周囲」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 114 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 50,
+              "reason": "説明文の「周囲50m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 114 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 116,
+      "nameJa": "軍神のパイオン",
+      "nameEn": "Army's Paeon",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "CastType 1 だが、説明文は「自身と周囲50m以内」のパーティメンバーへの効果",
+              "verification": "gameDescription",
+              "source": "ActionTransient 116 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "self",
+              "reason": "説明文の「自身と周囲」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 116 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 50,
+              "reason": "説明文の「周囲50m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 116 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 2262,
+      "nameJa": "縮地",
+      "nameEn": "Shukuchi",
+      "expectedRaw": {
+        "castType": 7,
+        "range": 20,
+        "effectRange": 1,
+        "xAxisModifier": 0,
+        "targetArea": true
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "note",
+              "value": "movement",
+              "reason": "説明文は移動だけを書いている。EffectRange は効果範囲ではない",
+              "verification": "gameDescription",
+              "source": "ActionTransient 2262 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 2270,
+      "nameJa": "土遁の術",
+      "nameEn": "Doton",
+      "expectedRaw": {
+        "castType": 7,
+        "range": 0,
+        "effectRange": 5,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "説明文は「自身を中心にダメージエリアを生成」。形は明記されていないが円と推定した",
+              "verification": "unverified",
+              "source": "Action 2270",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "selfPlaced",
+              "reason": "説明文の「自身を中心にダメージエリアを生成する」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 2270 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 5,
+              "reason": "EffectRange 5 を半径と解釈した。説明文に数値はない",
+              "verification": "unverified",
+              "source": "Action 2270 EffectRange",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 3559,
+      "nameJa": "旅神のメヌエット",
+      "nameEn": "the Wanderer's Minuet",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "CastType 1 だが、説明文は「自身と周囲50m以内」のパーティメンバーへの効果",
+              "verification": "gameDescription",
+              "source": "ActionTransient 3559 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "self",
+              "reason": "説明文の「自身と周囲」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 3559 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 50,
+              "reason": "説明文の「周囲50m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 3559 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 3613,
+      "nameJa": "運命の輪",
+      "nameEn": "Collective Unconscious",
+      "expectedRaw": {
+        "castType": 2,
+        "range": 0,
+        "effectRange": 30,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "wheel",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "説明文の「自身を中心に周囲8mを覆う運命の輪」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 3613 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "self",
+              "reason": "説明文の「自身を中心に周囲8mを覆う運命の輪」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 3613 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 8,
+              "reason": "説明文の「自身を中心に周囲8mを覆う運命の輪」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 3613 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 3639,
+      "nameJa": "ソルトアース",
+      "nameEn": "Salted Earth",
+      "expectedRaw": {
+        "castType": 2,
+        "range": 0,
+        "effectRange": 5,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "origin",
+              "value": "selfPlaced",
+              "reason": "データ上は自己中心だが、説明文は「自身の足元にダメージエリアを生成する」。発動後は使用者に追従しない",
+              "verification": "gameDescription",
+              "source": "ActionTransient 3639 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 7385,
+      "nameJa": "パッセージ・オブ・アームズ",
+      "nameEn": "Passage of Arms",
+      "expectedRaw": {
+        "castType": 7,
+        "range": 0,
+        "effectRange": 8,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "cone",
+              "reason": "説明文の「自身の後方扇範囲」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 7385 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "selfBack",
+              "reason": "説明文の「自身の後方」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 7385 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 8,
+              "reason": "EffectRange 8 を扇形の半径と解釈した。説明文に数値はない",
+              "verification": "unverified",
+              "source": "Action 7385 EffectRange",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ],
+      "unresolved": [
+        "開き角はゲームデータにも説明文にもない"
+      ]
+    },
+    {
+      "actionId": 7418,
+      "nameJa": "フレイムスロアー",
+      "nameEn": "Flamethrower",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 0,
+        "effectRange": 12,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "cone",
+              "reason": "CastType 1 だが、説明文は「自身の前方扇範囲」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 7418 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "selfFront",
+              "reason": "説明文の「自身の前方」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 7418 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 12,
+              "reason": "EffectRange 12 を扇形の半径と解釈した。説明文に数値はない",
+              "verification": "unverified",
+              "source": "Action 7418 EffectRange",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ],
+      "unresolved": [
+        "開き角はゲームデータにも説明文にもない"
+      ]
+    },
+    {
+      "actionId": 7419,
+      "nameJa": "ラインズステップ",
+      "nameEn": "Between the Lines",
+      "expectedRaw": {
+        "castType": 7,
+        "range": 25,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": true
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "note",
+              "value": "movement",
+              "reason": "説明文は移動だけを書いている。EffectRange は効果範囲ではない",
+              "verification": "gameDescription",
+              "source": "ActionTransient 7419 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 7429,
+      "nameJa": "エンキンドル・バハムート",
+      "nameEn": "Enkindle Bahamut",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 25,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "CastType 1 だが、説明文は「対象とその周囲の敵に」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 7429 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "target",
+              "reason": "説明文の「対象とその周囲の敵に」。効果はペットが実行する",
+              "verification": "gameDescription",
+              "source": "ActionTransient 7429 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 5,
+              "reason": "ペットが実行する 7449 の値",
+              "verification": "relatedActionData",
+              "source": "Action 7449 EffectRange",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "relatedActionId",
+              "value": 7449,
+              "reason": "効果を発生させるアクション",
+              "verification": "relatedActionData",
+              "source": "Action 7449",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 7439,
+      "nameJa": "アーサリースター",
+      "nameEn": "Earthly Star",
+      "expectedRaw": {
+        "castType": 7,
+        "range": 30,
+        "effectRange": 20,
+        "xAxisModifier": 0,
+        "targetArea": true
+      },
+      "effects": [],
+      "unresolved": [
+        "再使用時・時間経過時の効果(7440、7441)の EffectRange は 20 で、設置時の値と一致する"
+      ]
+    },
+    {
+      "actionId": 8324,
+      "nameJa": "ステラデトネーション",
+      "nameEn": "Stellar Detonation",
+      "expectedRaw": {
+        "castType": 2,
+        "range": 0,
+        "effectRange": 20,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "origin",
+              "value": "petOrObject",
+              "reason": "データ上は自己中心だが、説明文は「地面に設置したアーサリースターの効果を発動させる」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 8324 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 11401,
+      "nameJa": "ルーム",
+      "nameEn": "Loom",
+      "expectedRaw": {
+        "castType": 7,
+        "range": 15,
+        "effectRange": 1,
+        "xAxisModifier": 0,
+        "targetArea": true
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "note",
+              "value": "movement",
+              "reason": "説明文は移動だけを書いている。EffectRange は効果範囲ではない",
+              "verification": "gameDescription",
+              "source": "ActionTransient 11401 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 11420,
+      "nameJa": "雷電の咆哮",
+      "nameEn": "the Dragon's Voice",
+      "expectedRaw": {
+        "castType": 10,
+        "range": 0,
+        "effectRange": 20,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "innerRadius",
+              "value": 8,
+              "reason": "説明文の「自身の周囲8m以内には攻撃範囲が発生しない」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 11420 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 16004,
+      "nameJa": "テクニカルフィニッシュ",
+      "nameEn": "Technical Finish",
+      "expectedRaw": {
+        "castType": 2,
+        "range": 0,
+        "effectRange": 15,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "party-buff",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "説明文の「自身と周囲30m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16004 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "self",
+              "reason": "説明文の「自身と周囲30m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16004 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 30,
+              "reason": "説明文の「自身と周囲30m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16004 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 16014,
+      "nameJa": "インプロビゼーション",
+      "nameEn": "Improvisation",
+      "expectedRaw": {
+        "castType": 7,
+        "range": 0,
+        "effectRange": 8,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "説明文は「範囲内にいる」とだけ書いている。変化先の 25789 が円なので円と推定した",
+              "verification": "unverified",
+              "source": "Action 25789",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "self",
+              "reason": "変化先の 25789 が自己中心なので自己中心と推定した",
+              "verification": "unverified",
+              "source": "Action 25789",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 8,
+              "reason": "EffectRange 8 を半径と解釈した。変化先の 25789 も 8",
+              "verification": "unverified",
+              "source": "Action 16014 EffectRange",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 16015,
+      "nameJa": "癒やしのワルツ",
+      "nameEn": "Curing Waltz",
+      "expectedRaw": {
+        "castType": 2,
+        "range": 0,
+        "effectRange": 5,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "partner",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "説明文の「同様の範囲回復効果を発生させる」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16015 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "linkedAlly",
+              "reason": "説明文の「クローズドポジション［被］を付与したパーティメンバーからも」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16015 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 5,
+              "reason": "説明文の「同様の範囲」。主効果の EffectRange 5 と同じとした",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16015 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 16193,
+      "nameJa": "シングル・テクニカルフィニッシュ",
+      "nameEn": "Single Technical Finish",
+      "expectedRaw": {
+        "castType": 2,
+        "range": 0,
+        "effectRange": 15,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "party-buff",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "説明文の「自身と周囲30m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16193 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "self",
+              "reason": "説明文の「自身と周囲30m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16193 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 30,
+              "reason": "説明文の「自身と周囲30m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16193 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 16194,
+      "nameJa": "ダブル・テクニカルフィニッシュ",
+      "nameEn": "Double Technical Finish",
+      "expectedRaw": {
+        "castType": 2,
+        "range": 0,
+        "effectRange": 15,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "party-buff",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "説明文の「自身と周囲30m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16194 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "self",
+              "reason": "説明文の「自身と周囲30m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16194 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 30,
+              "reason": "説明文の「自身と周囲30m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16194 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 16195,
+      "nameJa": "トリプル・テクニカルフィニッシュ",
+      "nameEn": "Triple Technical Finish",
+      "expectedRaw": {
+        "castType": 2,
+        "range": 0,
+        "effectRange": 15,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "party-buff",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "説明文の「自身と周囲30m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16195 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "self",
+              "reason": "説明文の「自身と周囲30m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16195 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 30,
+              "reason": "説明文の「自身と周囲30m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16195 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 16196,
+      "nameJa": "クワッド・テクニカルフィニッシュ",
+      "nameEn": "Quadruple Technical Finish",
+      "expectedRaw": {
+        "castType": 2,
+        "range": 0,
+        "effectRange": 15,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "party-buff",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "説明文の「自身と周囲30m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16196 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "self",
+              "reason": "説明文の「自身と周囲30m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16196 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 30,
+              "reason": "説明文の「自身と周囲30m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16196 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 16516,
+      "nameJa": "エンキンドル・フェニックス",
+      "nameEn": "Enkindle Phoenix",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 25,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "CastType 1 だが、説明文は「対象とその周囲の敵に」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16516 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "target",
+              "reason": "説明文の「対象とその周囲の敵に」。効果はペットが実行する",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16516 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 5,
+              "reason": "ペットが実行する 16518 の値",
+              "verification": "relatedActionData",
+              "source": "Action 16518 EffectRange",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "relatedActionId",
+              "value": 16518,
+              "reason": "効果を発生させるアクション",
+              "verification": "relatedActionData",
+              "source": "Action 16518",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 16536,
+      "nameJa": "テンパランス",
+      "nameEn": "Temperance",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "mitigation",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "説明文の「自身と周囲50m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16536 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "self",
+              "reason": "説明文の「自身と周囲50m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16536 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 50,
+              "reason": "説明文の「自身と周囲50m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16536 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 16537,
+      "nameJa": "光の囁き",
+      "nameEn": "Whispering Dawn",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "CastType 1 だが、説明文は「周囲のパーティメンバー」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16537 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "petOrObject",
+              "reason": "説明文の「周囲のパーティメンバー」。効果はペットが実行する",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16537 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 20,
+              "reason": "ペットが実行する 803 の値",
+              "verification": "relatedActionData",
+              "source": "Action 803 EffectRange",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "relatedActionId",
+              "value": 803,
+              "reason": "効果を発生させるアクション",
+              "verification": "relatedActionData",
+              "source": "Action 803",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ],
+      "unresolved": [
+        "セラフィム召喚中は 16550 が実行される。半径は同じ 20"
+      ]
+    },
+    {
+      "actionId": 16538,
+      "nameJa": "フェイイルミネーション",
+      "nameEn": "Fey Illumination",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "CastType 1 だが、説明文は「周囲のパーティメンバー」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16538 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "petOrObject",
+              "reason": "説明文の「周囲のパーティメンバー」。効果はペットが実行する",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16538 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 30,
+              "reason": "ペットが実行する 805 の値",
+              "verification": "relatedActionData",
+              "source": "Action 805 EffectRange",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "relatedActionId",
+              "value": 805,
+              "reason": "効果を発生させるアクション",
+              "verification": "relatedActionData",
+              "source": "Action 805",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ],
+      "unresolved": [
+        "セラフィム召喚中は 16551 が実行される。半径は同じ 30"
+      ]
+    },
+    {
+      "actionId": 16543,
+      "nameJa": "フェイブレッシング",
+      "nameEn": "Fey Blessing",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "CastType 1 だが、説明文は「周囲のパーティメンバー」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16543 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "petOrObject",
+              "reason": "説明文の「周囲のパーティメンバー」。効果はペットが実行する",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16543 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 20,
+              "reason": "ペットが実行する 16544 の値",
+              "verification": "relatedActionData",
+              "source": "Action 16544 EffectRange",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "relatedActionId",
+              "value": 16544,
+              "reason": "効果を発生させるアクション",
+              "verification": "relatedActionData",
+              "source": "Action 16544",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 16546,
+      "nameJa": "コンソレイション",
+      "nameEn": "Consolation",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "CastType 1 だが、説明文は「周囲のパーティメンバー」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16546 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "petOrObject",
+              "reason": "説明文の「周囲のパーティメンバー」。効果はペットが実行する",
+              "verification": "gameDescription",
+              "source": "ActionTransient 16546 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 30,
+              "reason": "ペットが実行する 16547 の値",
+              "verification": "relatedActionData",
+              "source": "Action 16547 EffectRange",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "relatedActionId",
+              "value": 16547,
+              "reason": "効果を発生させるアクション",
+              "verification": "relatedActionData",
+              "source": "Action 16547",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 18880,
+      "nameJa": "土遁の術",
+      "nameEn": "Doton",
+      "expectedRaw": {
+        "castType": 7,
+        "range": 0,
+        "effectRange": 5,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "説明文は「自身を中心にダメージエリアを生成」。形は明記されていないが円と推定した",
+              "verification": "unverified",
+              "source": "Action 18880",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "selfPlaced",
+              "reason": "説明文の「自身を中心にダメージエリアを生成する」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 18880 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 5,
+              "reason": "EffectRange 5 を半径と解釈した。説明文に数値はない",
+              "verification": "unverified",
+              "source": "Action 18880 EffectRange",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 23273,
+      "nameJa": "玄結界",
+      "nameEn": "Chelonian Gate",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [],
+      "unresolved": [
+        "玄天武水壁(23274、半径10m)への変化は、変化後の Tooltip で表示する。変化前には表示しない"
+      ]
+    },
+    {
+      "actionId": 24318,
+      "nameJa": "プネウマ",
+      "nameEn": "Pneuma",
+      "expectedRaw": {
+        "castType": 4,
+        "range": 25,
+        "effectRange": 25,
+        "xAxisModifier": 4,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "heal",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "説明文の「自身と周囲20m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 24318 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "self",
+              "reason": "説明文の「自身と周囲20m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 24318 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 20,
+              "reason": "説明文の「自身と周囲20m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 24318 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 24403,
+      "nameJa": "リターン",
+      "nameEn": "Regress",
+      "expectedRaw": {
+        "castType": 7,
+        "range": 30,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": true
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "note",
+              "value": "movement",
+              "reason": "説明文は移動だけを書いている。EffectRange は効果範囲ではない",
+              "verification": "gameDescription",
+              "source": "ActionTransient 24403 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 24404,
+      "nameJa": "アルケインクレスト",
+      "nameEn": "Arcane Crest",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "crest-of-time-returned",
+          "minLevel": 84,
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "説明文の「自身と周囲15ｍ以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 24404 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "self",
+              "reason": "説明文の「自身と周囲15ｍ以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 24404 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 15,
+              "reason": "説明文の「自身と周囲15ｍ以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 24404 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 25755,
+      "nameJa": "ソルト・アンド・ダーク",
+      "nameEn": "Salt and Darkness",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "説明文の「自身が設置したソルトアースの効果範囲内」。3639 は円",
+              "verification": "relatedActionData",
+              "source": "Action 3639",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "petOrObject",
+              "reason": "説明文の「自身が設置したソルトアース」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25755 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 5,
+              "reason": "ソルトアース(3639)の範囲に従う",
+              "verification": "relatedActionData",
+              "source": "Action 3639 EffectRange",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "relatedActionId",
+              "value": 3639,
+              "reason": "効果を発生させるアクション",
+              "verification": "relatedActionData",
+              "source": "Action 3639",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 25774,
+      "nameJa": "残影鎌鼬",
+      "nameEn": "Phantom Kamaitachi",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 20,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "CastType 1 だが、説明文は「対象とその周囲5m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25774 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "target",
+              "reason": "説明文の「対象とその周囲」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25774 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 5,
+              "reason": "説明文の「周囲5m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25774 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 25776,
+      "nameJa": "幻影野槌",
+      "nameEn": "Hollow Nozuchi",
+      "expectedRaw": {
+        "castType": 2,
+        "range": 100,
+        "effectRange": 5,
+        "xAxisModifier": 0,
+        "targetArea": true
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "origin",
+              "value": "petOrObject",
+              "reason": "データ上は地面指定だが、説明文は「土遁の術の範囲内にいる敵に対して」。自動で発生し、位置は指定しない",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25776 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 25805,
+      "nameJa": "サモン・イフリート",
+      "nameEn": "Summon Ifrit",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 25,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "minLevel": 50,
+          "fields": [
+            {
+              "field": "shape",
+              "value": "cone",
+              "reason": "Lv50以上の説明文は「前方5mに対して火属性扇範囲魔法攻撃」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25805 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "petOrObject",
+              "reason": "召喚したエギが対象に接近して実行する",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25805 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 5,
+              "reason": "説明文の「前方5m」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25805 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ],
+      "unresolved": [
+        "開き角はゲームデータにも説明文にもない"
+      ]
+    },
+    {
+      "actionId": 25806,
+      "nameJa": "サモン・タイタン",
+      "nameEn": "Summon Titan",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 25,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "minLevel": 50,
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "Lv50以上の説明文は「自身の周囲5m以内の敵に」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25806 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "petOrObject",
+              "reason": "召喚したエギが対象に接近して実行する",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25806 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 5,
+              "reason": "説明文の「周囲5m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25806 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 25807,
+      "nameJa": "サモン・ガルーダ",
+      "nameEn": "Summon Garuda",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 25,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "CastType 1 だが、説明文は「対象とその周囲5m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25807 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "target",
+              "reason": "説明文の「対象とその周囲」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25807 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 5,
+              "reason": "説明文の「周囲5m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25807 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 25838,
+      "nameJa": "サモン・イフリートII",
+      "nameEn": "Summon Ifrit II",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 25,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "CastType 1 だが、説明文は「対象とその周囲5m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25838 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "target",
+              "reason": "説明文の「対象とその周囲」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25838 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 5,
+              "reason": "説明文の「周囲5m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25838 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 25839,
+      "nameJa": "サモン・タイタンII",
+      "nameEn": "Summon Titan II",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 25,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "CastType 1 だが、説明文は「対象とその周囲5m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25839 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "target",
+              "reason": "説明文の「対象とその周囲」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25839 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 5,
+              "reason": "説明文の「周囲5m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25839 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 25840,
+      "nameJa": "サモン・ガルーダII",
+      "nameEn": "Summon Garuda II",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 25,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "CastType 1 だが、説明文は「対象とその周囲5m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25840 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "target",
+              "reason": "説明文の「対象とその周囲」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25840 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 5,
+              "reason": "説明文の「周囲5m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25840 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 25862,
+      "nameJa": "リタージー・オブ・ベル",
+      "nameEn": "Liturgy of the Bell",
+      "expectedRaw": {
+        "castType": 7,
+        "range": 30,
+        "effectRange": 1,
+        "xAxisModifier": 0,
+        "targetArea": true
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "説明文の「周囲20m以内」。シートの値は設置位置の指定を表し、回復範囲ではない",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25862 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "petOrObject",
+              "reason": "説明文の「リタージー・オブ・ベルの周囲」。地面に設置したベルが中心",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25862 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 20,
+              "reason": "説明文の「周囲20m以内」。回復を発生させる 25863 の EffectRange 20 とも一致",
+              "verification": "gameDescription",
+              "source": "ActionTransient 25862 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "relatedActionId",
+              "value": 25863,
+              "reason": "効果を発生させるアクション",
+              "verification": "relatedActionData",
+              "source": "Action 25863",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 28509,
+      "nameJa": "リタージー・オブ・ベル",
+      "nameEn": "Liturgy of the Bell",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "説明文の「周囲20m以内」。シートの値は設置位置の指定を表し、回復範囲ではない",
+              "verification": "gameDescription",
+              "source": "ActionTransient 28509 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "petOrObject",
+              "reason": "説明文の「リタージー・オブ・ベルの周囲」。地面に設置したベルが中心",
+              "verification": "gameDescription",
+              "source": "ActionTransient 28509 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 20,
+              "reason": "説明文の「周囲20m以内」。回復を発生させる 25863 の EffectRange 20 とも一致",
+              "verification": "gameDescription",
+              "source": "ActionTransient 28509 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "relatedActionId",
+              "value": 25863,
+              "reason": "効果を発生させるアクション",
+              "verification": "relatedActionData",
+              "source": "Action 25863",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 34581,
+      "nameJa": "アポカリュプシス",
+      "nameEn": "Apokalypsis",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 0,
+        "effectRange": 25,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "rectangle",
+              "reason": "CastType 1 だが、説明文は「自身の前方直線範囲」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 34581 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "selfFront",
+              "reason": "説明文の「自身の前方」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 34581 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "length",
+              "value": 25,
+              "reason": "EffectRange 25 を長さと解釈した。説明文に数値はない",
+              "verification": "unverified",
+              "source": "Action 34581 EffectRange",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ],
+      "unresolved": [
+        "全幅は不明(XAxisModifier が 0)"
+      ]
+    },
+    {
+      "actionId": 34681,
+      "nameJa": "スタープリズム",
+      "nameEn": "Star Prism",
+      "expectedRaw": {
+        "castType": 2,
+        "range": 25,
+        "effectRange": 5,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "heal",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "説明文の「対象の周囲30m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 34681 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "target",
+              "reason": "説明文の「対象の周囲30m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 34681 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 30,
+              "reason": "説明文の「対象の周囲30m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 34681 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 36998,
+      "nameJa": "エンキンドル・ソルバハムート",
+      "nameEn": "Enkindle Solar Bahamut",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 25,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "CastType 1 だが、説明文は「対象とその周囲の敵に」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 36998 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "target",
+              "reason": "説明文の「対象とその周囲の敵に」。効果はペットが実行する",
+              "verification": "gameDescription",
+              "source": "ActionTransient 36998 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 5,
+              "reason": "ペットが実行する 36999 の値",
+              "verification": "relatedActionData",
+              "source": "Action 36999 EffectRange",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "relatedActionId",
+              "value": 36999,
+              "reason": "効果を発生させるアクション",
+              "verification": "relatedActionData",
+              "source": "Action 36999",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 37014,
+      "nameJa": "セラフィズム",
+      "nameEn": "Seraphism",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "CastType 1 だが、説明文は「自身と周囲50m以内」のパーティメンバーへの効果",
+              "verification": "gameDescription",
+              "source": "ActionTransient 37014 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "self",
+              "reason": "説明文の「自身と周囲」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 37014 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 50,
+              "reason": "説明文の「周囲50m以内」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 37014 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 44891,
+      "nameJa": "さいごのいちげき",
+      "nameEn": "Parting Blow",
+      "expectedRaw": {
+        "castType": 1,
+        "range": 25,
+        "effectRange": 8,
+        "xAxisModifier": 0,
+        "targetArea": false
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "shape",
+              "value": "circle",
+              "reason": "CastType 1 だが、説明文は「対象とその周囲の敵に」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 44891 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "origin",
+              "value": "target",
+              "reason": "説明文の「対象とその周囲」",
+              "verification": "gameDescription",
+              "source": "ActionTransient 44891 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            },
+            {
+              "field": "radius",
+              "value": 8,
+              "reason": "EffectRange 8 を半径と解釈した。説明文に数値はない",
+              "verification": "unverified",
+              "source": "Action 44891 EffectRange",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionId": 44898,
+      "nameJa": "クラウドスキム",
+      "nameEn": "Cloud Skim",
+      "expectedRaw": {
+        "castType": 7,
+        "range": 10,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": true
+      },
+      "effects": [
+        {
+          "key": "primary",
+          "fields": [
+            {
+              "field": "note",
+              "value": "movement",
+              "reason": "説明文は移動だけを書いている。EffectRange は効果範囲ではない",
+              "verification": "gameDescription",
+              "source": "ActionTransient 44898 Description (ja)",
+              "gameVersion": "2026.11.25.0000.0000"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

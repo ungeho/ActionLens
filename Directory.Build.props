@@ -1,0 +1,12 @@
+<Project>
+  <!-- 全プロジェクトの共通設定。 -->
+  <PropertyGroup>
+    <!-- Dalamud の場所。Dalamud.NET.Sdk と同じく、DALAMUD_HOME があればそれを使う(GitHub Actions など)。 -->
+    <DalamudLibPath Condition="'$(DALAMUD_HOME)' != ''">$(DALAMUD_HOME)\</DalamudLibPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <!-- 配布する DLL と PDB に、ビルドした PC のフォルダー(ユーザー名を含む)を残さない。 -->
+    <Deterministic>true</Deterministic>
+    <DeterministicSourcePaths>true</DeterministicSourcePaths>
+  </PropertyGroup>
+</Project>

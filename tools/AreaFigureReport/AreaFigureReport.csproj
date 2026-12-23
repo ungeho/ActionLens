@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- 範囲の図形の見本と、図形の種類ごとの件数を出力するツール。ゲームデータは読まない。 -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\ActionLens.Core\ActionLens.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- プレビューの見本に、プラグインと同じ文章を使う。 -->
+    <None Include="../../src/ActionLens/Resources/Strings.ja.resx" Link="Strings.ja.resx" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

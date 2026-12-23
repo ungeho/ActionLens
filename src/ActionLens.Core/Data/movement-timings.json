@@ -1,0 +1,1444 @@
+{
+  "schemaVersion": 2,
+  "gameVersion": "2026.11.25.0000.0000",
+  "source": "ActionLens timing measurement (client position per frame)",
+  "level": 100,
+  "selfRadius": 0.5,
+  "timingPlugins": [
+    "ReAction",
+    "WrathCombo"
+  ],
+  "actions": [
+    {
+      "actionId": 7386,
+      "nameJa": "オンスロート",
+      "nameEn": "Onslaught",
+      "destination": "targetEdge",
+      "count": 17,
+      "startMs": {
+        "median": 109,
+        "min": 81,
+        "max": 160
+      },
+      "endMs": {
+        "median": 384,
+        "min": 368,
+        "max": 414
+      },
+      "durationMs": {
+        "median": 280,
+        "min": 219,
+        "max": 305
+      },
+      "maxErrorMs": 25.2,
+      "distanceM": {
+        "median": 2.8,
+        "min": 1,
+        "max": 19.7
+      },
+      "targetRadii": [
+        1,
+        9
+      ],
+      "stopToEdgeM": {
+        "median": 0.5,
+        "min": 0.498,
+        "max": 0.501
+      },
+      "travelM": null,
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 3,
+      "raw": {
+        "actionId": 7386,
+        "castType": 1,
+        "range": 20,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 16461,
+      "nameJa": "インターヴィーン",
+      "nameEn": "Intervene",
+      "destination": "targetEdge",
+      "count": 4,
+      "startMs": {
+        "median": 277,
+        "min": 271,
+        "max": 292
+      },
+      "endMs": {
+        "median": 447,
+        "min": 436,
+        "max": 451
+      },
+      "durationMs": {
+        "median": 164,
+        "min": 160,
+        "max": 177
+      },
+      "maxErrorMs": 14.5,
+      "distanceM": {
+        "median": 12.7,
+        "min": 11.2,
+        "max": 19.2
+      },
+      "targetRadii": [
+        1,
+        9
+      ],
+      "stopToEdgeM": {
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.5
+      },
+      "travelM": null,
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 16461,
+        "castType": 1,
+        "range": 20,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 25753,
+      "nameJa": "プライマルレンド",
+      "nameEn": "Primal Rend",
+      "destination": "targetEdge",
+      "count": 8,
+      "startMs": {
+        "median": 724,
+        "min": 716,
+        "max": 736
+      },
+      "endMs": {
+        "median": 1088,
+        "min": 1072,
+        "max": 1096
+      },
+      "durationMs": {
+        "median": 362,
+        "min": 353,
+        "max": 375
+      },
+      "maxErrorMs": 22.2,
+      "distanceM": {
+        "median": 14.6,
+        "min": 2.9,
+        "max": 19.5
+      },
+      "targetRadii": [
+        1,
+        9
+      ],
+      "stopToEdgeM": {
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.5
+      },
+      "travelM": null,
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 25753,
+        "castType": 2,
+        "range": 20,
+        "effectRange": 5,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 36926,
+      "nameJa": "シャドウストライド",
+      "nameEn": "Shadowstride",
+      "destination": "targetEdge",
+      "count": 4,
+      "startMs": {
+        "median": 212,
+        "min": 206,
+        "max": 220
+      },
+      "endMs": {
+        "median": 544,
+        "min": 541,
+        "max": 554
+      },
+      "durationMs": {
+        "median": 332,
+        "min": 329,
+        "max": 339
+      },
+      "maxErrorMs": 15.1,
+      "distanceM": {
+        "median": 11.6,
+        "min": 7.6,
+        "max": 18.4
+      },
+      "targetRadii": [
+        1,
+        9
+      ],
+      "stopToEdgeM": {
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.502
+      },
+      "travelM": null,
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 36926,
+        "castType": 1,
+        "range": 20,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 36934,
+      "nameJa": "トラジェクトリー",
+      "nameEn": "Trajectory",
+      "destination": "targetEdge",
+      "count": 4,
+      "startMs": {
+        "median": 212,
+        "min": 210,
+        "max": 256
+      },
+      "endMs": {
+        "median": 549,
+        "min": 539,
+        "max": 555
+      },
+      "durationMs": {
+        "median": 331,
+        "min": 299,
+        "max": 339
+      },
+      "maxErrorMs": 16.7,
+      "distanceM": {
+        "median": 11.3,
+        "min": 7.4,
+        "max": 19.2
+      },
+      "targetRadii": [
+        1,
+        9
+      ],
+      "stopToEdgeM": {
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.5
+      },
+      "travelM": null,
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 36934,
+        "castType": 1,
+        "range": 20,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 96,
+      "nameJa": "ドラゴンダイブ",
+      "nameEn": "Dragonfire Dive",
+      "destination": "targetEdge",
+      "count": 3,
+      "startMs": {
+        "median": 114,
+        "min": 104,
+        "max": 116
+      },
+      "endMs": {
+        "median": 742,
+        "min": 737,
+        "max": 743
+      },
+      "durationMs": {
+        "median": 630,
+        "min": 621,
+        "max": 638
+      },
+      "maxErrorMs": 15.5,
+      "distanceM": {
+        "median": 7.9,
+        "min": 5.7,
+        "max": 18.5
+      },
+      "targetRadii": [
+        1,
+        9
+      ],
+      "stopToEdgeM": {
+        "median": 0.5,
+        "min": 0.499,
+        "max": 0.5
+      },
+      "travelM": null,
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 96,
+        "castType": 2,
+        "range": 20,
+        "effectRange": 5,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 7492,
+      "nameJa": "必殺剣・暁天",
+      "nameEn": "Hissatsu: Gyoten",
+      "destination": "targetEdge",
+      "count": 3,
+      "startMs": {
+        "median": 57,
+        "min": 53,
+        "max": 59
+      },
+      "endMs": {
+        "median": 347,
+        "min": 341,
+        "max": 353
+      },
+      "durationMs": {
+        "median": 288,
+        "min": 288,
+        "max": 296
+      },
+      "maxErrorMs": 14.8,
+      "distanceM": {
+        "median": 10.1,
+        "min": 10,
+        "max": 17.3
+      },
+      "targetRadii": [
+        1,
+        9
+      ],
+      "stopToEdgeM": {
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.5
+      },
+      "travelM": null,
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 7492,
+        "castType": 1,
+        "range": 20,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 16480,
+      "nameJa": "スターダイバー",
+      "nameEn": "Stardiver",
+      "destination": "targetEdge",
+      "count": 4,
+      "startMs": {
+        "median": 786,
+        "min": 781,
+        "max": 790
+      },
+      "endMs": {
+        "median": 1126,
+        "min": 1106,
+        "max": 1138
+      },
+      "durationMs": {
+        "median": 340,
+        "min": 317,
+        "max": 357
+      },
+      "maxErrorMs": 15.2,
+      "distanceM": {
+        "median": 7.7,
+        "min": 0.9,
+        "max": 16.6
+      },
+      "targetRadii": [
+        1,
+        9
+      ],
+      "stopToEdgeM": {
+        "median": 0.501,
+        "min": 0.499,
+        "max": 0.501
+      },
+      "travelM": null,
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 16480,
+        "castType": 2,
+        "range": 20,
+        "effectRange": 5,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 25762,
+      "nameJa": "抜重歩法",
+      "nameEn": "Thunderclap",
+      "destination": "targetEdge",
+      "count": 4,
+      "startMs": {
+        "median": 214,
+        "min": 204,
+        "max": 216
+      },
+      "endMs": {
+        "median": 515,
+        "min": 507,
+        "max": 519
+      },
+      "durationMs": {
+        "median": 302,
+        "min": 299,
+        "max": 306
+      },
+      "maxErrorMs": 14.6,
+      "distanceM": {
+        "median": 10.8,
+        "min": 9.8,
+        "max": 19.3
+      },
+      "targetRadii": [
+        1,
+        9
+      ],
+      "stopToEdgeM": {
+        "median": 0.5,
+        "min": 0.499,
+        "max": 0.5
+      },
+      "travelM": null,
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 25762,
+        "castType": 1,
+        "range": 20,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": true,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 25777,
+      "nameJa": "月影雷獣爪",
+      "nameEn": "Forked Raiju",
+      "destination": "targetEdge",
+      "count": 5,
+      "startMs": {
+        "median": 258,
+        "min": 244,
+        "max": 259
+      },
+      "endMs": {
+        "median": 548,
+        "min": 541,
+        "max": 550
+      },
+      "durationMs": {
+        "median": 292,
+        "min": 288,
+        "max": 297
+      },
+      "maxErrorMs": 15.7,
+      "distanceM": {
+        "median": 11.5,
+        "min": 10.6,
+        "max": 16.5
+      },
+      "targetRadii": [
+        1,
+        9
+      ],
+      "stopToEdgeM": {
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.5
+      },
+      "travelM": null,
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 25777,
+        "castType": 1,
+        "range": 20,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 34646,
+      "nameJa": "蛇行",
+      "nameEn": "Slither",
+      "destination": "targetEdge",
+      "count": 4,
+      "startMs": {
+        "median": 214,
+        "min": 203,
+        "max": 219
+      },
+      "endMs": {
+        "median": 546,
+        "min": 545,
+        "max": 555
+      },
+      "durationMs": {
+        "median": 334,
+        "min": 329,
+        "max": 343
+      },
+      "maxErrorMs": 16.3,
+      "distanceM": {
+        "median": 9.9,
+        "min": 7.4,
+        "max": 17.9
+      },
+      "targetRadii": [
+        1,
+        9
+      ],
+      "stopToEdgeM": {
+        "median": 0.5,
+        "min": 0.499,
+        "max": 0.5
+      },
+      "travelM": null,
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 34646,
+        "castType": 1,
+        "range": 20,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": true,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 36951,
+      "nameJa": "ウィンググライド",
+      "nameEn": "Winged Glide",
+      "destination": "targetEdge",
+      "count": 4,
+      "startMs": {
+        "median": 113,
+        "min": 104,
+        "max": 124
+      },
+      "endMs": {
+        "median": 542,
+        "min": 535,
+        "max": 548
+      },
+      "durationMs": {
+        "median": 429,
+        "min": 424,
+        "max": 431
+      },
+      "maxErrorMs": 13.8,
+      "distanceM": {
+        "median": 11.9,
+        "min": 7.2,
+        "max": 17.7
+      },
+      "targetRadii": [
+        1,
+        9
+      ],
+      "stopToEdgeM": {
+        "median": 0.499,
+        "min": 0.499,
+        "max": 0.5
+      },
+      "travelM": null,
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 36951,
+        "castType": 1,
+        "range": 20,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 94,
+      "nameJa": "イルーシブジャンプ",
+      "nameEn": "Elusive Jump",
+      "destination": "selfBackward",
+      "count": 2,
+      "startMs": {
+        "median": 89,
+        "min": 88,
+        "max": 90
+      },
+      "endMs": {
+        "median": 749,
+        "min": 748,
+        "max": 750
+      },
+      "durationMs": {
+        "median": 660,
+        "min": 659,
+        "max": 660
+      },
+      "maxErrorMs": 18,
+      "distanceM": null,
+      "targetRadii": [],
+      "stopToEdgeM": null,
+      "travelM": {
+        "median": 15,
+        "min": 15,
+        "max": 15
+      },
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 2,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 94,
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 7493,
+      "nameJa": "必殺剣・夜天",
+      "nameEn": "Hissatsu: Yaten",
+      "destination": "awayFromTarget",
+      "count": 2,
+      "startMs": {
+        "median": 191,
+        "min": 187,
+        "max": 194
+      },
+      "endMs": {
+        "median": 748,
+        "min": 748,
+        "max": 749
+      },
+      "durationMs": {
+        "median": 558,
+        "min": 554,
+        "max": 561
+      },
+      "maxErrorMs": 18.3,
+      "distanceM": {
+        "median": 0.1,
+        "min": -0,
+        "max": 0.1
+      },
+      "targetRadii": [
+        1
+      ],
+      "stopToEdgeM": null,
+      "travelM": {
+        "median": 10,
+        "min": 10,
+        "max": 10
+      },
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 7493,
+        "castType": 1,
+        "range": 5,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 2262,
+      "nameJa": "縮地",
+      "nameEn": "Shukuchi",
+      "destination": "groundLocation",
+      "count": 4,
+      "startMs": {
+        "median": 420,
+        "min": 418,
+        "max": 421
+      },
+      "endMs": {
+        "median": 752,
+        "min": 750,
+        "max": 757
+      },
+      "durationMs": {
+        "median": 334,
+        "min": 329,
+        "max": 336
+      },
+      "maxErrorMs": 19.6,
+      "distanceM": null,
+      "targetRadii": [],
+      "stopToEdgeM": null,
+      "travelM": {
+        "median": 18.3,
+        "min": 11.1,
+        "max": 19.38
+      },
+      "maxLocationErrorM": 0,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 2262,
+        "castType": 7,
+        "range": 20,
+        "effectRange": 1,
+        "xAxisModifier": 0,
+        "targetArea": true,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 24401,
+      "nameJa": "ヘルズイングレス",
+      "nameEn": "Hell's Ingress",
+      "destination": "selfForward",
+      "count": 2,
+      "startMs": {
+        "median": 220,
+        "min": 219,
+        "max": 220
+      },
+      "endMs": {
+        "median": 747,
+        "min": 740,
+        "max": 753
+      },
+      "durationMs": {
+        "median": 527,
+        "min": 520,
+        "max": 534
+      },
+      "maxErrorMs": 14.6,
+      "distanceM": null,
+      "targetRadii": [],
+      "stopToEdgeM": null,
+      "travelM": {
+        "median": 15,
+        "min": 15,
+        "max": 15
+      },
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 24401,
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 24402,
+      "nameJa": "ヘルズイーグレス",
+      "nameEn": "Hell's Egress",
+      "destination": "selfBackward",
+      "count": 2,
+      "startMs": {
+        "median": 218,
+        "min": 213,
+        "max": 222
+      },
+      "endMs": {
+        "median": 749,
+        "min": 746,
+        "max": 753
+      },
+      "durationMs": {
+        "median": 531,
+        "min": 523,
+        "max": 539
+      },
+      "maxErrorMs": 14.2,
+      "distanceM": null,
+      "targetRadii": [],
+      "stopToEdgeM": null,
+      "travelM": {
+        "median": 15,
+        "min": 15,
+        "max": 15
+      },
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 24402,
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 24403,
+      "nameJa": "リターン",
+      "nameEn": "Regress",
+      "destination": "hellsgate",
+      "count": 4,
+      "startMs": {
+        "median": 225,
+        "min": 222,
+        "max": 227
+      },
+      "endMs": {
+        "median": 744,
+        "min": 740,
+        "max": 753
+      },
+      "durationMs": {
+        "median": 520,
+        "min": 514,
+        "max": 528
+      },
+      "maxErrorMs": 18,
+      "distanceM": null,
+      "targetRadii": [],
+      "stopToEdgeM": null,
+      "travelM": {
+        "median": 15,
+        "min": 15,
+        "max": 15
+      },
+      "maxLocationErrorM": 0,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 24403,
+        "castType": 7,
+        "range": 30,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": true,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 16478,
+      "nameJa": "ハイジャンプ",
+      "nameEn": "High Jump",
+      "destination": "noPositionChange",
+      "count": 3,
+      "startMs": null,
+      "endMs": null,
+      "durationMs": null,
+      "maxErrorMs": null,
+      "distanceM": {
+        "median": 0.5,
+        "min": -0.1,
+        "max": 7.4
+      },
+      "targetRadii": [
+        1
+      ],
+      "stopToEdgeM": null,
+      "travelM": null,
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 16478,
+        "castType": 1,
+        "range": 20,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 7506,
+      "nameJa": "コル・ア・コル",
+      "nameEn": "Corps-a-corps",
+      "destination": "targetEdge",
+      "count": 4,
+      "startMs": {
+        "median": 115,
+        "min": 114,
+        "max": 135
+      },
+      "endMs": {
+        "median": 448,
+        "min": 438,
+        "max": 462
+      },
+      "durationMs": {
+        "median": 329,
+        "min": 324,
+        "max": 334
+      },
+      "maxErrorMs": 17.3,
+      "distanceM": {
+        "median": 12.7,
+        "min": 7.4,
+        "max": 18.9
+      },
+      "targetRadii": [
+        1,
+        9
+      ],
+      "stopToEdgeM": {
+        "median": 0.5,
+        "min": 0.499,
+        "max": 0.5
+      },
+      "travelM": null,
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 7506,
+        "castType": 1,
+        "range": 25,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 24295,
+      "nameJa": "イカロス",
+      "nameEn": "Icarus",
+      "destination": "targetEdge",
+      "count": 2,
+      "startMs": {
+        "median": 185,
+        "min": 184,
+        "max": 186
+      },
+      "endMs": {
+        "median": 604,
+        "min": 603,
+        "max": 606
+      },
+      "durationMs": {
+        "median": 419,
+        "min": 419,
+        "max": 420
+      },
+      "maxErrorMs": 14.2,
+      "distanceM": {
+        "median": 12.3,
+        "min": 9.3,
+        "max": 15.2
+      },
+      "targetRadii": [
+        1,
+        9
+      ],
+      "stopToEdgeM": {
+        "median": 0.5,
+        "min": 0.499,
+        "max": 0.501
+      },
+      "travelM": null,
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 24295,
+        "castType": 1,
+        "range": 25,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": true,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 25835,
+      "nameJa": "クリムゾンサイクロン",
+      "nameEn": "Crimson Cyclone",
+      "destination": "targetEdge",
+      "count": 5,
+      "startMs": {
+        "median": 235,
+        "min": 223,
+        "max": 282
+      },
+      "endMs": {
+        "median": 666,
+        "min": 655,
+        "max": 714
+      },
+      "durationMs": {
+        "median": 432,
+        "min": 427,
+        "max": 433
+      },
+      "maxErrorMs": 17.7,
+      "distanceM": {
+        "median": 13.1,
+        "min": 7.7,
+        "max": 17.2
+      },
+      "targetRadii": [
+        1,
+        9
+      ],
+      "stopToEdgeM": {
+        "median": 0.5,
+        "min": 0.498,
+        "max": 0.5
+      },
+      "travelM": null,
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 25835,
+        "castType": 2,
+        "range": 25,
+        "effectRange": 5,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 112,
+      "nameJa": "リペリングショット",
+      "nameEn": "Repelling Shot",
+      "destination": "awayFromTarget",
+      "count": 3,
+      "startMs": {
+        "median": 147,
+        "min": 145,
+        "max": 150
+      },
+      "endMs": {
+        "median": 735,
+        "min": 735,
+        "max": 748
+      },
+      "durationMs": {
+        "median": 590,
+        "min": 589,
+        "max": 598
+      },
+      "maxErrorMs": 13.9,
+      "distanceM": {
+        "median": 1.8,
+        "min": 0.2,
+        "max": 10.6
+      },
+      "targetRadii": [
+        1,
+        9
+      ],
+      "stopToEdgeM": null,
+      "travelM": {
+        "median": 10,
+        "min": 10,
+        "max": 10
+      },
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 112,
+        "castType": 1,
+        "range": 15,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 7515,
+      "nameJa": "デプラスマン",
+      "nameEn": "Displacement",
+      "destination": "awayFromTarget",
+      "count": 4,
+      "startMs": {
+        "median": 58,
+        "min": 47,
+        "max": 68
+      },
+      "endMs": {
+        "median": 748,
+        "min": 737,
+        "max": 758
+      },
+      "durationMs": {
+        "median": 690,
+        "min": 686,
+        "max": 694
+      },
+      "maxErrorMs": 15.4,
+      "distanceM": {
+        "median": -0.1,
+        "min": -3.6,
+        "max": 0
+      },
+      "targetRadii": [
+        1,
+        9
+      ],
+      "stopToEdgeM": null,
+      "travelM": {
+        "median": 15,
+        "min": 15,
+        "max": 15
+      },
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 7515,
+        "castType": 1,
+        "range": 5,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": true,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 16010,
+      "nameJa": "アン・アヴァン",
+      "nameEn": "En Avant",
+      "destination": "selfForward",
+      "count": 2,
+      "startMs": {
+        "median": 60,
+        "min": 57,
+        "max": 63
+      },
+      "endMs": {
+        "median": 618,
+        "min": 617,
+        "max": 618
+      },
+      "durationMs": {
+        "median": 558,
+        "min": 555,
+        "max": 560
+      },
+      "maxErrorMs": 17.3,
+      "distanceM": null,
+      "targetRadii": [],
+      "stopToEdgeM": null,
+      "travelM": {
+        "median": 10,
+        "min": 10,
+        "max": 10
+      },
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 1,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 16010,
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 34684,
+      "nameJa": "スマッジ",
+      "nameEn": "Smudge",
+      "destination": "selfForward",
+      "count": 2,
+      "startMs": {
+        "median": 130,
+        "min": 126,
+        "max": 135
+      },
+      "endMs": {
+        "median": 761,
+        "min": 756,
+        "max": 766
+      },
+      "durationMs": {
+        "median": 630,
+        "min": 630,
+        "max": 631
+      },
+      "maxErrorMs": 18.2,
+      "distanceM": null,
+      "targetRadii": [],
+      "stopToEdgeM": null,
+      "travelM": {
+        "median": 15,
+        "min": 15,
+        "max": 15
+      },
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 1,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 34684,
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 37008,
+      "nameJa": "エーテリアルシフト",
+      "nameEn": "Aetherial Shift",
+      "destination": "selfForward",
+      "count": 2,
+      "startMs": {
+        "median": 66,
+        "min": 64,
+        "max": 68
+      },
+      "endMs": {
+        "median": 724,
+        "min": 721,
+        "max": 727
+      },
+      "durationMs": {
+        "median": 658,
+        "min": 653,
+        "max": 663
+      },
+      "maxErrorMs": 16.9,
+      "distanceM": null,
+      "targetRadii": [],
+      "stopToEdgeM": null,
+      "travelM": {
+        "median": 15,
+        "min": 15,
+        "max": 15
+      },
+      "maxLocationErrorM": null,
+      "enemySelectedCount": 1,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 37008,
+        "castType": 1,
+        "range": 0,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": false,
+        "canTargetSelf": true,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    },
+    {
+      "actionId": 7419,
+      "nameJa": "ラインズステップ",
+      "nameEn": "Between the Lines",
+      "destination": "leyLines",
+      "count": 3,
+      "startMs": {
+        "median": 76,
+        "min": 65,
+        "max": 78
+      },
+      "endMs": {
+        "median": 719,
+        "min": 712,
+        "max": 728
+      },
+      "durationMs": {
+        "median": 647,
+        "min": 642,
+        "max": 652
+      },
+      "maxErrorMs": 16.3,
+      "distanceM": null,
+      "targetRadii": [],
+      "stopToEdgeM": null,
+      "travelM": {
+        "median": 8.91,
+        "min": 8.21,
+        "max": 22.89
+      },
+      "maxLocationErrorM": 0,
+      "enemySelectedCount": 0,
+      "allyCount": 0,
+      "overlapStationaryCount": 0,
+      "raw": {
+        "actionId": 7419,
+        "castType": 7,
+        "range": 25,
+        "effectRange": 0,
+        "xAxisModifier": 0,
+        "targetArea": true,
+        "canTargetSelf": false,
+        "canTargetParty": false,
+        "canTargetHostile": false,
+        "isPvP": false
+      }
+    }
+  ]
+}

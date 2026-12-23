@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 公式 SamplePlugin(goatcorp/SamplePlugin master, AGPL-3.0)の構成を参考にしている。 -->
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>0.1.0.0</Version>
+    <!-- マニフェスト項目(DalamudPackager がビルド時に ActionLens.json を生成する) -->
+    <Author>kudryavka</Author>
+    <Name>ActionLens</Name>
+    <Punchline>アクションの範囲・威力・使い分けを Tooltip に表示 / Shows action area, potency and comparisons in tooltips.</Punchline>
+    <Description>アクションの Tooltip に、効果範囲の形と寸法、対象数による威力の比較、継続効果の合計、推定回復量などを追記します。範囲プレビューと回復量シミュレーションの画面もあります。/actionlens で設定を開きます。
+数値は理論値や推定値で、未検証のものには印を付けています。ワールド表示の Direct3D 11 の描画方式は、実験的な機能です(初期状態は無効)。自動操作はせず、敵の攻撃の予兆も表示しません。
+
+ActionLens helps you understand actions: area shape, range, potency, comparisons by number of targets, and estimated healing. It also has an area preview and a healing simulator. Type /actionlens to open the settings.
+Values are theoretical or estimated, and unverified ones are marked. The Direct3D 11 world overlay is experimental and off by default. It does not automate combat, actions or targeting, and it does not show enemy attack telegraphs.</Description>
+    <!-- プラグイン一覧の地球儀が開く、このプラグインの開発リポジトリ。共通配布リポジトリではない。 -->
+    <RepoUrl>https://github.com/ungeho/ActionLens</RepoUrl>
+    <IconUrl>https://raw.githubusercontent.com/ungeho/ActionLens/main/images/icon.png</IconUrl>
+    <Tags>action;tooltip;skill;range;potency</Tags>
+    <PackageLicenseExpression>AGPL-3.0-or-later</PackageLicenseExpression>
+
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <SatelliteResourceLanguages>ja</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 配布物(zip)に、ライセンスと第三者の表示を入れる。 -->
+    <None Include="..\..\LICENSE" Link="LICENSE" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\THIRD_PARTY_NOTICES.md" Link="THIRD_PARTY_NOTICES.md" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ActionLens.Core\ActionLens.Core.csproj" />
+    <ProjectReference Include="..\ActionLens.Graphics\ActionLens.Graphics.csproj" />
+  </ItemGroup>
+</Project>

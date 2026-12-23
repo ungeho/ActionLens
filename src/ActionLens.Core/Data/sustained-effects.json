@@ -1,0 +1,564 @@
+{
+  "schemaVersion": 1,
+  "actions": [
+    {
+      "actionId": 137,
+      "nameJa": "リジェネ",
+      "nameEn": "Regen",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "intervalSeconds": {
+            "value": 3,
+            "basis": "measured",
+            "source": "docs/継続効果の検証記録.md 第13章(Lv100)"
+          },
+          "ticks": {
+            "initial": 0,
+            "minimum": 6,
+            "maximum": 6,
+            "expectedDurationSeconds": 18,
+            "basis": "measured",
+            "source": "docs/継続効果の検証記録.md 第13章(Lv100)"
+          }
+        }
+      ]
+    },
+    {
+      "actionId": 188,
+      "nameJa": "野戦治療の陣",
+      "nameEn": "Sacred Soil",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "delivery": "ground",
+          "durationAfterLine": "Creates a designated area",
+          "intervalSeconds": {
+            "value": 3,
+            "basis": "measured",
+            "source": "docs/継続効果の検証記録.md 第15章(Lv100)"
+          },
+          "ticks": {
+            "initial": 1,
+            "minimum": 6,
+            "maximum": 6,
+            "expectedDurationSeconds": 15,
+            "basis": "measured",
+            "source": "docs/継続効果の検証記録.md 第15章(Lv100)"
+          }
+        }
+      ]
+    },
+    {
+      "actionId": 803,
+      "nameJa": "光の囁き",
+      "nameEn": "Whispering Dawn",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "intervalSeconds": {
+            "value": 3,
+            "basis": "measured",
+            "source": "docs/継続効果の検証記録.md 第15章(Lv100)"
+          },
+          "ticks": {
+            "initial": 0,
+            "minimum": 7,
+            "maximum": 7,
+            "expectedDurationSeconds": 21,
+            "basis": "measured",
+            "source": "docs/継続効果の検証記録.md 第15章(Lv100)"
+          },
+          "actor": {
+            "value": "faerie",
+            "basis": "measured",
+            "source": "docs/継続効果の検証記録.md 第15・16章。本体とは別の能力値で計算され、本体との比は装備で変わる"
+          }
+        }
+      ]
+    },
+    {
+      "actionId": 2270,
+      "nameJa": "土遁の術",
+      "nameEn": "Doton",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "ticks": {
+            "initial": null,
+            "minimum": 7,
+            "maximum": 7,
+            "expectedDurationSeconds": 18,
+            "basis": "publicSource",
+            "source": "The Balance(2024-08)と Wiki の記載。ゲーム内では未検証"
+          }
+        }
+      ]
+    },
+    {
+      "actionId": 3569,
+      "nameJa": "アサイラム",
+      "nameEn": "Asylum",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "intervalSeconds": {
+            "value": 3,
+            "basis": "measured",
+            "source": "docs/継続効果の検証記録.md 第13・14章(Lv100 と Lv76)"
+          },
+          "ticks": {
+            "initial": 1,
+            "minimum": 9,
+            "maximum": 9,
+            "expectedDurationSeconds": 24,
+            "basis": "measured",
+            "source": "docs/継続効果の検証記録.md 第13・14章(Lv100 と Lv76)"
+          },
+          "modifier": {
+            "initialTick": {
+              "value": true,
+              "basis": "measured",
+              "source": "docs/継続効果の検証記録.md 第13章(Lv100)。±3% の乱数を仮定した判定"
+            },
+            "periodicTick": {
+              "value": true,
+              "basis": "measured",
+              "source": "docs/継続効果の検証記録.md 第13章(Lv100)。±3% の乱数を仮定した判定"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "actionId": 3613,
+      "nameJa": "運命の輪",
+      "nameEn": "Collective Unconscious",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "delivery": "attached",
+          "activation": "onUse",
+          "termination": "renewed"
+        }
+      ]
+    },
+    {
+      "actionId": 3639,
+      "nameJa": "ソルトアース",
+      "nameEn": "Salted Earth",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "ticks": {
+            "initial": 1,
+            "minimum": 6,
+            "maximum": 6,
+            "expectedDurationSeconds": 15,
+            "basis": "publicSource",
+            "source": "The Balance(7.5)の記載。ゲーム内では未検証"
+          }
+        }
+      ]
+    },
+    {
+      "actionId": 7382,
+      "nameJa": "インターベンション",
+      "nameEn": "Intervention",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "activation": "onUse"
+        }
+      ]
+    },
+    {
+      "actionId": 7394,
+      "nameJa": "金剛の極意",
+      "nameEn": "Riddle of Earth",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "activation": "damageTaken"
+        }
+      ]
+    },
+    {
+      "actionId": 7418,
+      "nameJa": "フレイムスロアー",
+      "nameEn": "Flamethrower",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "intervalSeconds": {
+            "value": 1,
+            "basis": "publicSource",
+            "source": "Wiki(2026-07 編集)の記載。ゲーム内では未検証"
+          },
+          "ticks": {
+            "initial": 1,
+            "minimum": 11,
+            "maximum": 11,
+            "expectedDurationSeconds": 10,
+            "basis": "publicSource",
+            "source": "Wiki(2026-07 編集)の記載。ゲーム内では未検証"
+          }
+        }
+      ]
+    },
+    {
+      "actionId": 7437,
+      "nameJa": "エーテルパクト",
+      "nameEn": "Aetherpact",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "activation": "onUse",
+          "termination": "openEnded",
+          "actor": {
+            "value": "faerie",
+            "basis": "description",
+            "source": "エーテルパクト(7437)の説明文「Orders faerie to execute Fey Union」"
+          }
+        }
+      ]
+    },
+    {
+      "actionId": 7438,
+      "nameJa": "フェイユニオン",
+      "nameEn": "Fey Union",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "termination": "openEnded",
+          "actor": {
+            "value": "faerie",
+            "basis": "description",
+            "source": "エーテルパクト(7437)の説明文「Orders faerie to execute Fey Union」"
+          }
+        }
+      ]
+    },
+    {
+      "actionId": 16517,
+      "nameJa": "不死鳥の翼",
+      "nameEn": "Everlasting Flight",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "actor": {
+            "value": "unknown",
+            "basis": "assumed",
+            "source": "召喚したデミ・フェニックスが実行するとみられるが、説明文に記載がなく未検証"
+          }
+        }
+      ]
+    },
+    {
+      "actionId": 16537,
+      "nameJa": "光の囁き",
+      "nameEn": "Whispering Dawn",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "activation": "onUse",
+          "intervalSeconds": {
+            "value": 3,
+            "basis": "measured",
+            "source": "docs/継続効果の検証記録.md 第15章(Lv100、フェアリーが実行した場合)。セラフィムでは未検証"
+          },
+          "ticks": {
+            "initial": 0,
+            "minimum": 7,
+            "maximum": 7,
+            "expectedDurationSeconds": 21,
+            "basis": "measured",
+            "source": "docs/継続効果の検証記録.md 第15章(Lv100、フェアリーが実行した場合)。セラフィムでは未検証"
+          }
+        }
+      ]
+    },
+    {
+      "actionId": 16550,
+      "nameJa": "光輝の囁き",
+      "nameEn": "Angel's Whisper",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "actor": {
+            "value": "seraph",
+            "basis": "description",
+            "source": "光の囁き(16537)の説明文「orders her to execute Angel's Whisper」"
+          }
+        }
+      ]
+    },
+    {
+      "actionId": 18880,
+      "nameJa": "土遁の術",
+      "nameEn": "Doton",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "ticks": {
+            "initial": null,
+            "minimum": 7,
+            "maximum": 7,
+            "expectedDurationSeconds": 18,
+            "basis": "publicSource",
+            "source": "The Balance(2024-08)と Wiki の記載。ゲーム内では未検証"
+          }
+        }
+      ]
+    },
+    {
+      "actionId": 23288,
+      "nameJa": "鬼宿脚",
+      "nameEn": "Phantom Flurry",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "intervalSeconds": {
+            "value": 1,
+            "basis": "publicSource",
+            "source": "Wiki(2026-07 編集)の記載。ゲーム内では未検証"
+          },
+          "ticks": {
+            "initial": null,
+            "minimum": 6,
+            "maximum": 6,
+            "expectedDurationSeconds": 5,
+            "basis": "publicSource",
+            "source": "Wiki(2026-07 編集)の記載。ゲーム内では未検証"
+          },
+          "exclusiveUse": {
+            "ticks": 5,
+            "expectedDurationSeconds": 5,
+            "basis": "publicSource",
+            "source": "Wiki(2026-07 編集)の記載。ゲーム内では未検証"
+          }
+        }
+      ]
+    },
+    {
+      "actionId": 23289,
+      "nameJa": "鬼宿脚",
+      "nameEn": "Phantom Flurry",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "intervalSeconds": {
+            "value": 1,
+            "basis": "publicSource",
+            "source": "Wiki(2026-07 編集)の記載。ゲーム内では未検証"
+          },
+          "ticks": {
+            "initial": null,
+            "minimum": 6,
+            "maximum": 6,
+            "expectedDurationSeconds": 5,
+            "basis": "publicSource",
+            "source": "Wiki(2026-07 編集)の記載。ゲーム内では未検証"
+          },
+          "exclusiveUse": {
+            "ticks": 5,
+            "expectedDurationSeconds": 5,
+            "basis": "publicSource",
+            "source": "Wiki(2026-07 編集)の記載。ゲーム内では未検証"
+          }
+        }
+      ]
+    },
+    {
+      "actionId": 24298,
+      "nameJa": "ケーラコレ",
+      "nameEn": "Kerachole",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "intervalSeconds": {
+            "value": 3,
+            "basis": "measured",
+            "source": "docs/継続効果の検証記録.md 第1・5章(Lv100)"
+          },
+          "ticks": {
+            "initial": 0,
+            "minimum": 5,
+            "maximum": 5,
+            "expectedDurationSeconds": 15,
+            "basis": "measured",
+            "source": "docs/継続効果の検証記録.md 第1・5章(Lv100)"
+          }
+        }
+      ]
+    },
+    {
+      "actionId": 24302,
+      "nameJa": "ピュシスII",
+      "nameEn": "Physis II",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "intervalSeconds": {
+            "value": 3,
+            "basis": "measured",
+            "source": "docs/継続効果の検証記録.md 第1・5章(Lv100)"
+          },
+          "ticks": {
+            "initial": 0,
+            "minimum": 5,
+            "maximum": 5,
+            "expectedDurationSeconds": 15,
+            "basis": "measured",
+            "source": "docs/継続効果の検証記録.md 第1・5章(Lv100)"
+          },
+          "modifier": {
+            "periodicTick": {
+              "value": false,
+              "basis": "measured",
+              "source": "docs/継続効果の検証記録.md 第3・5章(Lv100)。同じ効果中の他の回復には乗る"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "actionId": 24404,
+      "nameJa": "アルケインクレスト",
+      "nameEn": "Arcane Crest",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "activation": "barrierAbsorbed"
+        }
+      ]
+    },
+    {
+      "actionId": 25746,
+      "nameJa": "ホーリーシェルトロン",
+      "nameEn": "Holy Sheltron",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "activation": "onUse"
+        }
+      ]
+    },
+    {
+      "actionId": 25830,
+      "nameJa": "再生の炎",
+      "nameEn": "Rekindle",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "activation": "lowHpOrExpired"
+        }
+      ]
+    },
+    {
+      "actionId": 34569,
+      "nameJa": "泥団子遊び",
+      "nameEn": "Peat Pelt",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "activation": "onUse"
+        }
+      ]
+    },
+    {
+      "actionId": 34570,
+      "nameJa": "大掃除",
+      "nameEn": "Deep Clean",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "activation": "stackScaling"
+        },
+        {
+          "activation": "stackMaximum"
+        }
+      ]
+    },
+    {
+      "actionId": 34579,
+      "nameJa": "必滅の炎",
+      "nameEn": "Mortal Flame",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "termination": "openEnded"
+        }
+      ]
+    },
+    {
+      "actionId": 36923,
+      "nameJa": "ダムネーション",
+      "nameEn": "Damnation",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "activation": "expiredOrDamageTaken"
+        }
+      ]
+    },
+    {
+      "actionId": 36962,
+      "nameJa": "天眼通",
+      "nameEn": "Tengentsu",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "activation": "damageTaken",
+          "durationAfterLine": "Tengentsu's Foresight Effect:"
+        }
+      ]
+    },
+    {
+      "actionId": 37011,
+      "nameJa": "ディヴァインカレス",
+      "nameEn": "Divine Caress",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "activation": "barrierExpired"
+        }
+      ]
+    },
+    {
+      "actionId": 37014,
+      "nameJa": "セラフィズム",
+      "nameEn": "Seraphism",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "durationAfterLine": "Additional Effect: Resets Emergency Tactics",
+          "ticks": {
+            "initial": null,
+            "minimum": 7,
+            "maximum": 8,
+            "expectedDurationSeconds": 20,
+            "basis": "publicSource",
+            "source": "The Balance(7.4)の記載。発動のタイミングで変わるとされる。ゲーム内では未検証"
+          },
+          "actor": {
+            "value": "unknown",
+            "basis": "assumed",
+            "source": "本体とペットのどちらの能力値で計算されるか、未検証"
+          }
+        }
+      ]
+    },
+    {
+      "actionId": 44899,
+      "nameJa": "シードサワー",
+      "nameEn": "Seedsower",
+      "gameVersion": "2026.11.25.0000.0000",
+      "effects": [
+        {
+          "activation": "onUse"
+        }
+      ]
+    }
+  ]
+}
