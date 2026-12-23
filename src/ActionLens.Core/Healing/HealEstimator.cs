@@ -4,6 +4,7 @@
 using System.Globalization;
 using System.Text.RegularExpressions;
 using ActionLens.Core.Potency;
+using ActionLens.Core.Speed;
 using ActionLens.Core.Sustained;
 
 namespace ActionLens.Core.Healing;
@@ -23,6 +24,8 @@ public sealed partial class HealEstimator(HealModelSet data)
 {
     /// <summary>妖精のジョブ係数。主能力値の基準と武器の項の両方に使う。</summary>
     private const int PetJobModifier = 100;
+
+    private readonly SpeedEvaluator speed = new(data);
 
     /// <summary>回復・バリアのないアクションでは null。</summary>
     public HealEstimate? Estimate(PotencyProfile profile, PotencyTimeline timeline, CharacterStats? stats)
@@ -56,6 +59,11 @@ public sealed partial class HealEstimator(HealModelSet data)
         if (stats is not { WeaponDamage: > 0, MainStat: > 0 })
         {
             return (null, HpUnsupportedReason.StatsUnavailable);
+        }
+
+        if (NotApplicable(stats) is { } mismatch)
+        {
+            return (null, mismatch);
         }
 
         if (stats.IsLimitedJob)
@@ -98,20 +106,28 @@ public sealed partial class HealEstimator(HealModelSet data)
             new(
                 actor, level, main, modifier, stats.WeaponDamage + (level.Main * modifier / 1000),
                 Step(140, stats.Determination, level.Main), Step(112, stats.Tenacity, level.Sub), 1 + (stats.HealingTraitPercent / 100m),
-                Step(130, stats.Speed, level.Sub), 0.4m + Step(200, stats.CriticalHit, level.Sub),
+                SpeedRules.Multiplier(stats.Speed, stats.Level)!.Value, 0.4m + Step(200, stats.CriticalHit, level.Sub),
                 data.FindVerified(stats.ClassJobId, stats.Level, Measured(actor))),
             null);
     }
 
+    private static HpUnsupportedReason? NotApplicable(CharacterStats stats) => stats.NotApplicable switch
+    {
+        StatsMismatch.OtherJob => HpUnsupportedReason.OtherJob,
+        StatsMismatch.AboveLevel => HpUnsupportedReason.AboveLevel,
+        _ => null,
+    };
+
     /// <summary>回復力1回分の範囲。</summary>
-    public static HpRange Calculate(HpModel model, int potency, bool scalesWithSpeed, decimal modifierFactor, decimal variancePercent, bool critical)
+    /// <param name="speedFactor">速度の倍率。直接回復では 1。</param>
+    public static HpRange Calculate(HpModel model, int potency, decimal speedFactor, decimal modifierFactor, decimal variancePercent, bool critical)
     {
         var level = model.LevelModel;
         var main = 100 + (level.Coefficient * (model.MainStat - level.Main) / level.Main);
         decimal[] factors =
         [
             model.WeaponTerm / 100m, model.Determination, model.Tenacity, model.Trait,
-            scalesWithSpeed ? model.Speed : 1, modifierFactor, critical ? model.Critical : 1,
+            speedFactor, modifierFactor, critical ? model.Critical : 1,
         ];
         var low = factors.Aggregate(decimal.Floor(potency * decimal.Floor(main) / 100), (v, f) => decimal.Floor(v * f));
         var high = factors.Aggregate(potency * main / 100, (v, f) => v * f);
@@ -122,7 +138,7 @@ public sealed partial class HealEstimator(HealModelSet data)
     private HpEstimate EstimatePart(
         uint actionId, ValuePart part, PotencyTimeline timeline, CharacterStats? stats, Dictionary<EffectActor, HpModel> models)
     {
-        var actor = data.FindActor(actionId)?.Actor ?? part.Actor.Value;
+        var actor = data.ActorOf(actionId, part.Actor.Value);
         var variance = VarianceRules.HalfWidthPercent(part.Variance);
         var hits = part.Role == PartRole.Immediate ? part.Count!.Maximum : 1;
         var (factor, unknownModifier) = ModifierOf(part, timeline);
@@ -132,25 +148,41 @@ public sealed partial class HealEstimator(HealModelSet data)
             reason = HpUnsupportedReason.VarianceUnknown;
         }
 
+        // 相当回復力の表示と同じ判定。倍率は丸めた表示の値ではなく、能力値から求めたものを使う。
+        var judged = part.Role == PartRole.Immediate ? null : speed.Evaluate(actionId, ActionKind.Unknown, part, stats);
+        var speedFactor = judged == null ? 1 : judged.Multiplier;
+        if (reason == null && speedFactor == null)
+        {
+            reason = HpUnsupportedReason.SpeedUnknown;
+        }
+
         var unverified = new List<UnverifiedCondition>();
         HpRange? normal = null, critical = null;
         if (reason == null)
         {
             unverified.AddRange(FindUnverified(stats!, actor, part.Variance));
+            if (judged?.Reference.Status == SpeedStatus.Provisional)
+            {
+                unverified.Add(UnverifiedCondition.SpeedStat);
+            }
+
             if (unknownModifier)
             {
                 unverified.Add(UnverifiedCondition.SelfModifier);
             }
 
             HpRange Range(bool crit) =>
-                Calculate(model!, part.Potency, part.ScalesWithSpeed, factor, variance!.Value, crit).Times(hits, hits);
+                Calculate(model!, part.Potency, speedFactor!.Value, factor, variance!.Value, crit).Times(hits, hits);
             normal = Range(false);
             critical = Range(true);
         }
 
         return new(
             part.Component, part.Role, part.Potency, hits, part.Condition, part.Role == PartRole.Immediate ? null : part.Count, actor, part.Variance, variance,
-            factor, normal, critical, unverified, reason);
+            factor, normal, critical, unverified, reason)
+        {
+            SpeedFactor = speedFactor ?? 1,
+        };
     }
 
     /// <summary>
@@ -175,7 +207,7 @@ public sealed partial class HealEstimator(HealModelSet data)
         HpRange? Calc(int potency, bool critical) =>
             t.Normal == null ? null
             : potency == 0 ? new(0, 0)
-            : Calculate(models[t.Actor], potency, false, t.ModifierFactor, t.VariancePercent!.Value, critical);
+            : Calculate(models[t.Actor], potency, 1, t.ModifierFactor, t.VariancePercent!.Value, critical);
         var outcomes = Enumerable.Range(0, s.Stacks + 1).Select(n =>
         {
             var remaining = s.Stacks - n;
@@ -240,6 +272,11 @@ public sealed partial class HealEstimator(HealModelSet data)
         switch (c.BarrierBasis)
         {
             case BarrierBasis.PercentOfMaximumHp:
+                if (stats != null && NotApplicable(stats) is { } mismatch)
+                {
+                    return Unsupported(mismatch);
+                }
+
                 if (stats?.MaximumHp is not > 0)
                 {
                     return Unsupported(stats?.MaximumHpNotSimulated == true ? HpUnsupportedReason.MaximumHpNotSimulated : HpUnsupportedReason.StatsUnavailable);
@@ -270,7 +307,7 @@ public sealed partial class HealEstimator(HealModelSet data)
                     null, [.. source.Unverified, UnverifiedCondition.BarrierRatio], null);
 
             default:
-                var actor = data.FindActor(profile.ActionId)?.Actor ?? EffectActor.Player;
+                var actor = data.ActorOf(profile.ActionId, EffectActor.Player);
                 var (model, reason) = GetModel(stats, actor, models);
                 if (model == null)
                 {
@@ -280,7 +317,7 @@ public sealed partial class HealEstimator(HealModelSet data)
                 // 回復力相当のバリアがクリティカルになるかは分からないので、通常の値だけを出す。
                 var variance = VarianceRules.HalfWidthPercent(VarianceRule.DirectHeal)!.Value;
                 return new(
-                    BarrierBasis.EquivalentPotency, c.Value, condition, Calculate(model, c.Value, false, 1, variance, false), null, null, null,
+                    BarrierBasis.EquivalentPotency, c.Value, condition, Calculate(model, c.Value, 1, 1, variance, false), null, null, null,
                     [.. FindUnverified(stats!, actor, VarianceRule.DirectHeal), UnverifiedCondition.BarrierModel], null);
         }
     }

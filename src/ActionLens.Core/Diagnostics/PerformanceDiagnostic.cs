@@ -4,6 +4,7 @@
 using ActionLens.Core.Comparison;
 using ActionLens.Core.Healing;
 using ActionLens.Core.Potency;
+using ActionLens.Core.Speed;
 using ActionLens.Core.Sustained;
 
 namespace ActionLens.Core.Diagnostics;
@@ -30,6 +31,9 @@ public sealed record PerformanceDiagnostic(
     /// <summary>通常の範囲攻撃を 1.00 とした相対威力。対象のルールがない技では空。</summary>
     public IReadOnlyList<RelativeDiagnostic> Relative { get; init; } = [];
 
+    /// <summary>現在の速度を反映した相当威力。<see cref="TimelineDiagnostic.Sustained"/> と同じ順。表示の設定にかかわらず出力する。</summary>
+    public IReadOnlyList<SpeedAdjustedEffect> Speed { get; init; } = [];
+
     public static PerformanceDiagnostic From(PerformanceInfo info) => new(
         "en",
         info.Profile.ClassJobId,
@@ -47,6 +51,7 @@ public sealed record PerformanceDiagnostic(
         info.Combos.Select(ComboDiagnostic.From).ToList())
     {
         Relative = info.Relative.Select(RelativeDiagnostic.From).ToList(),
+        Speed = info.Speed,
     };
 }
 

@@ -5,6 +5,7 @@ using System.Text.Json.Serialization;
 using System.Text.RegularExpressions;
 using ActionLens.Core.Areas;
 using ActionLens.Core.Potency;
+using ActionLens.Core.Speed;
 
 namespace ActionLens.Core.Comparison;
 
@@ -29,6 +30,14 @@ public sealed record ActionFacts(
     int AdditionalCooldownGroup = 0,
     int MaxCharges = 0)
 {
+    /// <summary>アクションの分類。速度の補正で、どちらの速度を使うかを決める。</summary>
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault)]
+    public ActionKind Kind { get; init; }
+
+    /// <summary>使えるクラス・ジョブ(ClassJobCategory)。分からなければ null。</summary>
+    [JsonIgnore]
+    public IReadOnlySet<int>? UsableJobs { get; init; }
+
     /// <summary>GCD を共有するアクションのリキャストグループ。</summary>
     public const int GlobalCooldownGroup = 58;
 

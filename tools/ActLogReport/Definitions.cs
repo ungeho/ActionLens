@@ -8,10 +8,11 @@ enum TechniqueKind { PersonalHot, GroundHot, DirectHeal, Damage }
 /// <param name="OwnBoosts">その技自身が付ける被回復上昇。</param>
 /// <param name="Potency">レベルごとの、説明文の値(2026.11.25)。</param>
 /// <param name="WindowSeconds">発動から、tick を探す秒数。</param>
+/// <param name="HealsSelfByAttack">攻撃の自己回復。ログでは、回復の効果が攻撃対象の行に出る。</param>
 /// <param name="JobPotency">値がジョブでも変わる技だけに指定する(ジョブ、レベルの順)。指定があれば Potency より優先する。</param>
 sealed record Technique(
     string Key, string Name, TechniqueKind Kind, uint[] ActionIds, uint[] StatusIds, uint[] OwnBoosts,
-    Func<int, double?> Potency, double WindowSeconds, Func<int, int, double?>? JobPotency = null);
+    Func<int, double?> Potency, double WindowSeconds, Func<int, int, double?>? JobPotency = null, bool HealsSelfByAttack = false);
 
 static class Definitions
 {
@@ -37,6 +38,11 @@ static class Definitions
         new("secondwind", "内丹", TechniqueKind.DirectHeal, [7541], [], [], _ => null, 0, SecondWind),
         new("vercure", "ヴァルケアル", TechniqueKind.DirectHeal, [7514], [], [], _ => 350, 0),
         new("salted", "ソルトアース", TechniqueKind.Damage, [3639], [749, 3036], [], _ => 50, 22),
+        new("doton", "土遁の術", TechniqueKind.Damage, [2270, 18880], [501, 3187], [], lv => lv == 100 ? 80 : null, 25),
+        new("aurora", "オーロラ", TechniqueKind.PersonalHot, [16151], [1835, 2065], [], _ => 300, 22),
+        // 速度の計測で、同じ装備の「速度の効かない直接効果」の基準にする。比だけを使うので、レベルで変わる威力は持たない。
+        new("brutalshell", "ブルータルシェル(自己回復)", TechniqueKind.DirectHeal, [16139], [], [], _ => null, 0, HealsSelfByAttack: true),
+        new("hardslash", "ハードスラッシュ", TechniqueKind.Damage, [3617], [], [], _ => null, 0),
         new("flamethrower", "フレイムスロアー", TechniqueKind.Damage, [7418], [1205, 1455], [], _ => 120, 13),
     ];
 

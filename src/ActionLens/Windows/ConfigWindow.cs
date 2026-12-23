@@ -225,6 +225,13 @@ public sealed class ConfigWindow : Window
         }
 
         Gap();
+        var showSpeed = configuration.ShowSpeedAdjusted;
+        if (Checkbox("Config.ShowSpeedAdjusted", ref showSpeed, "Config.ShowSpeedAdjustedShort", "Config.ShowSpeedAdjustedHelp"))
+        {
+            configuration.ShowSpeedAdjusted = showSpeed;
+        }
+
+        Gap();
         Heading("Config.DelayDisplay");
         foreach (var scope in DelayScopes)
         {

@@ -16,7 +16,7 @@ public class SettingsTransferTests
     private static readonly SettingsSnapshot Changed = SettingsSnapshot.Default with
     {
         ShowTooltipInfo = false, DisplayMode = TooltipDisplayMode.Detailed, Language = DisplayLanguage.English, ShowAreaFigure = false,
-        ApplicationDelayDisplay = DelayDisplayScope.Hidden, ShowCountdownAim = false, AlignTooltipRows = false, ShowInfoEvidence = false, ShowInfoGlossary = false,
+        ApplicationDelayDisplay = DelayDisplayScope.Hidden, ShowCountdownAim = false, ShowSpeedAdjusted = false, AlignTooltipRows = false, ShowInfoEvidence = false, ShowInfoGlossary = false,
     };
 
     private static string Wrap(string settings, string plugin = "\"ActionLens\"", string format = "1") =>
@@ -122,7 +122,7 @@ public class SettingsTransferTests
     public void Default_IsTheConventionalDisplay()
     {
         var d = SettingsSnapshot.Default;
-        Assert.True(d is { ShowTooltipInfo: true, DisplayMode: TooltipDisplayMode.Normal, Language: DisplayLanguage.Auto, ShowAreaFigure: true, ShowHpEstimate: true });
+        Assert.True(d is { ShowTooltipInfo: true, DisplayMode: TooltipDisplayMode.Normal, Language: DisplayLanguage.Auto, ShowAreaFigure: true, ShowHpEstimate: true, ShowSpeedAdjusted: true });
         Assert.True(d is { ApplicationDelayDisplay: DelayDisplayScope.Important, ShowCountdownAim: true, ShowMovementTiming: true, AlignTooltipRows: true });
         Assert.True(d is { ShowInfoEvidence: true, ShowInfoConditions: true, ShowInfoSupplements: true, ShowInfoGlossary: true });
     }

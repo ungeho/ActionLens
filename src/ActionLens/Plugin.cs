@@ -7,6 +7,7 @@ using ActionLens.Core.Comparison;
 using ActionLens.Core.Effects;
 using ActionLens.Core.Healing;
 using ActionLens.Core.Potency;
+using ActionLens.Core.Speed;
 using ActionLens.Core.Sustained;
 using ActionLens.Core.Timing;
 using ActionLens.Core.WorldPreviews;
@@ -21,6 +22,7 @@ using Dalamud.Game.Command;
 using Dalamud.Interface.Windowing;
 using Dalamud.Plugin;
 using Dalamud.Plugin.Services;
+using ParamGrow = Lumina.Excel.Sheets.ParamGrow;
 
 namespace ActionLens;
 
@@ -113,6 +115,15 @@ public sealed class Plugin : IDalamudPlugin
             log.Warning($"HP換算のデータに問題があります: {issue}");
         }
 
+        // 計算には内蔵の表だけを使う。ゲームの更新で値が変わったら、気付けるように記録する。
+        var changedLevels = LevelParameters.All
+            .Where(l => dataManager.GetExcelSheet<ParamGrow>().GetRowOrDefault((uint)l.Level) is { } row && (row.BaseSpeed != l.Sub || row.LevelModifier != l.Divisor))
+            .Select(l => l.Level).ToList();
+        if (changedLevels.Count > 0)
+        {
+            log.Warning($"レベルごとの基準値と除数が、ゲームデータと違います: Lv{string.Join(", ", changedLevels)}");
+        }
+
         var hitTotals = HitTotalSet.LoadEmbedded();
         foreach (var issue in hitTotals.Issues)
         {
@@ -167,7 +178,8 @@ public sealed class Plugin : IDalamudPlugin
 
         var analyzer = new PerformanceAnalyzer(
             potencies, new ComparisonEngine(rules, potencies, areaResolver, sustainedResolver, comboEngine), sustainedResolver, new HealEstimator(healModels),
-            comboEngine, new RelativePotencyEngine(relativeRules, potencies, areaResolver, sustainedResolver, comboEngine));
+            comboEngine, new RelativePotencyEngine(relativeRules, potencies, areaResolver, sustainedResolver, comboEngine),
+            new SpeedAdjuster(healModels));
         var statsReader = new CharacterStatsReader(dataManager, playerState, objectTable, partyList, buddyList, log);
         var rangeEffectResolver = new RangeEffectResolver(rangeEffects, areaResolver, potencies);
         tooltipAugmenter = new ActionTooltipAugmenter(

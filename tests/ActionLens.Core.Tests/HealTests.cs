@@ -106,7 +106,7 @@ public class HealTests
     {
         var model = new HealEstimator(Data).BuildModel(WhiteMage, EffectActor.Player).Model!;
         var old = model with { LevelModel = model.LevelModel with { Coefficient = 170.8m } };
-        var range = HealEstimator.Calculate(old, 500, false, 1, 3, false);
+        var range = HealEstimator.Calculate(old, 500, 1, 1, 3, false);
 
         var cures = Observations.EnumerateArray()
             .Where(g => g.GetProperty("actionId").GetInt32() == 120 && !g.GetProperty("critical").GetBoolean()
@@ -141,7 +141,7 @@ public class HealTests
             };
             var model = new HealEstimator(Data).BuildModel(stats, EffectActor.Player).Model!;
             model = model with { LevelModel = model.LevelModel with { Coefficient = (decimal)coefficient } };
-            var range = HealEstimator.Calculate(model, 500, false, 1, 3, g.GetProperty("critical").GetBoolean());
+            var range = HealEstimator.Calculate(model, 500, 1, 1, 3, g.GetProperty("critical").GetBoolean());
             return g.GetProperty("amounts").EnumerateArray().All(a => a.GetInt32() >= range.Minimum && a.GetInt32() <= range.Maximum);
         });
         Assert.Equal(fits, all);
@@ -154,7 +154,7 @@ public class HealTests
         var estimator = new HealEstimator(Data);
         decimal Ratio(CharacterStats s)
         {
-            decimal Mid(EffectActor actor) => HealEstimator.Calculate(estimator.BuildModel(s, actor).Model!, 10000, false, 1, 0, false).Mid;
+            decimal Mid(EffectActor actor) => HealEstimator.Calculate(estimator.BuildModel(s, actor).Model!, 10000, 1, 1, 0, false).Mid;
             return Mid(EffectActor.Faerie) / Mid(EffectActor.Player);
         }
 
@@ -554,9 +554,9 @@ public class HealTests
         // 本人のケアル(回復力500)と同じ倍率。設置物固有の補正は含めない。
         var model = new HealEstimator(Data).BuildModel(WhiteMage, EffectActor.Player).Model!;
         Assert.Equal(EffectActor.Player, Assert.Single(e.Models).Actor);
-        Assert.Equal(HealEstimator.Calculate(model, 400, false, 1, 3, false), bell.Triggered.Normal);
-        Assert.Equal(HealEstimator.Calculate(model, 200, false, 1, 3, false), bell.PerStackNormal);
-        Assert.Equal(HealEstimator.Calculate(model, 200, false, 1, 3, true), bell.PerStackCritical);
+        Assert.Equal(HealEstimator.Calculate(model, 400, 1, 1, 3, false), bell.Triggered.Normal);
+        Assert.Equal(HealEstimator.Calculate(model, 200, 1, 1, 3, false), bell.PerStackNormal);
+        Assert.Equal(HealEstimator.Calculate(model, 200, 1, 1, 3, true), bell.PerStackCritical);
         Assert.NotEqual(new HealEstimator(Data).BuildModel(WhiteMage, EffectActor.Faerie).Model!.MainStat, model.MainStat);
 
         Assert.Equal([0, 1, 2, 3, 4, 5], bell.Outcomes.Select(o => o.Triggers));
@@ -566,7 +566,7 @@ public class HealTests
 
         // 終了時の回復は、残りスタック数を掛けた回復力で1回分として計算する。
         var two = bell.Outcomes[2];
-        Assert.Equal(bell.Triggered.Normal!.Times(2, 2) + HealEstimator.Calculate(model, 600, false, 1, 3, false), two.Normal);
+        Assert.Equal(bell.Triggered.Normal!.Times(2, 2) + HealEstimator.Calculate(model, 600, 1, 1, 3, false), two.Normal);
         Assert.Equal(bell.Triggered.Normal.Times(5, 5), bell.Outcomes[5].Normal);
         Assert.Contains(UnverifiedCondition.PlacedObjectModifier, bell.Unverified);
         Assert.Equal((0.963m, 1.036m), (bell.ObservedRatioMinimum, bell.ObservedRatioMaximum));

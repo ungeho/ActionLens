@@ -54,7 +54,7 @@ public sealed class CharacterStatsReader(
             };
             return new CharacterStats(
                 (int)job.RowId, level, kind, Attribute(main), modifier, Attribute(PlayerAttribute.Determination), Attribute(PlayerAttribute.CriticalHit),
-                Attribute(PlayerAttribute.Tenacity), Attribute(magic ? PlayerAttribute.SpellSpeed : PlayerAttribute.SkillSpeed),
+                Attribute(PlayerAttribute.Tenacity), Attribute(PlayerAttribute.SpellSpeed),
                 weapon.Damage, weapon.Synced, weapon.Uncertain, Attribute(magic ? PlayerAttribute.MagicDamage : PlayerAttribute.PhysicalDamage),
                 CharacterStatRules.HealingTraitPercent(TraitsOf(job), level), bonus ?? 0, (int)player.MaxHp,
                 Math.Max(partyList.Length, 1 + buddyList.Length),
@@ -62,6 +62,7 @@ public sealed class CharacterStatsReader(
             {
                 WeaponItemLevelCap = weapon.CapInfo,
                 DutyEntry = ReadDutyEntry(ContentFinderConditionId()),
+                SkillSpeed = Attribute(PlayerAttribute.SkillSpeed),
             };
         }
         catch (Exception ex)

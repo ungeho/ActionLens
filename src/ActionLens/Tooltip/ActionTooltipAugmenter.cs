@@ -49,6 +49,10 @@ public sealed unsafe class ActionTooltipAugmenter : IDisposable
     private const ushort LabelColor = 504;
     private const ushort LabelEdgeColor = 505;
 
+    // 強調する行の色。
+    private const ushort EmphasisColor = 506;
+    private const ushort EmphasisEdgeColor = 507;
+
     private readonly IAddonLifecycle addonLifecycle;
     private readonly IDataManager dataManager;
     private readonly IClientState clientState;
@@ -285,7 +289,7 @@ public sealed unsafe class ActionTooltipAugmenter : IDisposable
             countdown: CountdownAimTooltipFormatter.Lines(mode, configuration.ShowCountdownAim, configuration.ApplicationDelayDisplay, analysis.CountdownAim, localizer),
             movement: configuration.ShowMovementTiming ? MovementTooltipFormatter.Lines(mode, analysis.Movement, localizer) : [],
             performance: analysis.Performance is { } performance
-                ? performanceFormatter.Lines(mode, analysis.Info.DisplayedActionId, performance, configuration.ShowHpEstimate)
+                ? performanceFormatter.Lines(mode, analysis.Info.DisplayedActionId, performance, configuration.ShowHpEstimate, configuration.ShowSpeedAdjusted)
                 : []);
 
         // 情報ブロックの表示設定を当てはめてから、用語解説を足し、共通の整列処理に渡す(開発者表示では全情報)。
@@ -499,7 +503,15 @@ public sealed unsafe class ActionTooltipAugmenter : IDisposable
         // 文言はマクロ文字列として解釈させず、通常のテキストとして追加する。
         foreach (var line in lines)
         {
-            sb.AppendNewLine().Append(line);
+            sb.AppendNewLine();
+            if (line.Length > 0 && line[0] == TooltipRow.Emphasized)
+            {
+                sb.PushColorType(EmphasisColor).PushEdgeColorType(EmphasisEdgeColor).Append(line[1..]).PopEdgeColorType().PopColorType();
+            }
+            else
+            {
+                sb.Append(line);
+            }
         }
 
         return sb.ToArray();

@@ -33,6 +33,9 @@ public sealed class Configuration : IPluginConfiguration
     /// <summary>HP回復量とバリア量の推定を表示する。以前の設定にはないので、表示になる。</summary>
     public bool ShowHpEstimate { get; set; } = SettingsSnapshot.Default.ShowHpEstimate;
 
+    /// <summary>継続効果の、現在の速度を反映した相当威力・相当回復力を表示する。以前の設定にはないので、表示になる。</summary>
+    public bool ShowSpeedAdjusted { get; set; } = SettingsSnapshot.Default.ShowSpeedAdjusted;
+
     /// <summary>効果適用遅延を表示する技。バージョン2までの設定では、<see cref="ShowApplicationDelay"/> から決める。</summary>
     public DelayDisplayScope ApplicationDelayDisplay { get; set; } = SettingsSnapshot.Default.ApplicationDelayDisplay;
 
@@ -86,7 +89,7 @@ public sealed class Configuration : IPluginConfiguration
     public SettingsSnapshot ToSnapshot() => new()
     {
         ShowTooltipInfo = ShowTooltipInfo, DisplayMode = DisplayMode, Language = Language,
-        ShowAreaFigure = ShowAreaFigure, ShowHpEstimate = ShowHpEstimate, ApplicationDelayDisplay = ApplicationDelayDisplay,
+        ShowAreaFigure = ShowAreaFigure, ShowHpEstimate = ShowHpEstimate, ShowSpeedAdjusted = ShowSpeedAdjusted, ApplicationDelayDisplay = ApplicationDelayDisplay,
         ShowCountdownAim = ShowCountdownAim, ShowMovementTiming = ShowMovementTiming,
         AlignTooltipRows = AlignTooltipRows, ShowInfoEvidence = ShowInfoEvidence, ShowInfoConditions = ShowInfoConditions,
         ShowInfoSupplements = ShowInfoSupplements, ShowInfoGlossary = ShowInfoGlossary,
@@ -100,6 +103,7 @@ public sealed class Configuration : IPluginConfiguration
         Language = settings.Language;
         ShowAreaFigure = settings.ShowAreaFigure;
         ShowHpEstimate = settings.ShowHpEstimate;
+        ShowSpeedAdjusted = settings.ShowSpeedAdjusted;
         ApplicationDelayDisplay = settings.ApplicationDelayDisplay;
         ShowCountdownAim = settings.ShowCountdownAim;
         ShowMovementTiming = settings.ShowMovementTiming;

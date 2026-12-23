@@ -30,6 +30,9 @@ public static class TooltipRow
     /// <summary>折り返さない空白の印。書く直前に、普通の空白に戻す。そろえる行の値の中だけで使う。</summary>
     public const char NoBreakSpace = '\uE003';
 
+    /// <summary>強調する行(結論の値など)の先頭の印。書く直前に色を付けて除く。そろえる行には付けない。</summary>
+    public const char Emphasized = '\uE004';
+
     /// <summary>テストと診断で、印のない形にするときの中点。</summary>
     public const string PlainBullet = "・";
 
@@ -104,7 +107,7 @@ public static class TooltipRow
 
     /// <summary>印を除いた形。空白で位置をそろえない。テストと、文字幅を測らない場面で使う。</summary>
     public static string ToPlain(string line, string bullet = PlainBullet) =>
-        TryParse(line, out _, out var label, out var cells) ? $" {bullet}{label}: {string.Join("  ", cells.Select(CellText))}" : line;
+        TryParse(line, out _, out var label, out var cells) ? $" {bullet}{label}: {string.Join("  ", cells.Select(CellText))}" : line.TrimStart(Emphasized);
 
     /// <summary>Markdown の箇条書きの1行にする。そろえる行は、見出しの下の入れ子の項目にする(集計ツール用)。</summary>
     public static string ToMarkdown(string line) =>

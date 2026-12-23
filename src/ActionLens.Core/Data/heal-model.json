@@ -5,8 +5,6 @@
     {
       "level": 70,
       "main": 292,
-      "sub": 364,
-      "divisor": 900,
       "coefficient": 120,
       "basis": "publicSource",
       "source": "Character Panel Refined(0e4b68c)は Lv70〜79 を 120 で一定とする。測定したのは Lv76 だけ"
@@ -14,8 +12,6 @@
     {
       "level": 71,
       "main": 296,
-      "sub": 365,
-      "divisor": 940,
       "coefficient": 120,
       "basis": "publicSource",
       "source": "Character Panel Refined(0e4b68c)は Lv70〜79 を 120 で一定とする。測定したのは Lv76 だけ"
@@ -23,8 +19,6 @@
     {
       "level": 72,
       "main": 300,
-      "sub": 366,
-      "divisor": 980,
       "coefficient": 120,
       "basis": "publicSource",
       "source": "Character Panel Refined(0e4b68c)は Lv70〜79 を 120 で一定とする。測定したのは Lv76 だけ"
@@ -32,8 +26,6 @@
     {
       "level": 73,
       "main": 305,
-      "sub": 367,
-      "divisor": 1020,
       "coefficient": 120,
       "basis": "publicSource",
       "source": "Character Panel Refined(0e4b68c)は Lv70〜79 を 120 で一定とする。測定したのは Lv76 だけ"
@@ -41,8 +33,6 @@
     {
       "level": 74,
       "main": 310,
-      "sub": 368,
-      "divisor": 1060,
       "coefficient": 120,
       "basis": "publicSource",
       "source": "Character Panel Refined(0e4b68c)は Lv70〜79 を 120 で一定とする。測定したのは Lv76 だけ"
@@ -50,8 +40,6 @@
     {
       "level": 75,
       "main": 315,
-      "sub": 370,
-      "divisor": 1100,
       "coefficient": 120,
       "basis": "publicSource",
       "source": "Character Panel Refined(0e4b68c)は Lv70〜79 を 120 で一定とする。測定したのは Lv76 だけ"
@@ -59,8 +47,6 @@
     {
       "level": 76,
       "main": 320,
-      "sub": 372,
-      "divisor": 1140,
       "coefficient": 120,
       "basis": "measured",
       "source": "docs/継続効果の検証記録.md 第14章。公開資料の 120 のままで、白魔道士の20件と矛盾しない(許される範囲は 119.2〜120.3)"
@@ -68,8 +54,6 @@
     {
       "level": 77,
       "main": 325,
-      "sub": 374,
-      "divisor": 1180,
       "coefficient": 120,
       "basis": "publicSource",
       "source": "Character Panel Refined(0e4b68c)は Lv70〜79 を 120 で一定とする。測定したのは Lv76 だけ"
@@ -77,8 +61,6 @@
     {
       "level": 78,
       "main": 330,
-      "sub": 376,
-      "divisor": 1220,
       "coefficient": 120,
       "basis": "publicSource",
       "source": "Character Panel Refined(0e4b68c)は Lv70〜79 を 120 で一定とする。測定したのは Lv76 だけ"
@@ -86,8 +68,6 @@
     {
       "level": 79,
       "main": 335,
-      "sub": 378,
-      "divisor": 1260,
       "coefficient": 120,
       "basis": "publicSource",
       "source": "Character Panel Refined(0e4b68c)は Lv70〜79 を 120 で一定とする。測定したのは Lv76 だけ"
@@ -95,8 +75,6 @@
     {
       "level": 90,
       "main": 390,
-      "sub": 400,
-      "divisor": 1900,
       "coefficient": 146.4,
       "basis": "measured",
       "source": "docs/HP換算の推定.md 13.8〜13.10。白魔道士のケアル41件(シラディハ水道とハーム島、MND 809〜3372)と矛盾しない暫定値(主能力値の基準 390 で、どの計算の仕方でも入る範囲は 146.14〜146.6)。主能力値の基準 390 は公開資料の値で未検証。副能力値の基準と除数はゲームデータ"
@@ -104,12 +82,24 @@
     {
       "level": 100,
       "main": 440,
-      "sub": 420,
-      "divisor": 2780,
       "coefficient": 179.25,
       "basis": "measured",
       "source": "docs/継続効果の検証記録.md 第12〜17章。7ジョブの実測と矛盾しない暫定値(直接回復から許される範囲は約179.0〜179.5)。公開資料の 170.8 は実測と合わない"
     }
+  ],
+  "speedMeasurements": [
+    {"actionId": 120, "nameJa": "ケアル", "nameEn": "Cure", "level": 100, "roles": ["immediate"], "observations": 43, "source": "docs/継続効果の検証記録.md 第13・14・18章。スペルスピード1160の43件"},
+    {"actionId": 189, "nameJa": "生命活性法", "nameEn": "Lustrate", "level": 100, "roles": ["immediate"], "observations": 11, "source": "docs/継続効果の検証記録.md 第15章。スペルスピード1160の11件"},
+    {"actionId": 24296, "nameJa": "ドルオコレ", "nameEn": "Druochole", "level": 100, "roles": ["immediate"], "observations": 13, "source": "docs/継続効果の検証記録.md 第5・10・12章。スペルスピード1160の13件"},
+    {"actionId": 137, "nameJa": "リジェネ", "nameEn": "Regen", "level": 100, "roles": ["periodicTick"], "observations": 30, "source": "docs/継続効果の検証記録.md 第13章"},
+    {"actionId": 137, "nameJa": "リジェネ", "nameEn": "Regen", "level": 76, "roles": ["periodicTick"], "observations": 6, "source": "docs/継続効果の検証記録.md 第14章"},
+    {"actionId": 3569, "nameJa": "アサイラム", "nameEn": "Asylum", "level": 100, "roles": ["initialTick", "periodicTick"], "observations": 72, "source": "docs/継続効果の検証記録.md 第13章。設置時8件、その後64件"},
+    {"actionId": 3569, "nameJa": "アサイラム", "nameEn": "Asylum", "level": 76, "roles": ["initialTick", "periodicTick"], "observations": 9, "source": "docs/継続効果の検証記録.md 第14章。設置時は1件だけ"},
+    {"actionId": 188, "nameJa": "野戦治療の陣", "nameEn": "Sacred Soil", "level": 100, "roles": ["initialTick", "periodicTick"], "observations": 24, "source": "docs/継続効果の検証記録.md 第15章。設置時4件、その後20件"},
+    {"actionId": 24298, "nameJa": "ケーラコレ", "nameEn": "Kerachole", "level": 100, "roles": ["periodicTick"], "observations": 30, "source": "docs/継続効果の検証記録.md 第5章"},
+    {"actionId": 24302, "nameJa": "ピュシスII", "nameEn": "Physis II", "level": 100, "roles": ["periodicTick"], "observations": 35, "source": "docs/継続効果の検証記録.md 第5章"},
+    {"actionId": 803, "nameJa": "光の囁き", "nameEn": "Whispering Dawn", "level": 100, "roles": ["periodicTick"], "observations": 28, "source": "docs/継続効果の検証記録.md 第15章。フェアリーが実行"},
+    {"actionId": 16537, "nameJa": "光の囁き", "nameEn": "Whispering Dawn", "level": 100, "roles": ["periodicTick"], "observations": 28, "source": "docs/継続効果の検証記録.md 第15章。フェアリーが実行した場合"}
   ],
   "verified": [
     {

@@ -3,14 +3,15 @@
 
 using System.Text.Json;
 using System.Text.Json.Serialization;
+using ActionLens.Core.Speed;
 using ActionLens.Core.Sustained;
 
 namespace ActionLens.Core.Healing;
 
 /// <summary>1つのレベルの基準値と、回復力の係数。</summary>
 /// <param name="Main">主能力値の基準値。</param>
-/// <param name="Sub">クリティカル、不屈、速度の基準値。</param>
-/// <param name="Divisor">副能力値を割る値。</param>
+/// <param name="Sub">クリティカル、不屈、速度の基準値(<see cref="LevelParameters"/>)。</param>
+/// <param name="Divisor">副能力値を割る値(同上)。</param>
 /// <param name="Coefficient">主能力値が回復量に効く強さ。確定した値ではない。</param>
 /// <param name="Basis"><paramref name="Coefficient"/> の根拠。</param>
 public sealed record HealLevelModel(int Level, int Main, int Sub, int Divisor, decimal Coefficient, ValueBasis Basis, string Source);
@@ -31,6 +32,12 @@ public sealed record HealActorData(uint ActionId, string NameJa, string NameEn, 
 public sealed record HealStackData(
     uint ActionId, string NameJa, int TriggeredPotency, int Stacks, int PotencyPerRemainingStack, decimal ObservedRatioMinimum,
     decimal ObservedRatioMaximum, ValueBasis Basis, string Source);
+
+/// <summary>
+/// 速度が効くかを区別できる条件での実測。tick では倍率を掛けた値と、着弾では掛けない値と矛盾しなかった。
+/// 技、レベル、tick の種類(設置時かその後か)ごとに持ち、ほかの技の根拠にはしない。
+/// </summary>
+public sealed record SpeedMeasurement(uint ActionId, string NameJa, string NameEn, int Level, IReadOnlyList<PartRole> Roles, int Observations, string Source);
 
 /// <summary>HP換算に使う、測定と資料に基づく値(heal-model.json)。式そのものは <see cref="HealEstimator"/> にある。</summary>
 public sealed class HealModelSet
@@ -56,7 +63,8 @@ public sealed class HealModelSet
         var found = issues.ToList();
         foreach (var level in file?.Levels ?? [])
         {
-            if (level is not { Main: > 0, Sub: > 0, Divisor: > 0, Coefficient: > 0 } || level.Source.Length == 0 || !levels.TryAdd(level.Level, level))
+            if (level is not { Main: > 0, Coefficient: > 0 } || level.Source.Length == 0 || LevelParameters.Find(level.Level) is not { } row
+                || !levels.TryAdd(level.Level, new(level.Level, level.Main, row.Sub, row.Divisor, level.Coefficient, level.Basis, level.Source)))
             {
                 found.Add($"レベル {level.Level} の値が不正か、重複している");
             }
@@ -79,6 +87,9 @@ public sealed class HealModelSet
             }
         }
 
+        SpeedMeasurements = file?.SpeedMeasurements ?? [];
+        found.AddRange(SpeedMeasurements.Where(m => m.Observations <= 0 || m.Roles.Count == 0 || m.Source.Length == 0)
+            .Select(m => $"速度の実測 {m.ActionId} が不正"));
         Verified = file?.Verified ?? [];
         found.AddRange(Verified.Where(v => !levels.ContainsKey(v.Level)).Select(v => $"検証済みの条件のレベル {v.Level} に係数がない"));
         Issues = found;
@@ -92,11 +103,16 @@ public sealed class HealModelSet
 
     public IReadOnlyList<VerifiedCondition> Verified { get; }
 
+    public IReadOnlyList<SpeedMeasurement> SpeedMeasurements { get; }
+
     public IReadOnlyList<string> Issues { get; }
 
     public HealLevelModel? FindLevel(int level) => levels.GetValueOrDefault(level);
 
     public HealActorData? FindActor(uint actionId) => actors.GetValueOrDefault(actionId);
+
+    /// <summary>計算に使う実行主体。説明文だけでは分からない技は、データで補う。HP換算と相当威力の両方がこれを使う。</summary>
+    public EffectActor ActorOf(uint actionId, EffectActor described) => FindActor(actionId)?.Actor ?? described;
 
     public HealStackData? FindStacked(uint actionId) => stacked.GetValueOrDefault(actionId);
 
@@ -128,6 +144,9 @@ public sealed class HealModelSet
     }
 
     private sealed record HealModelFile(
-        int SchemaVersion, string GameVersion, IReadOnlyList<HealLevelModel> Levels, IReadOnlyList<VerifiedCondition> Verified,
-        IReadOnlyList<HealActorData> Actors, IReadOnlyList<HealStackData>? StackedHeals = null);
+        int SchemaVersion, string GameVersion, IReadOnlyList<HealLevelData> Levels, IReadOnlyList<VerifiedCondition> Verified,
+        IReadOnlyList<HealActorData> Actors, IReadOnlyList<HealStackData>? StackedHeals = null, IReadOnlyList<SpeedMeasurement>? SpeedMeasurements = null);
+
+    /// <summary>基準値と除数は持たない(<see cref="LevelParameters"/> だけに置く)。</summary>
+    private sealed record HealLevelData(int Level, int Main, decimal Coefficient, ValueBasis Basis, string Source);
 }

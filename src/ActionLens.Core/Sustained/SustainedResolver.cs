@@ -207,6 +207,14 @@ public sealed partial class SustainedResolver(SustainedEffectSet data)
     private static PotencyKind DirectKind(PotencyComponent periodic) =>
         periodic.Kind == PotencyKind.DamageOverTime ? PotencyKind.Damage : PotencyKind.Heal;
 
+    /// <summary>使用時の tick は、構え続けるもの以外では、周期の tick と同じ規則だと決めつけずに分ける。</summary>
+    private static EffectOrigin OriginOf(SustainedEffect s, PartRole role) =>
+        s.Delivery == TickDelivery.Channeled ? EffectOrigin.ChanneledTick
+        : role == PartRole.InitialTick ? EffectOrigin.PlacementTick
+        : s.Delivery == TickDelivery.Ground ? EffectOrigin.GroundTick
+        : s.Termination == SustainedTermination.Renewed ? EffectOrigin.AreaGrantedTick
+        : EffectOrigin.AttachedTick;
+
     private static IEnumerable<ValuePart> TickParts(SustainedEffect s)
     {
         var heal = s.Component.Kind == PotencyKind.HealOverTime;
@@ -217,7 +225,10 @@ public sealed partial class SustainedResolver(SustainedEffectSet data)
             _ => heal ? VarianceRule.ChanneledHeal : VarianceRule.ChanneledDamage,
         };
         ValuePart Part(PartRole role, TickCount? count) => new(
-            s.Component, role, s.Component.Kind, s.Component.Value, s.Component.Condition, count, s.Delivery, s.Actor, variance, ScalesWithSpeed: true, s.Modifiers);
+            s.Component, role, s.Component.Kind, s.Component.Value, s.Component.Condition, count, s.Delivery, s.Actor, variance, ScalesWithSpeed: true, s.Modifiers)
+        {
+            Origin = OriginOf(s, role),
+        };
 
         if (s.Ticks?.Value is not { } ticks)
         {

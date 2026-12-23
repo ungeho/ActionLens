@@ -59,7 +59,7 @@ static class Report
     static bool IsUpper(Hit h) => h.Crit ?? h.UpperGroup;
 
     static string Fingerprint(Situation s) => s.Stats is { } x
-        ? $"{Definitions.JobName(x.Job)} Lv{s.Level?.ToString() ?? "?"} / MND {x.Mnd} 意志力 {x.Determination} スペルスピード {x.SpellSpeed} クリティカル {x.Crit} 不屈 {x.Tenacity} / STR {x.Str} DEX {x.Dex} / ロールボーナス {s.RoleBonusPercent?.ToString() ?? "?"}% / {s.Food}"
+        ? $"{Definitions.JobName(x.Job)} Lv{s.Level?.ToString() ?? "?"} / MND {x.Mnd} 意志力 {x.Determination} スキルスピード {x.SkillSpeed} スペルスピード {x.SpellSpeed} クリティカル {x.Crit} 不屈 {x.Tenacity} / STR {x.Str} DEX {x.Dex} / ロールボーナス {s.RoleBonusPercent?.ToString() ?? "?"}% / {s.Food}"
         : "能力値の行(12)なし";
 
     static string F(double v, string format = "0.000") => v.ToString(format, CultureInfo.InvariantCulture);

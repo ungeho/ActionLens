@@ -212,7 +212,7 @@ sealed class LogReader
         {
             if (!uint.TryParse(f[i], NumberStyles.HexNumber, CultureInfo.InvariantCulture, out var flags)) continue;
             var kind = flags & 0xFF;
-            if (technique.Kind == TechniqueKind.DirectHeal && kind == 4 && f[6] == self)
+            if (technique.Kind == TechniqueKind.DirectHeal && kind == 4 && (technique.HealsSelfByAttack || f[6] == self))
                 use.Hits.Add(MakeHit(time, Decode(f[i + 1]), f[i + 1], f[24], f[25], (flags & 0x200000) != 0, "アクションの行"));
             else if (technique.Kind == TechniqueKind.Damage && kind is 3 or 5 or 6)
             {

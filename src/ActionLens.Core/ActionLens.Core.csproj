@@ -18,6 +18,7 @@
     <EmbeddedResource Include="Data\delay-priority.json" LogicalName="ActionLens.Core.Data.delay-priority.json" />
     <EmbeddedResource Include="Data\heal-model.json" LogicalName="ActionLens.Core.Data.heal-model.json" />
     <EmbeddedResource Include="Data\hit-totals.json" LogicalName="ActionLens.Core.Data.hit-totals.json" />
+    <EmbeddedResource Include="Data\level-parameters.json" LogicalName="ActionLens.Core.Data.level-parameters.json" />
     <EmbeddedResource Include="Data\movement-timings.json" LogicalName="ActionLens.Core.Data.movement-timings.json" />
     <EmbeddedResource Include="Data\relative-potency-rules.json" LogicalName="ActionLens.Core.Data.relative-potency-rules.json" />
     <EmbeddedResource Include="Data\range-effects.json" LogicalName="ActionLens.Core.Data.range-effects.json" />

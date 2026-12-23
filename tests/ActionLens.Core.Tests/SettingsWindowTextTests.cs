@@ -13,7 +13,7 @@ public sealed class SettingsWindowTextTests
     /// <summary>小見出しと箇条書きに分けた説明文。1つのまとまりが長くなりすぎないようにする。</summary>
     private static readonly string[] Structured =
     [
-        "Config.ShowHpEstimateHelp", "Config.ShowAreaFigureHelp", "Config.DelayDisplayHelp", "Config.DelayDisplay.ImportantHelp",
+        "Config.ShowHpEstimateHelp", "Config.ShowSpeedAdjustedHelp", "Config.ShowAreaFigureHelp", "Config.DelayDisplayHelp", "Config.DelayDisplay.ImportantHelp",
         "Config.ShowCountdownAimHelp", "Config.ShowMovementTimingHelp", "Config.AlignTooltipRowsHelp", "Config.InfoBlocksDetails",
         "Config.Manage.ClipboardDetails", "Glossary.Intro", "Config.AreaFigureLegend",
     ];

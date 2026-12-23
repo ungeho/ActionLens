@@ -38,6 +38,28 @@ public enum TickDelivery
     Channeled,
 }
 
+/// <summary>効果がどう発生するか。速度の補正の規則と根拠を、この種類ごとに分けて持つ。</summary>
+public enum EffectOrigin
+{
+    /// <summary>着弾時の直接の効果。</summary>
+    Direct,
+
+    /// <summary>使用時に対象へ付いた状態の tick。</summary>
+    AttachedTick,
+
+    /// <summary>設置と同時に、周期とは別に起こる tick。</summary>
+    PlacementTick,
+
+    /// <summary>設置した範囲の、周期の tick。</summary>
+    GroundTick,
+
+    /// <summary>範囲内にいる間付与される状態の tick。</summary>
+    AreaGrantedTick,
+
+    /// <summary>構え続けている間の tick(使用時の分を含む)。</summary>
+    ChanneledTick,
+}
+
 /// <summary>継続効果が始まる条件。</summary>
 public enum SustainedActivation
 {
@@ -215,6 +237,14 @@ public sealed record SustainedEffect
 
     /// <summary>自身の補正を含めた1回あたりの値。<see cref="ModifiedTotal"/> が null なら null。</summary>
     public required TickValues? ModifiedTicks { get; init; }
+
+    /// <summary>表示に使う1回あたりの値。自身の補正は、乗ると分かっている場合だけ含める。</summary>
+    /// <remarks>着弾への補正の有無は別に確かめる必要があるので、着弾と合わせる技では含めない。</remarks>
+    public TickValues DisplayedTicks(bool hasImmediate) =>
+        !hasImmediate && ModifiedTicks is { } modified ? modified : new(Component.Value, Component.Value);
+
+    /// <summary>表示に使う、継続の分の合計。自身の補正の扱いは <see cref="DisplayedTicks"/> と同じ。回数が不明なら null。</summary>
+    public PotencyTotal? DisplayedTotal(bool hasImmediate) => !hasImmediate && ModifiedTotal is { } modified ? modified : BaseTotal;
 }
 
 /// <summary>同時に起こる着弾と継続効果の合計。対象1体(1人)あたりで、自身の補正は含めない。</summary>
@@ -227,7 +257,7 @@ public sealed record CombinedUse(PotencyComponent Immediate, SustainedEffect Sus
 /// <param name="Count">発生する回数。不明なら null。</param>
 /// <param name="Delivery">tick の種別。着弾なら null。</param>
 /// <param name="Component">説明文の解析結果。診断では別に出力する。</param>
-/// <param name="ScalesWithSpeed">スキルスピード・スペルスピードで1回の量が変わるか。資料による。</param>
+/// <param name="ScalesWithSpeed">継続効果の tick か(着弾には速度が効かない)。実際に倍率を掛けるかは、種類ごとの根拠から SpeedEvaluator が決める。</param>
 public sealed record ValuePart(
     [property: JsonIgnore] PotencyComponent Component,
     PartRole Role,
@@ -239,7 +269,12 @@ public sealed record ValuePart(
     Sourced<EffectActor> Actor,
     VarianceRule Variance,
     bool ScalesWithSpeed,
-    IReadOnlyList<SelfModifier> Modifiers);
+    IReadOnlyList<SelfModifier> Modifiers)
+{
+    /// <summary>発生のしかた。速度の補正の規則と根拠を選ぶ。</summary>
+    [JsonIgnore]
+    public EffectOrigin Origin { get; init; } = EffectOrigin.Direct;
+}
 
 /// <summary>アクション1件の、着弾から継続効果の終わりまで。</summary>
 /// <param name="Issues">例外データの前提が、今の説明文と合わない点。合わない値は使わない。</param>

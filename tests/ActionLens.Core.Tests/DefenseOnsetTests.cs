@@ -261,7 +261,7 @@ public class DefenseOnsetTests
         var info = new ActionTooltipInfo(Kerachole, Kerachole, Kerachole, 0, null, 100, false, 1, 0, 15, 0);
         var json = JsonDocument.Parse(ActionDiagnostics.ToJson(ActionDiagnostics.Create(
             AreaTestData.GameVersion, "test", "ケーラコレ", info, area, delay: Delays.Resolve(area, AreaTestData.GameVersion), defenseOnset: Resolve(Kerachole)))).RootElement;
-        Assert.Equal(23, json.GetProperty("schemaVersion").GetInt32());
+        Assert.Equal(24, json.GetProperty("schemaVersion").GetInt32());
         var d = json.GetProperty("defenseOnset");
         Assert.Equal("delayed", d.GetProperty("onset").GetString());
         Assert.Equal("ActionEffect", d.GetProperty("from").GetString());

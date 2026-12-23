@@ -126,7 +126,7 @@ public class StatsProfileTests
     {
         var solo = Profile(new CapturedRoleBonus([], BonusCertainty.Estimated, BonusBasis.Solo));
         var stats = ProfileSimulation.ToHealStats(solo, ProfileSimulation.Simulate(solo, null), WhiteMageDerivation);
-        var tooltip = new CharacterStats(24, 100, MainStatKind.Mind, 4350, 115, 2504, 2526, 420, 1052, 139, true, true, null, 30, 3, 110513, 1, false, false);
+        var tooltip = new CharacterStats(24, 100, MainStatKind.Mind, 4350, 115, 2504, 2526, 420, 1052, 139, true, true, null, 30, 3, 110513, 1, false, false) { SkillSpeed = stats.SkillSpeed };
 
         Assert.Equal(tooltip, stats);
         Assert.Equal(Estimate(120, tooltip).Immediates[0].Normal, Estimate(120, stats).Immediates[0].Normal);

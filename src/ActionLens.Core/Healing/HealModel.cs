@@ -5,6 +5,7 @@ using System.Globalization;
 using System.Text.Json.Serialization;
 using System.Text.RegularExpressions;
 using ActionLens.Core.Potency;
+using ActionLens.Core.Speed;
 using ActionLens.Core.Sustained;
 
 namespace ActionLens.Core.Healing;
@@ -20,7 +21,7 @@ public enum MainStatKind
 /// <summary>計算に使う、現在のキャラクターの値。個人を特定できる情報は持たない。</summary>
 /// <param name="MainStat">主能力値。装備、食事、パーティのロールボーナスなどが、ゲーム側で反映された値。</param>
 /// <param name="JobModifier">主能力値のジョブ係数(ClassJob シート)。</param>
-/// <param name="Speed">継続効果に効く速度。INT・MND のジョブはスペルスピード、ほかはスキルスピード。</param>
+/// <param name="Speed">継続回復に効く速度。ジョブによらずスペルスピード(<see cref="SpeedRules.HealOverTime"/>)。</param>
 /// <param name="WeaponDamage">主武器の基本性能。INT・MND のジョブは魔法、ほかは物理。シンク後の値。</param>
 /// <param name="WeaponSynced">アイテムレベルのシンクで、武器の値を下げたか。</param>
 /// <param name="WeaponSyncUncertain">アイテムレベルの制限があるコンテンツだが、働いているか判定できない。</param>
@@ -57,8 +58,24 @@ public sealed record CharacterStats(
     /// <summary>武器に当てはめた実効の IL の上限と、その根拠(診断用。計算は <see cref="WeaponDamage"/> を使う)。</summary>
     public ItemLevelCap? WeaponItemLevelCap { get; init; }
 
+    /// <summary>スキルスピード。継続ダメージの相当威力だけに使う(HP換算には使わない)。プロファイルになければ null。</summary>
+    public int? SkillSpeed { get; init; }
+
+    /// <summary>このアクションに、今の能力値を使えない理由。使えれば null。<see cref="StatsApplicability.Mark"/> が決める。</summary>
+    public StatsMismatch? NotApplicable { get; init; }
+
     /// <summary>今のコンテンツに入ったときのコンテンツファインダーの設定。読めなければ null。</summary>
     public DutyEntrySettings? DutyEntry { get; init; }
+}
+
+/// <summary>現在の能力値が、アクションと無関係な理由。</summary>
+public enum StatsMismatch
+{
+    /// <summary>今のジョブでは使えない。</summary>
+    OtherJob,
+
+    /// <summary>今の有効レベルでは使えない。</summary>
+    AboveLevel,
 }
 
 /// <summary>取りうる値の範囲。mid と rad は、最小値と最大値から求める。平均や標準偏差ではない。</summary>
@@ -88,6 +105,9 @@ public enum UnverifiedCondition
 
     /// <summary>このジョブでの、この種類の回復(継続回復など)。</summary>
     EffectKind,
+
+    /// <summary>この継続回復に効く速度。暫定の規則(スペルスピード)で計算している。</summary>
+    SpeedStat,
 
     /// <summary>アイテムレベルのシンク。</summary>
     ItemLevelSync,
@@ -128,6 +148,15 @@ public enum HpUnsupportedReason
     LevelCoefficient,
 
     LimitedJob,
+
+    /// <summary>今のジョブでは使えないアクション。今の能力値は関係がない。</summary>
+    OtherJob,
+
+    /// <summary>今の有効レベルでは使えないアクション。</summary>
+    AboveLevel,
+
+    /// <summary>速度の倍率を掛けるかどうかが分からない(測定していない技の、設置時の tick など)。</summary>
+    SpeedUnknown,
 
     /// <summary>妖精以外のペット。能力値の計算を確かめていない。</summary>
     PetModel,
@@ -184,7 +213,11 @@ public sealed record HpEstimate(
     HpRange? Normal,
     HpRange? Critical,
     IReadOnlyList<UnverifiedCondition> Unverified,
-    HpUnsupportedReason? Unsupported);
+    HpUnsupportedReason? Unsupported)
+{
+    /// <summary>掛けた速度の倍率。直接回復では 1。</summary>
+    public decimal SpeedFactor { get; init; } = 1;
+}
 
 /// <summary>1つの継続回復と、それに合わせて起こる着弾の推定。</summary>
 /// <param name="Immediate">合計に含めた着弾。なければ null。</param>
@@ -282,7 +315,7 @@ public static partial class CharacterStatRules
         _ => null,
     };
 
-    /// <summary>魔法基本性能とスペルスピードを使うか。</summary>
+    /// <summary>魔法基本性能を使うか。</summary>
     public static bool UsesMagic(MainStatKind kind) => kind is MainStatKind.Intelligence or MainStatKind.Mind;
 
     /// <summary>習得済みの特性のうち、回復量を上げる割合。ダメージだけの特性は含めない。段階のある特性は、最大の1つだけが働く。</summary>

@@ -289,7 +289,7 @@ public class MovementTimingTests
         }
 
         var json = Root(Intervene);
-        Assert.Equal(23, json.GetProperty("schemaVersion").GetInt32());
+        Assert.Equal(24, json.GetProperty("schemaVersion").GetInt32());
         var movement = json.GetProperty("movementTiming");
         Assert.Equal(("UseActionRequest", "client", true), (movement.GetProperty("from").GetString(), movement.GetProperty("position").GetString(), movement.GetProperty("isReference").GetBoolean()));
         Assert.Equal(JsonValueKind.Null, json.GetProperty("applicationDelay").ValueKind);

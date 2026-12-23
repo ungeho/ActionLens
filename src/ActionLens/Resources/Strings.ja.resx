@@ -386,6 +386,9 @@
   <data name="Hp.Condition.TargetMaximumHp" xml:space="preserve"><value>自分以外を対象とした場合の最大HP</value></data>
   <data name="Hp.Unsupported.StatsUnavailable" xml:space="preserve"><value>能力値を取得できない</value></data>
   <data name="Hp.Unsupported.LevelCoefficient" xml:space="preserve"><value>このレベルの係数が未検証</value></data>
+  <data name="Hp.Unsupported.OtherJob" xml:space="preserve"><value>今のジョブでは使えない技</value></data>
+  <data name="Hp.Unsupported.AboveLevel" xml:space="preserve"><value>今のレベルでは使えない技</value></data>
+  <data name="Hp.Unsupported.SpeedUnknown" xml:space="preserve"><value>速度補正が未検証のため計算保留</value></data>
   <data name="Hp.Unsupported.LimitedJob" xml:space="preserve"><value>リミテッドジョブ</value></data>
   <data name="Hp.Unsupported.PetModel" xml:space="preserve"><value>このペットの計算が未検証</value></data>
   <data name="Hp.Unsupported.UnknownActor" xml:space="preserve"><value>誰の能力値で計算されるか不明</value></data>
@@ -2001,4 +2004,63 @@
   <data name="Preview.World.Failure.Depth" xml:space="preserve"><value>（ゲームの深度情報。詳細はログを参照）</value></data>
   <data name="Preview.World.Failure.GameImage" xml:space="preserve"><value>（ゲーム画面の情報。詳細はログを参照）</value></data>
   <data name="Preview.World.Failure.Resource" xml:space="preserve"><value>（描画用のメモリ。詳細はログを参照）</value></data>
+  <data name="Sustained.AdjustedDamage" xml:space="preserve"><value>速度補正後の相当威力</value></data>
+  <data name="Sustained.AdjustedHeal" xml:space="preserve"><value>速度補正後の相当回復力</value></data>
+  <data name="Sustained.AdjustedPeriodicDamage" xml:space="preserve"><value>補正後の継続威力</value></data>
+  <data name="Sustained.AdjustedPeriodicHeal" xml:space="preserve"><value>補正後の継続回復力</value></data>
+  <data name="Sustained.Speed.SkillSpeed" xml:space="preserve"><value>スキルスピード</value></data>
+  <data name="Sustained.Speed.SpellSpeed" xml:space="preserve"><value>スペルスピード</value></data>
+  <data name="Sustained.SpeedGain" xml:space="preserve"><value>{0}補正 +{1}%</value></data>
+  <data name="Sustained.SpeedMultiplier" xml:space="preserve"><value>{0}(×{1})</value></data>
+  <data name="Sustained.SpeedUnverified" xml:space="preserve"><value>〔暫定。物理職の継続回復に効く能力値は未検証〕</value></data>
+  <data name="Sustained.SpeedFaerieOnly" xml:space="preserve"><value>〔フェアリー時。セラフィム時は未検証〕</value></data>
+  <data name="Sustained.SpeedPlacementExcluded" xml:space="preserve"><value>〔設置時の分は未検証のため保留し、補正前の値で合計〕</value></data>
+  <data name="Sustained.SpeedAdjustment" xml:space="preserve"><value>速度補正</value></data>
+  <data name="Sustained.SpeedNone" xml:space="preserve"><value>増加なし({0}{1})</value></data>
+  <data name="Hp.Condition.SpeedStat" xml:space="preserve"><value>速度補正(物理職の継続回復に効く能力値)</value></data>
+  <data name="Sustained.SpeedPending" xml:space="preserve"><value>未検証のため計算保留({0})</value></data>
+  <data name="Sustained.SpeedPendingShort" xml:space="preserve"><value>未検証のため計算保留</value></data>
+  <data name="Sustained.SpeedNotEvaluated" xml:space="preserve"><value>計算の対象外({0})</value></data>
+  <data name="Sustained.SpeedProvisionalShort" xml:space="preserve"><value>暫定で増加なし(効く能力値は未検証)</value></data>
+  <data name="Sustained.SpeedImmediate" xml:space="preserve"><value>着弾の速度補正: {0}</value></data>
+  <data name="Sustained.SpeedCandidates" xml:space="preserve"><value>ありうる速度補正(未確定)</value></data>
+  <data name="Sustained.SpeedCandidateNone" xml:space="preserve"><value>どちらも効かない</value></data>
+  <data name="Sustained.SpeedStatus.Applied" xml:space="preserve"><value>適用</value></data>
+  <data name="Sustained.SpeedStatus.Provisional" xml:space="preserve"><value>暫定</value></data>
+  <data name="Sustained.SpeedStatus.NotAffected" xml:space="preserve"><value>なし</value></data>
+  <data name="Sustained.SpeedStatus.Pending" xml:space="preserve"><value>保留</value></data>
+  <data name="Sustained.SpeedStatus.NotEvaluated" xml:space="preserve"><value>対象外</value></data>
+  <data name="Sustained.AdjustedPerTick" xml:space="preserve"><value>1回{0}</value></data>
+  <data name="Sustained.DevSpeed" xml:space="preserve"><value>速度補正の根拠</value></data>
+  <data name="Sustained.SpeedUnavailable.Direct" xml:space="preserve"><value>着弾には速度が効かない</value></data>
+  <data name="Sustained.SpeedUnavailable.PlacementTick" xml:space="preserve"><value>設置時の分に速度が効くか未確定</value></data>
+  <data name="Sustained.SpeedUnavailable.StatsUnavailable" xml:space="preserve"><value>現在の能力値を読めない</value></data>
+  <data name="Sustained.SpeedUnavailable.OtherJob" xml:space="preserve"><value>今のジョブでは使えない技</value></data>
+  <data name="Sustained.SpeedUnavailable.AboveLevel" xml:space="preserve"><value>今のレベルでは使えない技</value></data>
+  <data name="Sustained.SpeedUnavailable.LimitedJob" xml:space="preserve"><value>リミテッドジョブは未対応</value></data>
+  <data name="Sustained.SpeedUnavailable.PetModel" xml:space="preserve"><value>このペットの能力値は未検証</value></data>
+  <data name="Sustained.SpeedUnavailable.UnknownActor" xml:space="preserve"><value>誰の能力値で決まるか不明</value></data>
+  <data name="Sustained.SpeedUnavailable.AbilityDamage" xml:space="preserve"><value>物理職のアビリティに効く能力値が未確定</value></data>
+  <data name="Sustained.SpeedUnavailable.Channeled" xml:space="preserve"><value>構え中の効果に速度が効くか未確定</value></data>
+  <data name="Sustained.SpeedUnavailable.UnknownKind" xml:space="preserve"><value>アクションの分類が不明</value></data>
+  <data name="Config.ShowSpeedAdjusted" xml:space="preserve"><value>継続効果の速度補正後の相当威力・相当回復力を表示する</value></data>
+  <data name="Config.ShowSpeedAdjustedShort" xml:space="preserve"><value>スキルスピード・スペルスピードで増える分を、DoT・HoTの合計に加えた値です。実際のダメージや回復量ではありません。</value></data>
+  <data name="Config.ShowSpeedAdjustedHelp" xml:space="preserve"><value>## 数値の意味
+- **合計威力・合計回復力**: 説明文の値に回数を掛けた合計。能力値によらず、この設定で変わりません
+- **相当威力・相当回復力**: 継続効果の分だけに、現在の速度の倍率を掛けた合計。着弾の分には掛けません
+- 威力に換算した目安で、実際のダメージや回復量ではありません。ゲーム内部の計算の丸めも再現しません
+## 使う能力値
+- 継続ダメージ: ウェポンスキルはスキルスピード、魔法はスペルスピード
+- 継続ダメージのアビリティ: ヒーラーとキャスターはスペルスピード。物理職は効く能力値が未確定なので、計算を保留します(補正がないという意味ではありません)
+- 継続回復: スペルスピード。物理職では実測していないので、暫定の値として示します
+- レベルシンク・アイテムレベルシンク・装備の変更は、ゲームが現在示す能力値で反映します
+## 補正を掛けない場合
+- **計算保留**: 補正の有無や効く能力値が未検証の技。物理職のアビリティ、構え中の効果、フェアリー以外のペットなど
+- **計算の対象外**: 今のジョブやレベルで使えない技、リミテッドジョブ
+- **増加なし**: 使う能力値が決まっていて、倍率がちょうど1の場合。詳細表示だけに示します
+- 詳細表示では、それぞれの理由を示します
+## ほかの表示との関係
+- 推定回復量は、同じ倍率を別に計算に含めています。相当回復力からもう一度補正する必要はありません
+- 今のジョブやレベルで使えない技では、推定回復量も出しません
+- 単体と範囲の比較や相対威力には、この補正を含みません</value></data>
 </root>

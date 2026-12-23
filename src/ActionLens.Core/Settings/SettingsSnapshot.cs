@@ -39,6 +39,8 @@ public sealed record SettingsSnapshot
 
     public bool ShowHpEstimate { get; init; } = true;
 
+    public bool ShowSpeedAdjusted { get; init; } = true;
+
     public DelayDisplayScope ApplicationDelayDisplay { get; init; } = DelayDisplayScope.Important;
 
     public bool ShowCountdownAim { get; init; } = true;
@@ -76,6 +78,7 @@ public sealed record SettingField(
         Enum("language", SettingsSection.General, "Config.Language", s => s.Language, (s, v) => s with { Language = v }),
         Bool("showAreaFigure", SettingsSection.Content, "Config.ShowAreaFigure", s => s.ShowAreaFigure, (s, v) => s with { ShowAreaFigure = v }),
         Bool("showHpEstimate", SettingsSection.Content, "Config.ShowHpEstimate", s => s.ShowHpEstimate, (s, v) => s with { ShowHpEstimate = v }),
+        Bool("showSpeedAdjusted", SettingsSection.Content, "Config.ShowSpeedAdjusted", s => s.ShowSpeedAdjusted, (s, v) => s with { ShowSpeedAdjusted = v }),
         Enum("applicationDelayDisplay", SettingsSection.Content, "Config.DelayDisplay", s => s.ApplicationDelayDisplay, (s, v) => s with { ApplicationDelayDisplay = v }),
         Bool("showCountdownAim", SettingsSection.Content, "Config.ShowCountdownAim", s => s.ShowCountdownAim, (s, v) => s with { ShowCountdownAim = v }),
         Bool("showMovementTiming", SettingsSection.Content, "Config.ShowMovementTiming", s => s.ShowMovementTiming, (s, v) => s with { ShowMovementTiming = v }),

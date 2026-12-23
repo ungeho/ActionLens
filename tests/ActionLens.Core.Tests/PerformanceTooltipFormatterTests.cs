@@ -351,7 +351,7 @@ public class PerformanceTooltipFormatterTests
         var performance = root.GetProperty("performance");
         var comparison = performance.GetProperty("comparisons")[0];
 
-        Assert.Equal(23, root.GetProperty("schemaVersion").GetInt32());
+        Assert.Equal(24, root.GetProperty("schemaVersion").GetInt32());
         Assert.Equal("parsed", performance.GetProperty("status").GetString());
         Assert.Equal("whm-solace-rapture", comparison.GetProperty("ruleId").GetString());
         Assert.Equal(3, comparison.GetProperty("result").GetProperty("firstHigher").GetInt32());

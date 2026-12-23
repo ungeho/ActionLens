@@ -98,6 +98,9 @@ public sealed record TooltipPart(TooltipInfoKind Kind, string Text)
 /// </remarks>
 public sealed record TooltipLine(IReadOnlyList<TooltipPart> Parts, string Separator = "", string? Label = null, int HeadingMinimum = 0)
 {
+    /// <summary>色を付けて強調する行か。色だけで情報を区別しないよう、文言でも分かる行に使う。</summary>
+    public bool IsEmphasized { get; init; }
+
     /// <summary>見出しの行か。</summary>
     public bool IsHeading => HeadingMinimum > 0;
 
@@ -171,7 +174,8 @@ public static class TooltipBlocks
     /// 表示設定を当てはめる。隠した情報の見出し・空行・区切りは残さない。
     /// すべて表示する設定では、ブロックに分ける前の表示と同じ行の列になる。
     /// </summary>
-    public static IReadOnlyList<string> Render(IEnumerable<TooltipLine> lines, TooltipInfoSettings settings)
+    /// <param name="markEmphasis">強調する行の先頭に <see cref="TooltipRow.Emphasized"/> を付けるか。</param>
+    public static IReadOnlyList<string> Render(IEnumerable<TooltipLine> lines, TooltipInfoSettings settings, bool markEmphasis = false)
     {
         var all = lines as IReadOnlyList<TooltipLine> ?? [.. lines];
         var output = new List<string>(all.Count);
@@ -200,7 +204,7 @@ public static class TooltipBlocks
             {
                 if (line.Render(settings) is { } text)
                 {
-                    Emit(text);
+                    Emit(markEmphasis && line.IsEmphasized ? TooltipRow.Emphasized + text : text);
                 }
 
                 continue;
@@ -236,7 +240,7 @@ public static class TooltipBlocks
     public static IReadOnlyList<string> Compose(TooltipDisplayMode mode, IEnumerable<TooltipLine> lines, TooltipInfoSettings settings, Localization.ILocalizer loc)
     {
         var effective = settings.For(mode);
-        var body = Render(lines, effective);
+        var body = Render(lines, effective, markEmphasis: true);
         return [.. body, .. Render(GlossaryFormatter.Lines(mode, body, loc), effective)];
     }
 }

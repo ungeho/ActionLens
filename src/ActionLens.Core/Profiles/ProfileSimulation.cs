@@ -81,7 +81,7 @@ public static class ProfileSimulation
     }
 
     /// <summary>
-    /// 回復量の計算に必要なのに、プロファイルにない能力値のキー(主能力値、意志力、クリティカル、不屈、速度)。
+    /// 回復量の計算に必要なのに、プロファイルにない能力値のキー(主能力値、意志力、クリティカル、不屈、スペルスピード)。
     /// 古いプロファイルや共有で欠けていても読み込みは妨げないが、不明な値を 0 とみなした推定は出さない(推定不能として、この一覧を示す)。
     /// 最大HP は、ないときは最大HP に基づく効果だけを推定不能にする(既存の扱い)ので含めない。
     /// </summary>
@@ -90,7 +90,7 @@ public static class ProfileSimulation
         string[] required =
         [
             MainKey(kind), AttributeKeys.Determination, AttributeKeys.CriticalHit, AttributeKeys.Tenacity,
-            CharacterStatRules.UsesMagic(kind) ? AttributeKeys.SpellSpeed : AttributeKeys.SkillSpeed,
+            AttributeKeys.SpellSpeed,
         ];
         return [.. required.Where(k => profile.Attribute(k) == null)];
     }
@@ -113,7 +113,7 @@ public static class ProfileSimulation
         return new CharacterStats(
             profile.Conditions.ClassJobId, profile.Conditions.Level, derivation.Kind, Get(main), derivation.JobModifier,
             Get(AttributeKeys.Determination), Get(AttributeKeys.CriticalHit), Get(AttributeKeys.Tenacity),
-            Get(magic ? AttributeKeys.SpellSpeed : AttributeKeys.SkillSpeed),
+            Get(AttributeKeys.SpellSpeed),
             magic ? profile.Weapon.MagicDamage : profile.Weapon.PhysicalDamage,
             magic ? profile.Weapon.MagicSynced : profile.Weapon.PhysicalSynced, profile.Weapon.SyncUncertain, null,
             derivation.HealingTraitPercent, derivation.TribeMainStatBonus, maxHp,
@@ -122,6 +122,7 @@ public static class ProfileSimulation
             attributes.AppliedPercent is > 0 or null ? 2 : 1,
             profile.Conditions.HasFoodOrMedicine, derivation.IsLimitedJob)
         {
+            SkillSpeed = attributes.Values.TryGetValue(AttributeKeys.SkillSpeed, out var skill) ? skill : null,
             MaximumHpNotSimulated = !attributes.MaximumHpAvailable,
         };
     }

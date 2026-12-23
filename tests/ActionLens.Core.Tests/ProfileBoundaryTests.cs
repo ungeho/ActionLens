@@ -70,7 +70,7 @@ public class ProfileBoundaryTests
             [AttributeKeys.Mind, AttributeKeys.Determination],
             ProfileSimulation.MissingAttributes(Profile(4350, without: [AttributeKeys.Mind, AttributeKeys.Determination, AttributeKeys.MaximumHp, AttributeKeys.Vitality]), MainStatKind.Mind));
         Assert.Equal([AttributeKeys.SpellSpeed], ProfileSimulation.MissingAttributes(Profile(4350, without: AttributeKeys.SpellSpeed), MainStatKind.Mind));
-        Assert.Equal([AttributeKeys.SkillSpeed], ProfileSimulation.MissingAttributes(Profile(4350), MainStatKind.Strength).Skip(1));
+        Assert.Equal([AttributeKeys.SpellSpeed], ProfileSimulation.MissingAttributes(Profile(4350, without: AttributeKeys.SpellSpeed), MainStatKind.Strength).Skip(1));
     }
 
     /// <summary>欠けたプロファイルも読み込みは妨げない(保存ファイルと共有の両方)。</summary>

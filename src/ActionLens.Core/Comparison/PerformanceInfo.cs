@@ -4,6 +4,7 @@
 using ActionLens.Core.Combos;
 using ActionLens.Core.Healing;
 using ActionLens.Core.Potency;
+using ActionLens.Core.Speed;
 using ActionLens.Core.Sustained;
 
 namespace ActionLens.Core.Comparison;
@@ -26,11 +27,14 @@ public sealed record PerformanceInfo(
 
     /// <summary>通常の範囲攻撃を 1.00 とした相対威力。対象のルールがなければ空。</summary>
     public IReadOnlyList<RelativePotencyResult> Relative { get; init; } = [];
+
+    /// <summary>現在の速度を反映した、継続効果の相当威力。比較とHP回復量の推定には使わない。</summary>
+    public IReadOnlyList<SpeedAdjustedEffect> Speed { get; init; } = [];
 }
 
 public sealed class PerformanceAnalyzer(
     PotencyRepository potencies, ComparisonEngine engine, SustainedResolver sustained, HealEstimator healing,
-    ComboEngine? combos = null, RelativePotencyEngine? relative = null)
+    ComboEngine? combos = null, RelativePotencyEngine? relative = null, SpeedAdjuster? speed = null)
 {
     /// <summary>アクションがゲームデータになければ null。</summary>
     /// <param name="stats">現在の能力値。読めなければ null で、HPの推定だけが「未対応」になる。</param>
@@ -42,12 +46,15 @@ public sealed class PerformanceAnalyzer(
         }
 
         var timeline = sustained.Resolve(profile);
+        // 能力値を使えるかはここで1度だけ決め、HP換算と相当威力の両方に同じ結果を渡す。
+        var marked = stats == null ? null : StatsApplicability.Mark(facts, profile, stats);
         return new(
             profile, facts.UnlockLink != 0, GetUnlockState(facts, context), engine.Compare(actionId, context), timeline,
-            healing.Estimate(profile, timeline, stats))
+            healing.Estimate(profile, timeline, marked))
         {
             Combos = combos?.Compare(actionId, context) ?? [],
             Relative = relative?.Compare(actionId, context) ?? [],
+            Speed = speed?.Adjust(facts, timeline, marked) ?? [],
         };
     }
 

@@ -46,10 +46,14 @@ namespace ActionLens.Core.Diagnostics;
 /// state があるとき、baselinePerUse と場合ごとの合計は補正を掛けた値で、directMain・directAdditional・perTick は説明文の威力のまま。ほかの技では null。既存の項目は変えていない。
 /// バージョン23で、相対威力に、自身ではなく別の存在が攻撃する技の種類・補正の概算(比べた自身の状態 condition を含む)・根拠(pet)、指示で実行される攻撃(orderedActionId)、自動的に続く攻撃の内訳(場合の hits)を加えた。
 /// pet があるときの倍率は説明文の威力の比で、概算は掛けていない。既存の項目は変えていない。
+/// バージョン24で、継続効果の速度補正後の相当威力(performance.speed。使った能力値と根拠、計算しない理由、倍率、1回あたりの値、合計。
+/// status は、確定・暫定・補正なし・未検証による保留・条件による対象外の区別。確定していないときは、ありうる規則と倍率を candidates に入れる)と、
+/// HP回復量の推定に、スキルスピード(healing.stats.skillSpeed)、能力値を使えない理由(healing.stats.notApplicable)、掛けた速度の倍率(speedFactor)を加えた。
+/// 物理職の healing.stats.speed は、スキルスピードからスペルスピードに変わった。今のジョブ・レベルで使えない技のHP回復量は、推定しない。ほかの既存の項目は変えていない。
 /// </remarks>
 public static class ActionDiagnostics
 {
-    public const int SchemaVersion = 23;
+    public const int SchemaVersion = 24;
 
     public static JsonSerializerOptions JsonOptions { get; } = new(JsonSerializerDefaults.Web)
     {

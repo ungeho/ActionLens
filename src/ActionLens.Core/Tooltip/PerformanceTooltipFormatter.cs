@@ -80,8 +80,9 @@ public sealed class PerformanceTooltipFormatter(ILocalizer loc, Func<uint, strin
     ];
 
     /// <param name="showHpEstimate">HP換算の行を加えるか。ほかの行は変わらない。</param>
-    public IReadOnlyList<string> Format(TooltipDisplayMode mode, uint displayedActionId, PerformanceInfo info, bool showHpEstimate = false) =>
-        TooltipBlocks.Render(Lines(mode, displayedActionId, info, showHpEstimate), TooltipInfoSettings.All);
+    /// <param name="showSpeedAdjusted">継続効果の、速度補正後の相当威力の行を加えるか。ほかの行は変わらない。</param>
+    public IReadOnlyList<string> Format(TooltipDisplayMode mode, uint displayedActionId, PerformanceInfo info, bool showHpEstimate = false, bool showSpeedAdjusted = false) =>
+        TooltipBlocks.Render(Lines(mode, displayedActionId, info, showHpEstimate, showSpeedAdjusted), TooltipInfoSettings.All);
 
     /// <summary>
     /// 情報の種類を付けた行。結論、比較の見出し(同じ数の敵に命中する場合)、逆転する対象数、比較できない理由、理論値の注記、
@@ -89,7 +90,8 @@ public sealed class PerformanceTooltipFormatter(ILocalizer loc, Func<uint, strin
     /// 条件付きの威力と追加の効果での結果、ルールの補足は補足。
     /// </summary>
     /// <param name="showHpEstimate">HP換算の行を加えるか。ほかの行は変わらない。</param>
-    public IReadOnlyList<TooltipLine> Lines(TooltipDisplayMode mode, uint displayedActionId, PerformanceInfo info, bool showHpEstimate = false)
+    /// <param name="showSpeedAdjusted">継続効果の、速度補正後の相当威力の行を加えるか。ほかの行は変わらない。</param>
+    public IReadOnlyList<TooltipLine> Lines(TooltipDisplayMode mode, uint displayedActionId, PerformanceInfo info, bool showHpEstimate = false, bool showSpeedAdjusted = false)
     {
         IReadOnlyList<TooltipLine> healing = showHpEstimate && info.Healing is { } estimate ? healFormatter.Lines(mode, estimate) : [];
         var lines = TooltipLine.Required(Summarize(info.Comparisons, displayedActionId, mode)).ToList();
@@ -99,7 +101,7 @@ public sealed class PerformanceTooltipFormatter(ILocalizer loc, Func<uint, strin
             lines.AddRange(relativeFormatter.Lines(mode, info.Relative));
             lines.AddRange(SummarizeHits(info.Profile, mode, lines));
             lines.AddRange(TooltipLine.Required(SummarizeFalloff(info.Profile)));
-            lines.AddRange(sustainedFormatter.Lines(mode, info.Timeline));
+            lines.AddRange(sustainedFormatter.Lines(mode, info.Timeline, showSpeedAdjusted ? info.Speed : null));
             lines.AddRange(healing);
             return lines;
         }
@@ -144,7 +146,7 @@ public sealed class PerformanceTooltipFormatter(ILocalizer loc, Func<uint, strin
         lines.AddRange(SummarizeHits(info.Profile, mode, lines));
         lines.AddRange(DescribeFalloffs(info.Profile));
 
-        lines.AddRange(sustainedFormatter.Lines(mode, info.Timeline));
+        lines.AddRange(sustainedFormatter.Lines(mode, info.Timeline, showSpeedAdjusted ? info.Speed : null));
         lines.AddRange(healing);
 
         if (mode == TooltipDisplayMode.Developer)

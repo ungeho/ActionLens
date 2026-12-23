@@ -386,6 +386,9 @@
   <data name="Hp.Condition.TargetMaximumHp" xml:space="preserve"><value>other targets' maximum HP</value></data>
   <data name="Hp.Unsupported.StatsUnavailable" xml:space="preserve"><value>stats unavailable</value></data>
   <data name="Hp.Unsupported.LevelCoefficient" xml:space="preserve"><value>coefficient unknown at this level</value></data>
+  <data name="Hp.Unsupported.OtherJob" xml:space="preserve"><value>not usable by the current job</value></data>
+  <data name="Hp.Unsupported.AboveLevel" xml:space="preserve"><value>not usable at the current level</value></data>
+  <data name="Hp.Unsupported.SpeedUnknown" xml:space="preserve"><value>on hold: speed adjustment unverified</value></data>
   <data name="Hp.Unsupported.LimitedJob" xml:space="preserve"><value>limited job</value></data>
   <data name="Hp.Unsupported.PetModel" xml:space="preserve"><value>this pet is not verified</value></data>
   <data name="Hp.Unsupported.UnknownActor" xml:space="preserve"><value>unknown whose stats apply</value></data>
@@ -2001,4 +2004,63 @@
   <data name="Preview.World.Failure.Depth" xml:space="preserve"><value> (game depth data; see the log)</value></data>
   <data name="Preview.World.Failure.GameImage" xml:space="preserve"><value> (game image data; see the log)</value></data>
   <data name="Preview.World.Failure.Resource" xml:space="preserve"><value> (graphics memory; see the log)</value></data>
+  <data name="Sustained.AdjustedDamage" xml:space="preserve"><value>Speed-adjusted potency</value></data>
+  <data name="Sustained.AdjustedHeal" xml:space="preserve"><value>Speed-adjusted cure potency</value></data>
+  <data name="Sustained.AdjustedPeriodicDamage" xml:space="preserve"><value>Adjusted potency over time</value></data>
+  <data name="Sustained.AdjustedPeriodicHeal" xml:space="preserve"><value>Adjusted cure potency over time</value></data>
+  <data name="Sustained.Speed.SkillSpeed" xml:space="preserve"><value>Skill Speed</value></data>
+  <data name="Sustained.Speed.SpellSpeed" xml:space="preserve"><value>Spell Speed</value></data>
+  <data name="Sustained.SpeedGain" xml:space="preserve"><value>{0} adjustment +{1}%</value></data>
+  <data name="Sustained.SpeedMultiplier" xml:space="preserve"><value>{0} (×{1})</value></data>
+  <data name="Sustained.SpeedUnverified" xml:space="preserve"><value> [provisional: attribute unverified for physical jobs' healing over time]</value></data>
+  <data name="Sustained.SpeedFaerieOnly" xml:space="preserve"><value> [while the faerie is out; unverified for Seraph]</value></data>
+  <data name="Sustained.SpeedPlacementExcluded" xml:space="preserve"><value> [placement tick on hold: unverified, counted unadjusted]</value></data>
+  <data name="Sustained.SpeedAdjustment" xml:space="preserve"><value>Speed adjustment</value></data>
+  <data name="Sustained.SpeedNone" xml:space="preserve"><value>no increase ({0} {1})</value></data>
+  <data name="Hp.Condition.SpeedStat" xml:space="preserve"><value>speed adjustment (attribute used for physical jobs' healing over time)</value></data>
+  <data name="Sustained.SpeedPending" xml:space="preserve"><value>on hold, unverified ({0})</value></data>
+  <data name="Sustained.SpeedPendingShort" xml:space="preserve"><value>on hold, unverified</value></data>
+  <data name="Sustained.SpeedNotEvaluated" xml:space="preserve"><value>not evaluated ({0})</value></data>
+  <data name="Sustained.SpeedProvisionalShort" xml:space="preserve"><value>provisionally no increase (attribute unverified)</value></data>
+  <data name="Sustained.SpeedImmediate" xml:space="preserve"><value>Speed adjustment of the direct effect: {0}</value></data>
+  <data name="Sustained.SpeedCandidates" xml:space="preserve"><value>Possible speed adjustments (undetermined)</value></data>
+  <data name="Sustained.SpeedCandidateNone" xml:space="preserve"><value>neither applies</value></data>
+  <data name="Sustained.SpeedStatus.Applied" xml:space="preserve"><value>applied</value></data>
+  <data name="Sustained.SpeedStatus.Provisional" xml:space="preserve"><value>provisional</value></data>
+  <data name="Sustained.SpeedStatus.NotAffected" xml:space="preserve"><value>none</value></data>
+  <data name="Sustained.SpeedStatus.Pending" xml:space="preserve"><value>on hold</value></data>
+  <data name="Sustained.SpeedStatus.NotEvaluated" xml:space="preserve"><value>not evaluated</value></data>
+  <data name="Sustained.AdjustedPerTick" xml:space="preserve"><value>{0} per tick</value></data>
+  <data name="Sustained.DevSpeed" xml:space="preserve"><value>Speed adjustment basis</value></data>
+  <data name="Sustained.SpeedUnavailable.Direct" xml:space="preserve"><value>speed does not affect direct effects</value></data>
+  <data name="Sustained.SpeedUnavailable.PlacementTick" xml:space="preserve"><value>undetermined whether speed affects the placement tick</value></data>
+  <data name="Sustained.SpeedUnavailable.StatsUnavailable" xml:space="preserve"><value>current attributes unavailable</value></data>
+  <data name="Sustained.SpeedUnavailable.OtherJob" xml:space="preserve"><value>not usable by your current job</value></data>
+  <data name="Sustained.SpeedUnavailable.AboveLevel" xml:space="preserve"><value>not usable at your current level</value></data>
+  <data name="Sustained.SpeedUnavailable.LimitedJob" xml:space="preserve"><value>limited jobs are not supported</value></data>
+  <data name="Sustained.SpeedUnavailable.PetModel" xml:space="preserve"><value>this pet's attributes are unverified</value></data>
+  <data name="Sustained.SpeedUnavailable.UnknownActor" xml:space="preserve"><value>unknown whose attributes apply</value></data>
+  <data name="Sustained.SpeedUnavailable.AbilityDamage" xml:space="preserve"><value>undetermined which attribute affects physical jobs' abilities</value></data>
+  <data name="Sustained.SpeedUnavailable.Channeled" xml:space="preserve"><value>undetermined whether speed affects channeled effects</value></data>
+  <data name="Sustained.SpeedUnavailable.UnknownKind" xml:space="preserve"><value>unknown action type</value></data>
+  <data name="Config.ShowSpeedAdjusted" xml:space="preserve"><value>Show speed-adjusted potency for effects over time</value></data>
+  <data name="Config.ShowSpeedAdjustedShort" xml:space="preserve"><value>Adds the increase from Skill Speed or Spell Speed to the total of damage and healing over time. Not actual damage or healing.</value></data>
+  <data name="Config.ShowSpeedAdjustedHelp" xml:space="preserve"><value>## What the values mean
+- **Total potency / total cure potency**: the value in the description multiplied by the number of ticks. It does not depend on your attributes, and this setting does not change it
+- **Speed-adjusted potency / cure potency**: the total with your current speed multiplier applied to the part over time only. The initial hit is not adjusted
+- It is a potency equivalent, not actual damage or healing. It does not reproduce the rounding inside the game
+## Attributes used
+- Damage over time: Skill Speed for weaponskills, Spell Speed for spells
+- Damage over time from abilities: Spell Speed for healers and casters. On hold for physical jobs, because the attribute is undetermined (this does not mean there is no adjustment)
+- Healing over time: Spell Speed. Shown as provisional for physical jobs, because it has not been measured
+- Level sync, item level sync and gear changes are reflected through the attributes the game currently shows
+## When it is not adjusted
+- **On hold**: it is unverified whether, or by which attribute, the action is adjusted. Physical jobs' abilities, channeled effects, pets other than the faerie and so on
+- **Not evaluated**: actions your current job or level cannot use, and limited jobs
+- **No increase**: the attribute is known and the multiplier is exactly 1. Shown in the detailed mode only
+- The detailed mode shows the reason for each
+## Relation to other values
+- Estimated healing already includes the same multiplier on its own, so do not adjust it again
+- Estimated healing is not shown for actions your current job or level cannot use
+- Single-target and AoE comparisons and relative potency do not include this adjustment</value></data>
 </root>
