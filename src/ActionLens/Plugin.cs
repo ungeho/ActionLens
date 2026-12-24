@@ -7,6 +7,7 @@ using ActionLens.Core.Comparison;
 using ActionLens.Core.Effects;
 using ActionLens.Core.Healing;
 using ActionLens.Core.Potency;
+using ActionLens.Core.Settings;
 using ActionLens.Core.Speed;
 using ActionLens.Core.Sustained;
 using ActionLens.Core.Timing;
@@ -229,7 +230,7 @@ public sealed class Plugin : IDalamudPlugin
             new PreviewActionList(dataManager, actionList), areaResolver, rangeEffectResolver, potencies, localizer, dataManager, playerState, gameGui, textureProvider, log, worldPreview);
         windowSystem.AddWindow(previewWindow);
 
-        configWindow = new ConfigWindow(configuration, localizer, OnConfigurationChanged, OpenSimulation, OpenPreview);
+        configWindow = new ConfigWindow(new SettingsEditor(configuration.ToSnapshot, configuration.Apply, OnConfigurationChanged), localizer, OpenSimulation, OpenPreview);
         windowSystem.AddWindow(configWindow);
 
         // フックは、画面で計測を始めるまで作らない。
@@ -299,6 +300,7 @@ public sealed class Plugin : IDalamudPlugin
         figureOverlay.Draw();
     }
 
+    /// <summary>設定の保存と再描画。<see cref="SettingsEditor"/> が、新しい値を <see cref="configuration"/> に入れた後に呼ぶ。</summary>
     private void OnConfigurationChanged()
     {
         pluginInterface.SavePluginConfig(configuration);

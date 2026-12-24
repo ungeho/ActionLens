@@ -17,6 +17,8 @@
   <ItemGroup>
     <Using Include="Xunit" />
     <ProjectReference Include="..\..\src\ActionLens.Core\ActionLens.Core.csproj" />
+    <!-- 保存する設定クラスの実物。Dalamud のインターフェースは DalamudConfigurationStub.cs で代える。 -->
+    <Compile Include="..\..\src\ActionLens\Configuration.cs" LinkBase="Shared" />
     <!-- 自作の文型。公開用のテストデータを作るツールと共通。 -->
     <Compile Include="..\..\tools\Shared\TestDescriptions.cs" LinkBase="Shared" />
     <Compile Include="..\..\tools\Shared\TestDescriptionTemplates.cs" LinkBase="Shared" />

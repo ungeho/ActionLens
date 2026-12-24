@@ -89,6 +89,9 @@ public sealed record SettingField(
         Bool("showInfoGlossary", SettingsSection.Detailed, "Config.ShowGlossary", s => s.ShowInfoGlossary, (s, v) => s with { ShowInfoGlossary = v }),
     ];
 
+    /// <summary>画面のラベルの翻訳キーから設定を引く。ないキーは実装の誤りなので例外にする。</summary>
+    public static SettingField ByLabel(string labelKey) => All.First(f => f.LabelKey == labelKey);
+
     private static SettingField Bool(string key, SettingsSection section, string label, Func<SettingsSnapshot, bool> get, Func<SettingsSnapshot, bool, SettingsSnapshot> set) =>
         new(key, section, label, typeof(bool), s => get(s), (s, v) => set(s, (bool)v));
 

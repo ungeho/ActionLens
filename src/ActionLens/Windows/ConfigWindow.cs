@@ -92,9 +92,8 @@ public sealed class ConfigWindow : Window
     /// <summary>コピーの結果を表示する時間(秒)。</summary>
     private const double CopyNoticeSeconds = 1.5;
 
-    private readonly Configuration configuration;
+    private readonly SettingsEditor settings;
     private readonly ILocalizer localizer;
-    private readonly System.Action onChanged;
     private readonly System.Action? openSimulation;
     private readonly System.Action? openPreview;
     private readonly ImGuiFigureCanvas canvas = new();
@@ -115,12 +114,11 @@ public sealed class ConfigWindow : Window
     // 最後にコピーしたコマンドと、結果を表示する期限。
     private (string? Command, bool Succeeded, double Until) copyResult;
 
-    public ConfigWindow(Configuration configuration, ILocalizer localizer, System.Action onChanged, System.Action? openSimulation = null, System.Action? openPreview = null)
+    public ConfigWindow(SettingsEditor settings, ILocalizer localizer, System.Action? openSimulation = null, System.Action? openPreview = null)
         : base("ActionLens###ActionLensConfig")
     {
-        this.configuration = configuration;
+        this.settings = settings;
         this.localizer = localizer;
-        this.onChanged = onChanged;
         this.openSimulation = openSimulation;
         this.openPreview = openPreview;
 
@@ -165,11 +163,7 @@ public sealed class ConfigWindow : Window
     /// <summary>最上部: 補足情報の有効化、表示モード、表示言語。タブを切り替えても常に見える。</summary>
     private void DrawGeneral()
     {
-        var show = configuration.ShowTooltipInfo;
-        if (Checkbox("Config.ShowTooltipInfo", ref show, "Config.ShowTooltipInfoHelp"))
-        {
-            configuration.ShowTooltipInfo = show;
-        }
+        Checkbox("Config.ShowTooltipInfo", "Config.ShowTooltipInfoHelp");
 
         ImGui.Spacing();
 
@@ -180,28 +174,26 @@ public sealed class ConfigWindow : Window
 
         var rowStart = ImGui.GetCursorPosX();
         var rowWidth = ImGui.GetContentRegionAvail().X;
-        LabeledCombo("Config.DisplayMode", labelWidth, comboWidth, localizer.Get($"Config.DisplayMode.{configuration.DisplayMode}"), () =>
+        LabeledCombo("Config.DisplayMode", labelWidth, comboWidth, localizer.Get($"Config.DisplayMode.{settings.Current.DisplayMode}"), () =>
         {
             foreach (var mode in Modes)
             {
-                if (ImGui.Selectable(localizer.Get($"Config.DisplayMode.{mode}"), mode == configuration.DisplayMode))
+                if (ImGui.Selectable(localizer.Get($"Config.DisplayMode.{mode}"), mode == settings.Current.DisplayMode))
                 {
-                    configuration.DisplayMode = mode;
-                    onChanged();
+                    settings.Apply(settings.Current with { DisplayMode = mode });
                 }
             }
         });
         DrawOpenButton("Config.OpenSimulation", openSimulation, rowStart, rowWidth);
-        Help($"Config.DisplayMode.{configuration.DisplayMode}Help", labelWidth);
+        Help($"Config.DisplayMode.{settings.Current.DisplayMode}Help", labelWidth);
 
-        LabeledCombo("Config.Language", labelWidth, comboWidth, LanguageLabel(configuration.Language), () =>
+        LabeledCombo("Config.Language", labelWidth, comboWidth, LanguageLabel(settings.Current.Language), () =>
         {
             foreach (var language in Languages)
             {
-                if (ImGui.Selectable(LanguageLabel(language), language == configuration.Language))
+                if (ImGui.Selectable(LanguageLabel(language), language == settings.Current.Language))
                 {
-                    configuration.Language = language;
-                    onChanged();
+                    settings.Apply(settings.Current with { Language = language });
                 }
             }
         });
@@ -211,51 +203,34 @@ public sealed class ConfigWindow : Window
     /// <summary>表示内容: 機能ごとの表示の設定。</summary>
     private void DrawContentTab()
     {
-        var showFigure = configuration.ShowAreaFigure;
-        if (Checkbox("Config.ShowAreaFigure", ref showFigure, "Config.ShowAreaFigureShort", "Config.ShowAreaFigureHelp"))
-        {
-            configuration.ShowAreaFigure = showFigure;
-        }
+        Checkbox("Config.ShowAreaFigure", "Config.ShowAreaFigureShort", "Config.ShowAreaFigureHelp");
 
         Gap();
-        var showHp = configuration.ShowHpEstimate;
-        if (Checkbox("Config.ShowHpEstimate", ref showHp, "Config.ShowHpEstimateShort", "Config.ShowHpEstimateHelp"))
-        {
-            configuration.ShowHpEstimate = showHp;
-        }
+        Checkbox("Config.ShowHpEstimate", "Config.ShowHpEstimateShort", "Config.ShowHpEstimateHelp");
 
         Gap();
-        var showSpeed = configuration.ShowSpeedAdjusted;
-        if (Checkbox("Config.ShowSpeedAdjusted", ref showSpeed, "Config.ShowSpeedAdjustedShort", "Config.ShowSpeedAdjustedHelp"))
-        {
-            configuration.ShowSpeedAdjusted = showSpeed;
-        }
+        Checkbox("Config.ShowSpeedAdjusted", "Config.ShowSpeedAdjustedShort", "Config.ShowSpeedAdjustedHelp");
 
         Gap();
         Heading("Config.DelayDisplay");
         foreach (var scope in DelayScopes)
         {
-            if (ImGui.RadioButton(localizer.Get($"Config.DelayDisplay.{scope}"), configuration.ApplicationDelayDisplay == scope))
+            if (ImGui.RadioButton(localizer.Get($"Config.DelayDisplay.{scope}"), settings.Current.ApplicationDelayDisplay == scope))
             {
-                configuration.ApplicationDelayDisplay = scope;
-                onChanged();
+                settings.Apply(settings.Current with { ApplicationDelayDisplay = scope });
             }
         }
 
         Help("Config.DelayDisplayShort");
-        Details("delay", $"Config.DelayDisplay.{configuration.ApplicationDelayDisplay}Help", "Config.DelayDisplayHelp");
+        Details("delay", $"Config.DelayDisplay.{settings.Current.ApplicationDelayDisplay}Help", "Config.DelayDisplayHelp");
 
         // 遅延に続けて出すので、遅延が非表示の間は選べない。選んでいた値は残す。
         // 無効な項目は補足説明より薄くし、選べない理由を補足説明の色で添える(薄い文字だけで区別しない)。
         ImGui.Indent();
-        var delayHidden = configuration.ApplicationDelayDisplay == DelayDisplayScope.Hidden;
+        var delayHidden = settings.Current.ApplicationDelayDisplay == DelayDisplayScope.Hidden;
         ImGui.PushStyleVar(ImGuiStyleVar.DisabledAlpha, DisabledAlpha);
         ImGui.BeginDisabled(delayHidden);
-        var showAim = configuration.ShowCountdownAim;
-        if (Checkbox("Config.ShowCountdownAim", ref showAim, "Config.ShowCountdownAimShort", "Config.ShowCountdownAimHelp"))
-        {
-            configuration.ShowCountdownAim = showAim;
-        }
+        Checkbox("Config.ShowCountdownAim", "Config.ShowCountdownAimShort", "Config.ShowCountdownAimHelp");
 
         ImGui.EndDisabled();
         ImGui.PopStyleVar();
@@ -267,11 +242,7 @@ public sealed class ConfigWindow : Window
         ImGui.Unindent();
 
         Gap();
-        var showMovement = configuration.ShowMovementTiming;
-        if (Checkbox("Config.ShowMovementTiming", ref showMovement, "Config.ShowMovementTimingShort", "Config.ShowMovementTimingHelp"))
-        {
-            configuration.ShowMovementTiming = showMovement;
-        }
+        Checkbox("Config.ShowMovementTiming", "Config.ShowMovementTimingShort", "Config.ShowMovementTimingHelp");
 
         ResetButton(SettingsSection.Content);
     }
@@ -279,11 +250,7 @@ public sealed class ConfigWindow : Window
     /// <summary>詳細表示: 整列と、情報ブロックごとの表示。</summary>
     private void DrawDetailedTab()
     {
-        var align = configuration.AlignTooltipRows;
-        if (Checkbox("Config.AlignTooltipRows", ref align, "Config.AlignTooltipRowsShort", "Config.AlignTooltipRowsHelp"))
-        {
-            configuration.AlignTooltipRows = align;
-        }
+        Checkbox("Config.AlignTooltipRows", "Config.AlignTooltipRowsShort", "Config.AlignTooltipRowsHelp");
 
         Gap();
         Heading("Config.InfoBlocks");
@@ -291,29 +258,13 @@ public sealed class ConfigWindow : Window
         Details("blocks", "Config.InfoBlocksDetails");
         ImGui.Spacing();
 
-        var evidence = configuration.ShowInfoEvidence;
-        if (Checkbox("Config.ShowEvidence", ref evidence, "Config.ShowEvidenceHelp"))
-        {
-            configuration.ShowInfoEvidence = evidence;
-        }
+        Checkbox("Config.ShowEvidence", "Config.ShowEvidenceHelp");
 
-        var conditions = configuration.ShowInfoConditions;
-        if (Checkbox("Config.ShowConditions", ref conditions, "Config.ShowConditionsHelp"))
-        {
-            configuration.ShowInfoConditions = conditions;
-        }
+        Checkbox("Config.ShowConditions", "Config.ShowConditionsHelp");
 
-        var supplements = configuration.ShowInfoSupplements;
-        if (Checkbox("Config.ShowSupplements", ref supplements, "Config.ShowSupplementsHelp"))
-        {
-            configuration.ShowInfoSupplements = supplements;
-        }
+        Checkbox("Config.ShowSupplements", "Config.ShowSupplementsHelp");
 
-        var glossary = configuration.ShowInfoGlossary;
-        if (Checkbox("Config.ShowGlossary", ref glossary, "Config.ShowGlossaryHelp"))
-        {
-            configuration.ShowInfoGlossary = glossary;
-        }
+        Checkbox("Config.ShowGlossary", "Config.ShowGlossaryHelp");
 
         ResetButton(SettingsSection.Detailed);
     }
@@ -327,7 +278,7 @@ public sealed class ConfigWindow : Window
         ImGui.Spacing();
         if (ImGui.Button(localizer.Get("Config.Manage.Copy")))
         {
-            ImGui.SetClipboardText(SettingsTransfer.Export(configuration.ToSnapshot()));
+            ImGui.SetClipboardText(SettingsTransfer.Export(settings.Current));
             SetStatus("Config.Manage.Copied", false);
         }
 
@@ -358,8 +309,8 @@ public sealed class ConfigWindow : Window
     /// <summary>クリップボードの文字列を検証する。不正なら理由を出し、設定は変えない。正しければ、変更点を確認してから適用する。</summary>
     private void Import(string? text)
     {
-        var result = SettingsTransfer.Import(text, configuration.ToSnapshot());
-        if (result.Settings is not { } settings)
+        var result = SettingsTransfer.Import(text, settings.Current);
+        if (result.Settings is not { } imported)
         {
             var reason = localizer.Get($"Config.Manage.Error.{result.Error}");
             status = string.Format(
@@ -371,7 +322,7 @@ public sealed class ConfigWindow : Window
             return;
         }
 
-        Confirm(settings, "Config.Manage.ImportTitle");
+        Confirm(imported, "Config.Manage.ImportTitle");
     }
 
     /// <summary>タブの末尾の「このタブの設定を初期化」。確認してから初期化する。</summary>
@@ -382,20 +333,20 @@ public sealed class ConfigWindow : Window
         ImGui.Spacing();
         if (ImGui.Button($"{localizer.Get("Config.Manage.ResetTab")}###reset-{section}"))
         {
-            Confirm(configuration.ToSnapshot().Reset(section), "Config.Manage.ResetTabTitle");
+            Confirm(settings.Current.Reset(section), "Config.Manage.ResetTabTitle");
         }
     }
 
     /// <summary>変更の確認を求める。変わる設定がなければ、確認せずにそう伝える。</summary>
-    private void Confirm(SettingsSnapshot settings, string titleKey)
+    private void Confirm(SettingsSnapshot target, string titleKey)
     {
-        if (configuration.ToSnapshot().Differences(settings).Count == 0)
+        if (settings.Current.Differences(target).Count == 0)
         {
             SetStatus("Config.Manage.NoChanges", false);
             return;
         }
 
-        pending = settings;
+        pending = target;
         pendingTitleKey = titleKey;
         openConfirm = true;
     }
@@ -430,7 +381,7 @@ public sealed class ConfigWindow : Window
         }
 
         var wrap = ImGui.GetFontSize() * 26;
-        var current = configuration.ToSnapshot();
+        var current = settings.Current;
         ImGui.PushTextWrapPos(ImGui.GetCursorPosX() + wrap);
         ImGui.TextUnformatted(localizer.Get("Config.Manage.ConfirmChanges"));
         ImGui.PopTextWrapPos();
@@ -460,8 +411,7 @@ public sealed class ConfigWindow : Window
         ImGui.Spacing();
         if (ImGui.Button(localizer.Get("Config.Manage.Apply")))
         {
-            configuration.Apply(target);
-            onChanged();
+            settings.Apply(target);
             pending = null;
             SetStatus("Config.Manage.Applied", false);
             ImGui.CloseCurrentPopup();
@@ -627,10 +577,19 @@ public sealed class ConfigWindow : Window
         ImGui.EndTabItem();
     }
 
-    /// <summary>チェックボックスと、その下の短い説明、必要なら「詳しい説明」の折りたたみ。変更したら保存と再描画を求める。</summary>
-    private bool Checkbox(string labelKey, ref bool value, string helpKey, params string[] detailKeys)
+    /// <summary>
+    /// 真偽値の設定のチェックボックスと、その下の短い説明、必要なら「詳しい説明」の折りたたみ。
+    /// 設定はラベルから <see cref="SettingField"/> で決める。変更は <see cref="SettingsEditor"/> が、値を入れてから保存する。
+    /// </summary>
+    private void Checkbox(string labelKey, string helpKey, params string[] detailKeys)
     {
-        var changed = ImGui.Checkbox(localizer.Get(labelKey), ref value);
+        var field = SettingField.ByLabel(labelKey);
+        var value = (bool)field.Get(settings.Current);
+        if (ImGui.Checkbox(localizer.Get(labelKey), ref value))
+        {
+            settings.Set(field, value);
+        }
+
         var indent = ImGui.GetFrameHeight() + ImGui.GetStyle().ItemInnerSpacing.X;
         Help(helpKey, indent);
         if (detailKeys.Length > 0)
@@ -639,13 +598,6 @@ public sealed class ConfigWindow : Window
             Details(labelKey, detailKeys);
             ImGui.Unindent(indent);
         }
-
-        if (changed)
-        {
-            onChanged();
-        }
-
-        return changed;
     }
 
     /// <summary>選択欄の幅。選択肢の最も長い文字と、枠の余白・矢印の幅から決める。</summary>
