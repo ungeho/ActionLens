@@ -7,7 +7,7 @@ FINAL FANTASY XIV 用の [Dalamud](https://github.com/goatcorp/Dalamud) プラ�
 自動操作はしません。敵の攻撃の範囲や予兆も表示しません。
 
 > [!IMPORTANT]
-> 現在の版(0.2.0.0)には、**実験的な描画(Direct3D 11。初期状態は無効。基本の動作だけをゲーム内で確認)** と、**未検証の数値**が含まれます。詳しくは「[既知の制約](#既知の制約)」にあります。
+> 現在の版(0.2.1.0)には、**実験的な描画(Direct3D 11。初期状態は無効。基本の動作だけをゲーム内で確認)** と、**未検証の数値**が含まれます。詳しくは「[既知の制約](#既知の制約)」にあります。
 
 ## 導入方法
 
@@ -26,7 +26,7 @@ https://raw.githubusercontent.com/ungeho/MyDalamudPlugins/master/pluginmaster.js
 
 ## 主な機能
 
-v0.2.0 で、継続効果の[速度補正](#継続効果の速度補正)を加えました。変更の一覧は [Releases](https://github.com/ungeho/ActionLens/releases) にあります。
+v0.2.0 で、継続効果の[速度補正](#継続効果の速度補正)を加えました。v0.2.1 で、設定画面のチェックボックスの変更が保存されないことがある不具合を直しました。変更の一覧は [Releases](https://github.com/ungeho/ActionLens/releases) にあります。
 
 ### Tooltip への追記
 
